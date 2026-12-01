@@ -11,12 +11,12 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#fffbe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#201a05" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" id="canonicalLink" href="https://fitmovehk.com/" />
+    <link rel="canonical" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="zh-Hant-HK" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="en" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="x-default" href="https://fitmovehk.com/" />
-    <meta property="og:title" content="FitMove HK｜中環・觀塘室內運動班時間表" />
-    <meta property="og:description" content="FitMove HK 提供中環室內運動班及觀塘室內運動班，附最新時間表：室內小組班包括彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，新手、零運動基礎都適合。中環站 C 出口 3 分鐘，觀塘 Fitzion Base。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta property="og:title" content="FitMove HK｜中環・觀塘室內運動班時間表 — 彈床、HIIT、TRX 小組課程" />
+    <meta property="og:description" content="室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。新手、零運動基礎都適合。$98 試堂，WhatsApp 查詢 5226 2757。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://fitmovehk.com/" />
     <meta property="og:site_name" content="FitMove HK" />
@@ -25,15 +25,9 @@
     <meta property="og:image" content="https://fitmovehk.com/assets/hero.jpg" />
     <meta property="og:image:alt" content="FitMove HK 中環・觀塘室內小組運動班上堂實況" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="FitMove HK｜中環・觀塘室內運動班時間表" />
-    <meta name="twitter:description" content="FitMove HK 提供中環室內運動班及觀塘室內運動班，附最新時間表：室內小組班包括彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，新手、零運動基礎都適合。中環站 C 出口 3 分鐘，觀塘 Fitzion Base。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta name="twitter:title" content="FitMove HK｜中環・觀塘室內運動班時間表 — 彈床、HIIT、TRX 小組課程" />
+    <meta name="twitter:description" content="室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。新手、零運動基礎都適合。$98 試堂，WhatsApp 查詢 5226 2757。" />
     <meta name="twitter:image" content="https://fitmovehk.com/assets/hero.jpg" />
-
-
-
-
-
-
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -680,6 +674,33 @@
         color: var(--accent-strong); text-decoration: none; min-height: 44px; margin-bottom: 10px;
       }
       .back-link:hover { text-decoration: underline; }
+      /* Back-to-home: prominent button at top of sub-pages (schedule / blog) */
+      .back-home-wrap { margin-bottom: 22px; }
+      .back-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 56px; padding: 14px 30px; border-radius: 999px;
+        background: var(--accent); color: var(--accent-ink);
+        font-weight: 900; font-size: 17px; text-decoration: none;
+        box-shadow: 0 8px 20px rgba(2,132,199,.28);
+      }
+      .back-home-btn:hover { filter: brightness(1.07); text-decoration: none; }
+      .back-home-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .back-home-btn { width: 100%; min-height: 60px; font-size: 18px; padding: 16px 24px; }
+      }
+      /* Footer back-to-home link (shown on every page) */
+      .foot-home { margin-top: 34px; }
+      .foot-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 12px 26px; border-radius: 999px;
+        border: 2px solid currentColor; color: inherit;
+        font-weight: 900; font-size: 16.5px; text-decoration: none;
+      }
+      .foot-home-btn:hover { text-decoration: none; opacity: .82; }
+      .foot-home-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .foot-home-btn { width: 100%; min-height: 56px; font-size: 17px; }
+      }
       .article-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 14.5px; color: var(--ink-soft); margin-bottom: 14px; }
       .article-meta .date { font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: .05em; color: var(--accent-strong); }
       .article-sheet h1 { font-size: clamp(27px, 5vw, 38px); line-height: 1.35; font-weight: 900; margin: 0 0 16px; }
@@ -712,16 +733,17 @@
         </div>
         <button class="nav-toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false">☰</button>
         <nav class="main" id="mainNav" aria-label="主要導覽">
-          <a href="index.html" data-route="home" class="nav-active" data-key="nav_home">首頁</a>
-          <a href="schedule.html" data-route="schedule" data-key="nav_schedule">時間表</a>
-          <a href="blog.html" data-route="blog" data-key="nav_blog">文章</a>
-          <a href="index.html#trial" data-route="trial" data-key="nav_trial">$98 試堂</a>
+          <a href="index.html" data-key="nav_home" class="nav-active">首頁</a>
+          <a href="schedule.html" data-key="nav_schedule">時間表</a>
+          <a href="blog.html" data-key="nav_blog">文章</a>
+          <a href="#trial" data-key="nav_trial">$98 試堂</a>
           <a class="btn btn-wa btn-sm" data-wa="general" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="nav_wa">WhatsApp 查詢</a>
         </nav>
       </div>
     </header>
 
     <main id="top">
+      <!-- Hero -->
       <div class="hero" id="hero">
         <div class="hero-photo">
           <img src="assets/hero.jpg" alt="FitMove HK 彈床班上堂實況：學員喺室內跟住教練喺迷你彈床上運動" />
@@ -742,7 +764,7 @@
       </div>
 
       <!-- Classes -->
-<section id="classes">
+      <section id="classes">
         <div class="wrap">
           <div class="sec-head reveal">
             <h2 data-key="classes_h2">課程一覽</h2>
@@ -809,8 +831,8 @@
         </div>
       </section>
 
-      <!-- Schedule -->
-<section class="loc-band" id="central">
+      <!-- Central landing -->
+      <section class="loc-band" id="central">
         <div class="wrap loc-grid">
           <div class="reveal">
             <h2 data-key="central_h2">中環室內運動班</h2>
@@ -834,7 +856,7 @@
       </section>
 
       <!-- Kwun Tong landing -->
-<section class="loc-band alt" id="kwuntong">
+      <section class="loc-band alt" id="kwuntong">
         <div class="wrap loc-grid">
           <div class="loc-photo reveal">
             <img src="assets/class-trampoline.jpg" alt="觀塘 Fitzion Base 觀塘室內運動班彈床堂上堂情況" loading="lazy" />
@@ -858,7 +880,7 @@
       </section>
 
       <!-- Trial -->
-<section id="trial">
+      <section id="trial">
         <div class="wrap">
           <div class="sec-head reveal">
             <div class="price-line"><span class="price lat">$98</span><h2 style="margin:0" data-key="trial_h2">試堂體驗</h2></div>
@@ -884,8 +906,8 @@
         </div>
       </section>
 
-      <!-- Blog -->
-<section class="tight" id="faq">
+      <!-- FAQ -->
+      <section class="tight" id="faq">
         <div class="wrap">
           <div class="sec-head reveal">
             <h2 data-key="faq_h2">常見問題</h2>
@@ -914,8 +936,8 @@
           </div>
         </div>
       </section>
-    </main>
-
+    
+      </main>
     <footer class="site">
       <div class="wrap">
         <div class="foot-grid">
@@ -936,11 +958,11 @@
             <h4 data-key="foot_links_h">快速連結</h4>
             <ul>
               <li><a href="index.html" data-key="nav_home">首頁</a></li>
-              <li><a href="index.html#classes" data-key="nav_classes">課程一覽</a></li>
+              <li><a href="#classes" data-key="nav_classes">課程一覽</a></li>
               <li><a href="schedule.html" data-key="nav_schedule">時間表</a></li>
-              <li><a href="index.html#central" data-key="foot_central_link">中環室內運動班</a></li>
-              <li><a href="index.html#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
-              <li><a href="index.html#trial" data-key="foot_trial_link">$98 試堂</a></li>
+              <li><a href="#central" data-key="foot_central_link">中環室內運動班</a></li>
+              <li><a href="#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
+              <li><a href="#trial" data-key="foot_trial_link">$98 試堂</a></li>
               <li><a href="blog.html" data-key="nav_blog">文章</a></li>
               <li><a href="blog.html#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
               <li><a href="https://wa.me/85252262757" target="_blank" rel="noopener">WhatsApp 5226 2757</a></li>
@@ -948,15 +970,17 @@
             </ul>
           </div>
         </div>
+        <div class="foot-home">
+          <a class="foot-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
+        </div>
         <p class="foot-note" data-key="foot_note">© 2026 FitMove HK. 課程時間及收費以 WhatsApp 查詢確認為準。</p>
       </div>
     </footer>
-
     <a class="wa-float" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-wa="general" data-key="wa_float">WhatsApp 查詢</a>
-
     <script>
       (function () {
         var EN = {
+          back_home: "← Back to Home",
           nav_home: "Home",
           nav_classes: "Classes",
           nav_schedule: "Timetable",

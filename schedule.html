@@ -11,7 +11,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#fffbe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#201a05" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" id="canonicalLink" href="https://fitmovehk.com/schedule.html" />
+    <link rel="canonical" href="https://fitmovehk.com/schedule.html" />
     <link rel="alternate" hreflang="zh-Hant-HK" href="https://fitmovehk.com/schedule.html" />
     <link rel="alternate" hreflang="en" href="https://fitmovehk.com/schedule.html" />
     <link rel="alternate" hreflang="x-default" href="https://fitmovehk.com/schedule.html" />
@@ -28,120 +28,130 @@
     <meta name="twitter:title" content="課程時間表｜FitMove HK — 中環・觀塘 2026 年 12 月班次" />
     <meta name="twitter:description" content="FitMove HK 2026 年 12 月課程時間表：觀塘 Fitzion Base 及中環 BZ Central 官方海報、按日期快速搵堂同逐日文字版時間表，每堂可直接 WhatsApp 5226 2757 查詢空位留位。" />
     <meta name="twitter:image" content="https://fitmovehk.com/assets/hero.jpg" />
-
-
-
-
-
-
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://fitmovehk.com/#website",
+      "url": "https://fitmovehk.com/",
+      "name": "FitMove HK",
+      "alternateName": [
+        "FitMove",
+        "Fitzion Base",
+        "BZ Central"
+      ],
+      "inLanguage": [
+        "zh-Hant-HK",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://fitmovehk.com/#organization"
+      }
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#organization",
+      "name": "FitMove HK",
+      "url": "https://fitmovehk.com/",
+      "telephone": "+85252262757",
+      "priceRange": "$98 起",
+      "image": "https://fitmovehk.com/assets/hero.jpg",
+      "description": "中環及觀塘室內小組運動班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，適合新手及零運動基礎人士，附最新時間表。",
+      "location": [
         {
-          "@type": "WebSite",
-          "@id": "https://fitmovehk.com/#website",
-          "url": "https://fitmovehk.com/",
-          "name": "FitMove HK",
-          "alternateName": ["FitMove", "Fitzion Base", "BZ Central"],
-          "inLanguage": ["zh-Hant-HK", "en"],
-          "publisher": { "@id": "https://fitmovehk.com/#organization" }
+          "@id": "https://fitmovehk.com/#central"
         },
         {
-          "@type": "ExerciseGym",
-          "@id": "https://fitmovehk.com/#organization",
-          "name": "FitMove HK",
-          "url": "https://fitmovehk.com/",
-          "telephone": "+85252262757",
-          "priceRange": "$98 起",
-          "image": "https://fitmovehk.com/assets/hero.jpg",
-          "description": "中環及觀塘室內小組運動班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，適合新手及零運動基礎人士，附最新時間表。",
-          "location": [
-            { "@id": "https://fitmovehk.com/#central" },
-            { "@id": "https://fitmovehk.com/#kwuntong" }
+          "@id": "https://fitmovehk.com/#kwuntong"
+        }
+      ],
+      "makesOffer": {
+        "@type": "Offer",
+        "name": "試堂體驗",
+        "description": "中環或觀塘室內小組運動班試堂一堂，經 WhatsApp 預約留位。",
+        "price": "98",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://fitmovehk.com/#trial"
+      }
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#central",
+      "name": "FitMove HK 中環店（BZ Central）",
+      "branchOf": {
+        "@id": "https://fitmovehk.com/#organization"
+      },
+      "telephone": "+85252262757",
+      "url": "https://fitmovehk.com/#central",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=中環砵典乍街24-26號寶城大廈",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "砵典乍街24-26號寶城大廈1樓及4樓全層（近中環站C出口）",
+        "addressLocality": "中環",
+        "addressRegion": "香港島",
+        "addressCountry": "HK"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
           ],
-          "makesOffer": {
-            "@type": "Offer",
-            "name": "試堂體驗",
-            "description": "中環或觀塘室內小組運動班試堂一堂，經 WhatsApp 預約留位。",
-            "price": "98",
-            "priceCurrency": "HKD",
-            "availability": "https://schema.org/InStock",
-            "url": "https://fitmovehk.com/#trial"
-          }
+          "opens": "11:00",
+          "closes": "20:45"
+        }
+      ]
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#kwuntong",
+      "name": "Fitzion Base 觀塘店（FitMove HK）",
+      "branchOf": {
+        "@id": "https://fitmovehk.com/#organization"
+      },
+      "telephone": "+85252262757",
+      "url": "https://fitmovehk.com/#kwuntong",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=觀塘駿業街41號日昇亞太中心",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "駿業街41號日昇亞太中心21樓1室",
+        "addressLocality": "觀塘",
+        "addressRegion": "九龍",
+        "addressCountry": "HK"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "12:10",
+          "closes": "20:30"
         },
         {
-          "@type": "ExerciseGym",
-          "@id": "https://fitmovehk.com/#central",
-          "name": "FitMove HK 中環店（BZ Central）",
-          "branchOf": { "@id": "https://fitmovehk.com/#organization" },
-          "telephone": "+85252262757",
-          "url": "https://fitmovehk.com/#central",
-          "hasMap": "https://www.google.com/maps/search/?api=1&query=中環砵典乍街24-26號寶城大廈",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "砵典乍街24-26號寶城大廈1樓及4樓全層（近中環站C出口）",
-            "addressLocality": "中環",
-            "addressRegion": "香港島",
-            "addressCountry": "HK"
-          },
-          "openingHoursSpecification": [
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "11:00", "closes": "20:45" }
-          ]
-        },
-        {
-          "@type": "ExerciseGym",
-          "@id": "https://fitmovehk.com/#kwuntong",
-          "name": "Fitzion Base 觀塘店（FitMove HK）",
-          "branchOf": { "@id": "https://fitmovehk.com/#organization" },
-          "telephone": "+85252262757",
-          "url": "https://fitmovehk.com/#kwuntong",
-          "hasMap": "https://www.google.com/maps/search/?api=1&query=觀塘駿業街41號日昇亞太中心",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "駿業街41號日昇亞太中心21樓1室",
-            "addressLocality": "觀塘",
-            "addressRegion": "九龍",
-            "addressCountry": "HK"
-          },
-          "openingHoursSpecification": [
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "12:10", "closes": "20:30" },
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:50", "closes": "16:50" }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://fitmovehk.com/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "完全冇運動底子，跟唔跟得到？",
-              "acceptedAnswer": { "@type": "Answer", "text": "跟得到。我哋中環同觀塘嘅室內運動班全部係小組教學，每個動作教練都會示範，仲會按你嘅狀態俾簡化版或者進階版。好多學員都係零運動基礎開始，慢慢就跟得上。" }
-            },
-            {
-              "@type": "Question",
-              "name": "彈床班會唔會好傷膝？",
-              "acceptedAnswer": { "@type": "Answer", "text": "彈床本身有卸力作用，對關節嘅衝擊比喺硬地跳低好多，所以彈床班反而係唔少人嘅燃脂入門選擇。如果你本身膝頭有傷患，報名嗰陣同我哋講聲，教練會再幫你調整。" }
-            },
-            {
-              "@type": "Question",
-              "name": "中環店同觀塘店有咩分別？",
-              "acceptedAnswer": { "@type": "Answer", "text": "課程種類一樣，都有彈床、HIIT、TRX、燃脂同伸展班。中環店喺砵典乍街寶城大廈，中環站 C 出口行 3 分鐘；觀塘店係 Fitzion Base，喺駿業街日昇亞太中心。揀近你返工或者住嗰區就得。" }
-            },
-            {
-              "@type": "Question",
-              "name": "點樣報名同查時間表？",
-              "acceptedAnswer": { "@type": "Answer", "text": "「時間表」頁有中環同觀塘最新一個月嘅班次表（連官方海報）。揀好日子之後 WhatsApp 5226 2757 確認空位同留位；班次會按報名情況調整，以 WhatsApp 確認嘅時間為準。" }
-            },
-            {
-              "@type": "Question",
-              "name": "上堂要帶啲咩？",
-              "acceptedAnswer": { "@type": "Answer", "text": "運動衫、運動鞋（部分伸展／Pilates 堂可赤腳或著襪）、水樽同毛巾就夠。彈床、TRX 等器材由 studio 提供，唔使自己帶。" }
-            }
-          ]
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:50",
+          "closes": "16:50"
         }
       ]
     }
+  ]
+}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -680,6 +690,33 @@
         color: var(--accent-strong); text-decoration: none; min-height: 44px; margin-bottom: 10px;
       }
       .back-link:hover { text-decoration: underline; }
+      /* Back-to-home: prominent button at top of sub-pages (schedule / blog) */
+      .back-home-wrap { margin-bottom: 22px; }
+      .back-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 56px; padding: 14px 30px; border-radius: 999px;
+        background: var(--accent); color: var(--accent-ink);
+        font-weight: 900; font-size: 17px; text-decoration: none;
+        box-shadow: 0 8px 20px rgba(2,132,199,.28);
+      }
+      .back-home-btn:hover { filter: brightness(1.07); text-decoration: none; }
+      .back-home-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .back-home-btn { width: 100%; min-height: 60px; font-size: 18px; padding: 16px 24px; }
+      }
+      /* Footer back-to-home link (shown on every page) */
+      .foot-home { margin-top: 34px; }
+      .foot-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 12px 26px; border-radius: 999px;
+        border: 2px solid currentColor; color: inherit;
+        font-weight: 900; font-size: 16.5px; text-decoration: none;
+      }
+      .foot-home-btn:hover { text-decoration: none; opacity: .82; }
+      .foot-home-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .foot-home-btn { width: 100%; min-height: 56px; font-size: 17px; }
+      }
       .article-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 14.5px; color: var(--ink-soft); margin-bottom: 14px; }
       .article-meta .date { font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: .05em; color: var(--accent-strong); }
       .article-sheet h1 { font-size: clamp(27px, 5vw, 38px); line-height: 1.35; font-weight: 900; margin: 0 0 16px; }
@@ -712,18 +749,22 @@
         </div>
         <button class="nav-toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false">☰</button>
         <nav class="main" id="mainNav" aria-label="主要導覽">
-          <a href="index.html" data-route="home" data-key="nav_home">首頁</a>
-          <a href="schedule.html" data-route="schedule" class="nav-active" data-key="nav_schedule">時間表</a>
-          <a href="blog.html" data-route="blog" data-key="nav_blog">文章</a>
-          <a href="index.html#trial" data-route="trial" data-key="nav_trial">$98 試堂</a>
+          <a href="index.html" data-key="nav_home">首頁</a>
+          <a href="schedule.html" data-key="nav_schedule" class="nav-active">時間表</a>
+          <a href="blog.html" data-key="nav_blog">文章</a>
+          <a href="index.html#trial" data-key="nav_trial">$98 試堂</a>
           <a class="btn btn-wa btn-sm" data-wa="general" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="nav_wa">WhatsApp 查詢</a>
         </nav>
       </div>
     </header>
 
     <main id="top">
+      <!-- Schedule -->
       <section id="schedule">
         <div class="wrap">
+          <div class="back-home-wrap">
+            <a class="back-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
+          </div>
           <div class="sec-head reveal">
             <h2 data-key="sched_h2">課程時間表</h2>
             <div class="sched-intro" data-key="sched_p"><span class="sched-intro-lead">以下係 2026 年 12 月時間表：</span><ul class="points"><li>先睇 4 張官方海報（中環第 1–4 週、觀塘第 1–5 週）</li><li>想慢慢對逐日班次，撳開海報下面嘅文字版時間表就得，唔使一直碌落去</li><li>所有課堂以 APP 系統顯示為準；小組班名額有限，WhatsApp 5226 2757 確認空位同留位</li></ul></div>
@@ -895,9 +936,8 @@
         </div>
       </section>
 
-      <!-- Central landing -->
-    </main>
-
+      
+      </main>
     <footer class="site">
       <div class="wrap">
         <div class="foot-grid">
@@ -930,15 +970,17 @@
             </ul>
           </div>
         </div>
+        <div class="foot-home">
+          <a class="foot-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
+        </div>
         <p class="foot-note" data-key="foot_note">© 2026 FitMove HK. 課程時間及收費以 WhatsApp 查詢確認為準。</p>
       </div>
     </footer>
-
     <a class="wa-float" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-wa="general" data-key="wa_float">WhatsApp 查詢</a>
-
     <script>
       (function () {
         var EN = {
+          back_home: "← Back to Home",
           nav_home: "Home",
           nav_classes: "Classes",
           nav_schedule: "Timetable",
@@ -1172,7 +1214,7 @@
           var ogTitle = document.querySelector('meta[property="og:title"]');
           if (ogTitle) ogTitle.setAttribute('content', META[currentLang].title);
           var ogDesc = document.querySelector('meta[property="og:description"]');
-          if (ogDesc) ogDesc.setAttribute('content', currentLang === 'en' ? "Indoor small-group classes: trampoline, HIIT, TRX, CardioStep, Mat Pilates, fat-burn & stretching, with the latest timetable. Beginner-friendly. $98 trial — WhatsApp 5226 2757." : "室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。新手、零運動基礎都適合。$98 試堂，WhatsApp 查詢 5226 2757。");
+          if (ogDesc) ogDesc.setAttribute('content', currentLang === 'en' ? "FitMove HK December 2026 class timetable: official posters, a date picker and day-by-day text timetables for Kwun Tong Fitzion Base and Central BZ Central. Enquire and reserve via WhatsApp 5226 2757." : "FitMove HK 2026 年 12 月課程時間表：觀塘 Fitzion Base 及中環 BZ Central 官方海報、按日期快速搵堂同逐日文字版時間表，每堂可直接 WhatsApp 5226 2757 查詢空位留位。");
           document.querySelectorAll('[data-wa]').forEach(function (a) {
             var kind = a.getAttribute('data-wa') || 'general';
             var msg = (WA_MSG[currentLang] && WA_MSG[currentLang][kind]) || WA_MSG[currentLang].general;
