@@ -11,12 +11,12 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#fffbe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#201a05" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" href="https://fitmovehk.com/" />
+    <link rel="canonical" id="canonicalLink" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="zh-Hant-HK" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="en" href="https://fitmovehk.com/" />
     <link rel="alternate" hreflang="x-default" href="https://fitmovehk.com/" />
     <meta property="og:title" content="FitMove HK｜中環・觀塘室內運動班時間表" />
-    <meta property="og:description" content="室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。新手、零運動基礎都適合。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta property="og:description" content="FitMove HK 提供中環室內運動班及觀塘室內運動班，附最新時間表：室內小組班包括彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，新手、零運動基礎都適合。中環站 C 出口 3 分鐘，觀塘 Fitzion Base。$98 試堂，WhatsApp 查詢 5226 2757。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://fitmovehk.com/" />
     <meta property="og:site_name" content="FitMove HK" />
@@ -26,15 +26,14 @@
     <meta property="og:image:alt" content="FitMove HK 中環・觀塘室內小組運動班上堂實況" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="FitMove HK｜中環・觀塘室內運動班時間表" />
-    <meta name="twitter:description" content="室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta name="twitter:description" content="FitMove HK 提供中環室內運動班及觀塘室內運動班，附最新時間表：室內小組班包括彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，新手、零運動基礎都適合。中環站 C 出口 3 分鐘，觀塘 Fitzion Base。$98 試堂，WhatsApp 查詢 5226 2757。" />
     <meta name="twitter:image" content="https://fitmovehk.com/assets/hero.jpg" />
-    <meta property="article:published_time" content="2026-12-01" />
-    <meta property="article:section" content="中環 BZ Central" />
-    <meta property="article:tag" content="中環運動班" />
-    <meta property="article:tag" content="午休運動" />
-    <meta property="article:tag" content="FitMove HK 時間表" />
-    <meta property="article:tag" content="Kwan 教練" />
-    <meta property="article:tag" content="觀塘分店時間表" />
+
+
+
+
+
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -132,7 +131,7 @@
             {
               "@type": "Question",
               "name": "點樣報名同查時間表？",
-              "acceptedAnswer": { "@type": "Answer", "text": "本頁「時間表」區有中環同觀塘最新一個月嘅班次表（連官方海報）。揀好日子之後 WhatsApp 5226 2757 確認空位同留位；班次會按報名情況調整，以 WhatsApp 確認嘅時間為準。" }
+              "acceptedAnswer": { "@type": "Answer", "text": "「時間表」頁有中環同觀塘最新一個月嘅班次表（連官方海報）。揀好日子之後 WhatsApp 5226 2757 確認空位同留位；班次會按報名情況調整，以 WhatsApp 確認嘅時間為準。" }
             },
             {
               "@type": "Question",
@@ -140,20 +139,6 @@
               "acceptedAnswer": { "@type": "Answer", "text": "運動衫、運動鞋（部分伸展／Pilates 堂可赤腳或著襪）、水樽同毛巾就夠。彈床、TRX 等器材由 studio 提供，唔使自己帶。" }
             }
           ]
-        },
-        {
-          "@type": "BlogPosting",
-          "@id": "https://fitmovehk.com/#article-central-lunch-40min",
-          "mainEntityOfPage": "https://fitmovehk.com/#article-central-lunch-40min",
-          "headline": "中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂",
-          "description": "可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。Kwan 教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。",
-          "datePublished": "2026-12-01",
-          "dateModified": "2026-12-01",
-          "inLanguage": "zh-Hant-HK",
-          "keywords": "中環運動班, 午休運動, FitMove HK 時間表, Kwan 教練, 觀塘分店時間表",
-          "articleSection": "中環 BZ Central",
-          "author": { "@type": "Person", "name": "Kwan 教練" },
-          "publisher": { "@id": "https://fitmovehk.com/#organization" }
         }
       ]
     }
@@ -235,6 +220,7 @@
         display: inline-flex; align-items: center;
       }
       nav.main a:hover { background: var(--surface-2); }
+      nav.main a.nav-active { background: var(--surface-2); color: var(--accent-strong); box-shadow: inset 0 -3px 0 var(--accent); border-radius: 8px 8px 0 0; }
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 8px;
         min-height: 48px; padding: 12px 22px; border-radius: 999px;
@@ -645,6 +631,17 @@
         .date-input { min-height: 52px; font-size: 17px; }
       }
 
+      /* Schedule: two stacked branch blocks (Kwun Tong first, then Central),
+         each with its own posters, date finder and text timetable */
+      .branch-group { margin-top: 54px; }
+      #schedule .sec-head + .branch-group { margin-top: 4px; }
+      .branch-sec-title {
+        font-size: clamp(24px, 4vw, 30px); font-weight: 900; margin: 0 0 16px;
+        padding-bottom: 10px; border-bottom: 3px solid var(--surface-2);
+      }
+      .branch-group .sched-branch { margin-top: 30px; }
+      .branch-group .app-sched { margin-top: 22px; }
+
       /* ---------- Blog / Article ---------- */
       .blog-card {
         background: var(--surface); border: 1px solid var(--line);
@@ -705,7 +702,7 @@
   <body>
     <header class="site">
       <div class="wrap header-in">
-        <a class="brand" href="#top" aria-label="FitMove HK 首頁">
+        <a class="brand" href="index.html" aria-label="FitMove HK 首頁">
           <span class="name">FIT<em>MOVE</em> HK</span>
           <span class="dom lat">fitmovehk.com</span>
         </a>
@@ -715,21 +712,17 @@
         </div>
         <button class="nav-toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false">☰</button>
         <nav class="main" id="mainNav" aria-label="主要導覽">
-          <a href="#classes" data-key="nav_classes">課程一覽</a>
-          <a href="#schedule" data-key="nav_schedule">時間表</a>
-          <a href="#central" data-key="nav_central">中環店</a>
-          <a href="#kwuntong" data-key="nav_kwuntong">觀塘店</a>
-          <a href="#trial" data-key="nav_trial">試堂</a>
-          <a href="#blog" data-key="nav_blog">文章</a>
-          <a href="#faq" data-key="nav_faq">常見問題</a>
+          <a href="index.html" data-route="home" class="nav-active" data-key="nav_home">首頁</a>
+          <a href="schedule.html" data-route="schedule" data-key="nav_schedule">時間表</a>
+          <a href="blog.html" data-route="blog" data-key="nav_blog">文章</a>
+          <a href="index.html#trial" data-route="trial" data-key="nav_trial">$98 試堂</a>
           <a class="btn btn-wa btn-sm" data-wa="general" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="nav_wa">WhatsApp 查詢</a>
         </nav>
       </div>
     </header>
 
     <main id="top">
-      <!-- Hero -->
-      <div class="hero">
+      <div class="hero" id="hero">
         <div class="hero-photo">
           <img src="assets/hero.jpg" alt="FitMove HK 彈床班上堂實況：學員喺室內跟住教練喺迷你彈床上運動" />
         </div>
@@ -741,7 +734,7 @@
             <p class="hero-meta" data-key="hero_meta">中環・觀塘 <span class="sep">|</span> 新手友善 <span class="sep">|</span> 專業教練指導</p>
             <div class="cta-row">
               <a class="btn btn-trial" href="https://wa.me/85252262757?text=%E6%88%91%E5%96%BA%20FitMove%20HK%20%E7%9D%87%E5%88%B0%EF%BC%8C%E6%88%91%E6%83%B3%E5%95%8F%20FitMove%20HK%20%2498%20%E8%A9%A6%E5%A0%82" target="_blank" rel="noopener" data-key="hero_trial">HK$98 首次試堂體驗</a>
-              <a class="btn btn-sched" href="#schedule" data-key="hero_sched">查看最新課程時間表</a>
+              <a class="btn btn-sched" href="schedule.html" data-key="hero_sched">查看最新課程時間表</a>
             </div>
             <p class="hero-fine" data-key="hero_fine">零基礎適合 ・ 小組教學 ・ 強度可調</p>
           </div>
@@ -749,11 +742,11 @@
       </div>
 
       <!-- Classes -->
-      <section id="classes">
+<section id="classes">
         <div class="wrap">
           <div class="sec-head reveal">
             <h2 data-key="classes_h2">課程一覽</h2>
-            <p class="stack-lines" data-key="classes_p"><span>唔使跑街，室內一樣爆汗燃脂。</span><span>七款主力課堂，由爆汗燃脂到放鬆伸展，一星期點排都得。</span><span>中環同觀塘兩店都有開班。</span><span>最新時間表喺下面「時間表」區，空位以 WhatsApp 確認為準。</span></p>
+            <p class="stack-lines" data-key="classes_p"><span>唔使跑街，室內一樣爆汗燃脂。</span><span>七款主力課堂，由爆汗燃脂到放鬆伸展，一星期點排都得。</span><span>中環同觀塘兩店都有開班。</span><span>最新時間表喺「時間表」頁，空位以 WhatsApp 確認為準。</span></p>
           </div>
           <div class="class-grid">
             <article class="class-card reveal">
@@ -817,174 +810,7 @@
       </section>
 
       <!-- Schedule -->
-      <section id="schedule">
-        <div class="wrap">
-          <div class="sec-head reveal">
-            <h2 data-key="sched_h2">課程時間表</h2>
-            <div class="sched-intro" data-key="sched_p"><span class="sched-intro-lead">以下係 2026 年 12 月時間表：</span><ul class="points"><li>先睇 4 張官方海報（中環第 1–4 週、觀塘第 1–5 週）</li><li>想慢慢對逐日班次，撳開海報下面嘅文字版時間表就得，唔使一直碌落去</li><li>所有課堂以 APP 系統顯示為準；小組班名額有限，WhatsApp 5226 2757 確認空位同留位</li></ul></div>
-          </div>
-
-          <div class="branch-picker">
-            <label class="filter-label" for="branchSelect" data-app-zh="揀分店" data-app-en="CHOOSE LOCATION">揀分店</label>
-            <select class="branch-select" id="branchSelect" aria-label="選擇分店 Choose a location">
-              <option value="all" data-app-zh="全部分店（中環 ＋ 觀塘）" data-app-en="All locations (Central + Kwun Tong)">全部分店（中環 ＋ 觀塘）</option>
-              <option value="central" data-app-zh="中環 BZ Central" data-app-en="Central · BZ Central">中環 BZ Central</option>
-              <option value="kwuntong" data-app-zh="觀塘 Fitzion Base" data-app-en="Kwun Tong · Fitzion Base">觀塘 Fitzion Base</option>
-            </select>
-          </div>
-
-          <!-- App-style interactive schedule finder (data mirrors the text timetable below) -->
-          <div class="app-sched" id="appSchedule">
-            <div class="app-sched-head">
-              <div>
-                <h3 data-app-zh="快速搵堂" data-app-en="Find a Class Fast">快速搵堂</h3>
-                <p data-app-zh="揀課程同日子，即刻篩出啱你嘅班；分店用上面個選單揀，每堂都可以直接 WhatsApp 查詢有冇位。" data-app-en="Pick a class type and a date to filter instantly — choose the location in the menu above. Every class has a one-tap WhatsApp enquiry.">揀課程同日子，即刻篩出啱你嘅班；分店用上面個選單揀，每堂都可以直接 WhatsApp 查詢有冇位。</p>
-              </div>
-              <button type="button" class="btn-today" id="todayBtn" data-app-zh="📅 今日課程" data-app-en="📅 Today's Classes">📅 今日課程</button>
-            </div>
-            <div class="filter-block">
-              <p class="filter-label" data-app-zh="課程" data-app-en="CLASS TYPE">課程</p>
-              <div class="pill-row" role="group" aria-label="Class filter" id="coursePills">
-                <button type="button" class="pill active" data-course="all" data-app-zh="全部" data-app-en="All">全部</button>
-                <button type="button" class="pill" data-course="trampoline" data-app-zh="彈床" data-app-en="Trampoline">彈床</button>
-                <button type="button" class="pill" data-course="cardiostep" data-app-zh="CardioStep" data-app-en="CardioStep">CardioStep</button>
-                <button type="button" class="pill" data-course="trx" data-app-zh="TRX" data-app-en="TRX">TRX</button>
-                <button type="button" class="pill" data-course="hiit" data-app-zh="HIIT" data-app-en="HIIT">HIIT</button>
-                <button type="button" class="pill" data-course="pilates" data-app-zh="Mat Pilates" data-app-en="Mat Pilates">Mat Pilates</button>
-                <button type="button" class="pill" data-course="sculpt" data-app-zh="Sculpt Yoga" data-app-en="Sculpt Yoga">Sculpt Yoga</button>
-                <button type="button" class="pill" data-course="stretch" data-app-zh="放鬆伸展" data-app-en="Relaxing Stretch">放鬆伸展</button>
-              </div>
-            </div>
-            <div class="filter-block">
-              <p class="filter-label" data-app-zh="日期" data-app-en="DATE">日期</p>
-              <div class="date-row">
-                <button type="button" class="pill" id="todayPill" data-app-zh="今日" data-app-en="Today">今日</button>
-                <input type="date" class="date-input" id="dateInput" min="2026-12-01" max="2026-12-31" value="2026-12-01" aria-label="選擇日期 Choose a date" />
-              </div>
-            </div>
-            <p class="app-count" id="appCount" aria-live="polite"></p>
-            <div class="app-results" id="appResults"></div>
-          </div>
-
-          <div class="poster-grid poster-top">
-            <figure class="reveal" data-poster-branch="central">
-              <img src="assets/poster-central-w1-2-zh.jpg" data-src-zh="assets/poster-central-w1-2-zh.jpg" data-src-en="assets/poster-central-w1-2-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 1–2 (English version): Central indoor fitness classes — trampoline, step, TRX and Mat Pilates sessions" alt="中環 BZ Central 12月運動班時間表海報 第1至2週：中環室內運動班、彈床、踏板、TRX、Mat Pilates 班次" loading="lazy" />
-              <figcaption data-key="cap_c12">中環 BZ Central 官方時間表海報 — 12 月第 1–2 週</figcaption>
-            </figure>
-            <figure class="reveal" data-poster-branch="central">
-              <img src="assets/poster-central-w3-4-zh.jpg" data-src-zh="assets/poster-central-w3-4-zh.jpg" data-src-en="assets/poster-central-w3-4-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 3–4 (English version): Central indoor fitness classes — trampoline, step, TRX, Mat Pilates and stretch yoga sessions" alt="中環 BZ Central 12月運動班時間表海報 第3至4週：中環室內運動班、彈床、踏板、TRX、Mat Pilates、伸展瑜珈班次" loading="lazy" />
-              <figcaption data-key="cap_c34">中環 BZ Central 官方時間表海報 — 12 月第 3–4 週</figcaption>
-            </figure>
-            <figure class="reveal" data-poster-branch="kwuntong">
-              <img src="assets/poster-kt-w1-2-zh.jpg" data-src-zh="assets/poster-kt-w1-2-zh.jpg" data-src-en="assets/poster-kt-w1-2-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 1–2 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step, TRX and Strength Step sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第1至2週：觀塘室內運動班、彈床、有氧踏板、TRX、肌力踏板班次" loading="lazy" />
-              <figcaption data-key="cap_kt12">觀塘 Fitzion Base 官方時間表海報 — 12 月第 1–2 週</figcaption>
-            </figure>
-            <figure class="reveal" data-poster-branch="kwuntong">
-              <img src="assets/poster-kt-w3-5-zh.jpg" data-src-zh="assets/poster-kt-w3-5-zh.jpg" data-src-en="assets/poster-kt-w3-5-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 3–5 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step and TRX sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第3至5週：觀塘室內運動班、彈床、有氧踏板、TRX 班次" loading="lazy" />
-              <figcaption data-key="cap_kt35">觀塘 Fitzion Base 官方時間表海報 — 12 月第 3–5 週</figcaption>
-            </figure>
-          </div>
-
-          <div class="sched-branch" data-branch-block="central">
-            <h3 data-key="sched_central_h3">中環 BZ Central・12 月時間表</h3>
-            <p class="branch-addr" data-key="sched_central_addr">中環砵典乍街 24-26 號寶城大廈 1 樓及 4 樓全層（近中環站 C 出口）・班次標明 1/F 或 4/F 上堂</p>
-            <details class="sched-details">
-              <summary><span data-key="sched_toggle_central">展開中環文字版時間表</span><span class="summary-hint" data-key="sched_toggle_hint">逐日班次・文字版</span><span class="chev" aria-hidden="true">▾</span></summary>
-              <div class="details-body">
-            <div class="week-label reveal"><span data-key="sched_w12">第 1–2 週</span><span class="lat">DEC 1 – 14</span></div>
-            <div class="day-grid">
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">1</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>11:30–12:10</time><span>1/F 簡易踏板</span></li><li><time>12:30–13:10</time><span>1/F 燃脂彈床</span></li><li><time>13:20–14:00</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 燃脂彈床</span></li><li><time>18:40–19:20</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:10</time><span>1/F 燃脂彈床</span></li><li><time>19:40–20:20</time><span>4/F 有氧踏板 L2</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">2</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:30–13:30</time><span>4/F Mat Pilates</span></li><li><time>12:30–13:30</time><span>1/F TRX＋消脂訓練</span></li><li><time>13:40–14:40</time><span>4/F Mat Pilates</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">3</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>4/F 有氧踏板</span></li><li><time>13:10–13:50</time><span>4/F 有氧踏板</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">4</span><span class="dow">FRI · 五</span></div><ul class="slots"><li><time>11:00–11:40</time><span>1/F 簡易踏板</span></li><li><time>12:00–12:40</time><span>1/F 燃脂彈床</span></li><li><time>13:00–13:40</time><span>1/F 燃脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>19:30–20:25</time><span>1/F 輕鬆伸展</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">5</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 簡易踏板</span></li><li><time>13:00–13:40</time><span>1/F 輕鬆消脂彈床</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">7</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 輕鬆消脂彈床</span></li><li><time>12:00–12:40</time><span>4/F 有氧踏板</span></li><li><time>12:50–13:30</time><span>4/F 有氧踏板</span></li><li><time>13:00–13:55</time><span>1/F 伸展＋核心訓練</span></li><li><time>18:00–18:40</time><span>4/F 有氧踏板</span></li><li><time>18:20–19:20</time><span>1/F TRX＋消脂訓練</span></li><li><time>19:00–19:40</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F 伸展瑜珈</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">8</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>11:30–12:10</time><span>1/F 簡易踏板</span></li><li><time>12:30–13:10</time><span>1/F 燃脂彈床</span></li><li><time>13:20–14:00</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 燃脂彈床</span></li><li><time>18:40–19:20</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:10</time><span>1/F 肌力彈床</span></li><li><time>19:40–20:20</time><span>4/F 有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">9</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:00–12:55</time><span>1/F TRX＋消脂訓練</span></li><li><time>12:10–12:50</time><span>4/F 有氧踏板</span></li><li><time>13:05–14:00</time><span>1/F TRX＋消脂訓練</span></li><li><time>13:10–13:50</time><span>4/F 有氧踏板</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">10</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:30–13:30</time><span>4/F Mat Pilates</span></li><li><time>13:40–14:40</time><span>4/F Mat Pilates</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>4/F 伸展瑜珈</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">11</span><span class="dow">FRI · 五</span></div><ul class="slots"><li><time>11:00–11:40</time><span>4/F 簡易踏板</span></li><li><time>12:00–12:40</time><span>1/F 燃脂彈床</span></li><li><time>12:00–12:40</time><span>4/F 有氧踏板</span></li><li><time>12:50–13:30</time><span>4/F 有氧踏板</span></li><li><time>13:00–13:40</time><span>1/F 燃脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">12</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 簡易踏板</span></li><li><time>13:00–13:40</time><span>1/F 輕鬆消脂彈床</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">13</span><span class="dow">SUN · 日</span></div><p class="day-note">15:00–19:30 BZ 聖誕 Party（運動・玩樂・美食・健康 Tips・抽獎）— 地點：中環 BZC，向教練報名</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">14</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 輕鬆消脂彈床</span></li><li><time>12:00–12:40</time><span>4/F 有氧踏板</span></li><li><time>12:50–13:30</time><span>4/F 有氧踏板</span></li><li><time>13:00–13:55</time><span>1/F 伸展＋核心訓練</span></li><li><time>18:00–18:40</time><span>4/F 有氧踏板</span></li><li><time>18:20–19:20</time><span>1/F TRX＋消脂訓練</span></li><li><time>19:00–19:40</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F 伸展瑜珈</span></li></ul></div>
-            </div>
-            <div class="week-label reveal"><span data-key="sched_w34c">第 3–4 週</span><span class="lat">DEC 15 – 31</span></div>
-            <div class="day-grid">
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">15</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>11:30–12:10</time><span>1/F 簡易踏板</span></li><li><time>12:30–13:10</time><span>1/F 燃脂彈床</span></li><li><time>13:20–14:00</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 燃脂彈床</span></li><li><time>18:40–19:20</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:10</time><span>1/F 燃脂彈床</span></li><li><time>19:40–20:20</time><span>4/F 有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">16</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>4/F 有氧踏板</span></li><li><time>12:30–13:30</time><span>1/F TRX＋消脂訓練</span></li><li><time>13:10–13:50</time><span>4/F 有氧踏板</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">17</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:15–13:15</time><span>4/F Mat Pilates</span></li><li><time>13:20–14:20</time><span>4/F Mat Pilates</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>4/F 伸展瑜珈</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">18</span><span class="dow">FRI · 五</span></div><ul class="slots"><li><time>11:00–11:40</time><span>1/F 簡易踏板</span></li><li><time>12:00–12:40</time><span>1/F 燃脂彈床</span></li><li><time>13:00–13:40</time><span>1/F 燃脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 燃脂彈床</span></li><li><time>19:30–20:10</time><span>1/F 燃脂彈床</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">19</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 簡易踏板</span></li><li><time>13:00–13:40</time><span>1/F 燃脂彈床</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">21</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:00–12:40</time><span>4/F 有氧踏板</span></li><li><time>12:30–13:30</time><span>1/F TRX＋消脂訓練</span></li><li><time>12:50–13:30</time><span>4/F 有氧踏板</span></li><li><time>18:00–18:40</time><span>4/F 有氧踏板</span></li><li><time>18:20–19:20</time><span>1/F TRX＋消脂訓練</span></li><li><time>19:00–19:40</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F 伸展瑜珈</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">22</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>11:30–12:10</time><span>1/F 簡易踏板</span></li><li><time>12:30–13:10</time><span>1/F 燃脂彈床</span></li><li><time>13:20–14:00</time><span>1/F 輕鬆消脂彈床</span></li></ul><p class="day-note">冬至快樂 — 晚間休館 Winter Solstice, evening closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">23</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:00–12:55</time><span>1/F TRX＋消脂訓練</span></li><li><time>12:30–13:30</time><span>4/F Mat Pilates</span></li><li><time>13:05–14:00</time><span>1/F TRX＋消脂訓練</span></li><li><time>13:40–14:40</time><span>4/F Mat Pilates</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">24</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>4/F 有氧踏板</span></li><li><time>13:10–13:50</time><span>4/F 有氧踏板</span></li></ul><p class="day-note">只設日間班 Daytime classes only</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">28</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:00–12:40</time><span>1/F 輕鬆消脂彈床</span></li><li><time>12:00–12:40</time><span>4/F 有氧踏板</span></li><li><time>12:50–13:30</time><span>4/F 有氧踏板</span></li><li><time>13:00–13:55</time><span>1/F 伸展＋核心訓練</span></li><li><time>18:00–18:40</time><span>4/F 有氧踏板</span></li><li><time>18:30–19:30</time><span>1/F TRX＋消脂訓練</span></li><li><time>19:00–19:40</time><span>4/F 有氧踏板</span></li><li><time>19:45–20:45</time><span>1/F 伸展＋核心訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">29</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>11:30–12:10</time><span>1/F 簡易踏板</span></li><li><time>12:30–13:10</time><span>1/F 燃脂彈床</span></li><li><time>13:20–14:00</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>1/F 燃脂彈床</span></li><li><time>18:40–19:20</time><span>4/F 有氧踏板 L2</span></li><li><time>19:30–20:10</time><span>1/F 燃脂彈床</span></li><li><time>19:40–20:20</time><span>4/F 有氧踏板 L2</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">30</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:30–13:30</time><span>1/F TRX＋消脂訓練</span></li><li><time>12:30–13:30</time><span>4/F Mat Pilates</span></li><li><time>13:40–14:40</time><span>4/F Mat Pilates</span></li><li><time>18:30–19:10</time><span>1/F 輕鬆消脂彈床</span></li><li><time>18:30–19:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:10</time><span>4/F 有氧踏板</span></li><li><time>19:30–20:30</time><span>1/F TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">31</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>4/F 有氧踏板</span></li><li><time>13:10–13:50</time><span>4/F 有氧踏板</span></li></ul><p class="day-note">只設日間班 Daytime classes only</p></div>
-            </div>
-              </div>
-            </details>
-          </div>
-
-          <div class="sched-branch" data-branch-block="kwuntong">
-            <h3 data-key="sched_kt_h3">觀塘 Fitzion Base・12 月時間表</h3>
-            <p class="branch-addr" data-key="sched_kt_addr">觀塘駿業街 41 號日昇亞太中心 21 樓 1 室・逢星期五休館</p>
-            <details class="sched-details">
-              <summary><span data-key="sched_toggle_kt">展開觀塘文字版時間表</span><span class="summary-hint" data-key="sched_toggle_hint">逐日班次・文字版</span><span class="chev" aria-hidden="true">▾</span></summary>
-              <div class="details-body">
-            <div class="week-label reveal"><span data-key="sched_w12kt">第 1–2 週</span><span class="lat">DEC 1 – 13</span></div>
-            <div class="day-grid">
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">1</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>12:10–12:50</time><span>肌力踏板</span></li><li><time>13:05–14:00</time><span>TRX＋消脂訓練</span></li><li><time>18:00–18:40</time><span>燃脂彈床</span></li><li><time>19:00–20:00</time><span>TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">2</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:05–14:00</time><span>伸展＋核心訓練</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:30</time><span>伸展＋核心訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">3</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>燃脂彈床</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:45–19:25</time><span>有氧踏板</span></li><li><time>19:45–20:25</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">4</span><span class="dow">FRI · 五</span></div><p class="day-note">休館 Closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">5</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>10:50–11:30</time><span>輕鬆消脂彈床</span></li><li><time>11:50–12:30</time><span>有氧踏板</span></li><li><time>14:00–14:40</time><span>有氧踏板</span></li><li><time>14:50–15:50</time><span>TRX＋消脂訓練</span></li><li><time>16:10–16:50</time><span>燃脂彈床</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">6</span><span class="dow">SUN · 日</span></div><p class="day-note">教練訓練日 — 不設課堂 Coach Training, no classes</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">7</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板 L2</span></li><li><time>13:10–13:50</time><span>燃脂彈床</span></li><li><time>18:45–19:25</time><span>輕鬆消脂彈床</span></li><li><time>19:45–20:25</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">8</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>18:00–18:40</time><span>燃脂彈床</span></li><li><time>19:00–19:40</time><span>HIIT 彈床</span></li></ul><p class="day-note">只設晚間班 Evening classes only</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">9</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:10</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">10</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:30</time><span>TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">11</span><span class="dow">FRI · 五</span></div><p class="day-note">休館 Closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">12</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>10:50–11:30</time><span>輕鬆消脂彈床</span></li><li><time>11:50–12:30</time><span>有氧踏板</span></li><li><time>14:00–14:40</time><span>有氧踏板</span></li><li><time>14:50–15:50</time><span>TRX＋消脂訓練</span></li><li><time>16:10–17:10</time><span>伸展＋核心訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">13</span><span class="dow">SUN · 日</span></div><ul class="slots"><li><time>11:00–11:40</time><span>有氧踏板</span></li><li><time>11:50–12:30</time><span>有氧踏板</span></li></ul><p class="day-note">15:00–19:30 BZ 聖誕 Party（運動・玩樂・美食・健康 Tips・抽獎）— 地點：中環 BZC，向教練報名</p></div>
-            </div>
-            <div class="week-label reveal"><span data-key="sched_w35">第 3–5 週</span><span class="lat">DEC 14 – 31</span></div>
-            <div class="day-grid">
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">14</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>18:45–19:25</time><span>輕鬆消脂彈床</span></li><li><time>19:45–20:25</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">15</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>12:10–12:50</time><span>HIIT 彈床</span></li><li><time>13:05–14:00</time><span>TRX＋消脂訓練</span></li><li><time>18:00–18:40</time><span>燃脂彈床</span></li><li><time>19:00–20:00</time><span>TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">16</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:05–14:00</time><span>伸展＋核心訓練</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:30</time><span>伸展＋核心訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">17</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>燃脂彈床</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:45–19:25</time><span>有氧踏板</span></li><li><time>19:45–20:30</time><span>肌力踏板</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">18</span><span class="dow">FRI · 五</span></div><p class="day-note">休館 Closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">19</span><span class="dow">SAT · 六</span></div><ul class="slots"><li><time>10:50–11:30</time><span>輕鬆消脂彈床</span></li><li><time>11:50–12:30</time><span>有氧踏板</span></li><li><time>14:00–14:40</time><span>有氧踏板</span></li><li><time>14:50–15:50</time><span>TRX＋消脂訓練</span></li><li><time>16:10–16:50</time><span>輕鬆消脂彈床</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">20</span><span class="dow">SUN · 日</span></div><ul class="slots"><li><time>10:50–11:30</time><span>有氧踏板</span></li><li><time>11:40–12:20</time><span>有氧踏板</span></li><li><time>12:30–13:30</time><span>TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">21</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板 L2</span></li><li><time>13:10–13:50</time><span>燃脂彈床</span></li><li><time>18:45–19:25</time><span>輕鬆消脂彈床</span></li><li><time>19:45–20:25</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">22</span><span class="dow">TUE · 二</span></div><p class="day-note">冬至快樂 — 休館 Winter Solstice, closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">23</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:10</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">24</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li></ul><p class="day-note">只設日間班 Daytime classes only</p></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">25</span><span class="dow">FRI · 五</span></div><p class="day-note">聖誕假期 — 休館 Christmas, closed</p></div>
-              <div class="day-card special reveal"><div class="day-head"><span class="dnum lat">26</span><span class="dow">SAT · 六</span></div><p class="day-note">聖誕假期 — 休館 Christmas, closed</p></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">27</span><span class="dow">SUN · 日</span></div><ul class="slots"><li><time>10:50–11:30</time><span>輕鬆消脂彈床</span></li><li><time>11:50–12:30</time><span>有氧踏板</span></li><li><time>12:30–13:30</time><span>TRX＋消脂訓練</span></li><li><time>13:50–14:30</time><span>有氧踏板</span></li><li><time>14:40–15:20</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">28</span><span class="dow">MON · 一</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>燃脂彈床</span></li><li><time>18:45–19:25</time><span>輕鬆消脂彈床</span></li><li><time>19:45–20:25</time><span>有氧踏板</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">29</span><span class="dow">TUE · 二</span></div><ul class="slots"><li><time>12:10–12:50</time><span>肌力踏板</span></li><li><time>13:05–14:00</time><span>TRX＋消脂訓練</span></li><li><time>18:00–18:40</time><span>燃脂彈床</span></li><li><time>19:00–20:00</time><span>TRX＋消脂訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">30</span><span class="dow">WED · 三</span></div><ul class="slots"><li><time>12:10–12:50</time><span>有氧踏板</span></li><li><time>13:10–13:50</time><span>有氧踏板</span></li><li><time>18:30–19:10</time><span>有氧踏板</span></li><li><time>19:30–20:30</time><span>伸展＋核心訓練</span></li></ul></div>
-              <div class="day-card reveal"><div class="day-head"><span class="dnum lat">31</span><span class="dow">THU · 四</span></div><ul class="slots"><li><time>12:10–12:50</time><span>燃脂彈床</span></li><li><time>13:10–13:50</time><span>有氧踏板 L2</span></li></ul></div>
-            </div>
-              </div>
-            </details>
-          </div>
-
-          <div class="sched-note reveal">
-            <div data-key="sched_note"><p class="note-lead"><strong>12 月特別安排：</strong></p><ul class="points"><li>中環逢星期日休館（12 月 13 日 15:00–19:30 BZ 聖誕 Party，向教練報名）</li><li>觀塘逢星期五休館，12 月 6 日教練訓練日不設課堂</li><li>12 月 22 日冬至及 12 月 25–26 日聖誕假期休館</li><li>12 月 24 日兩店只設日間班</li><li>所有課堂以 APP 系統顯示為準</li></ul></div>
-            <div class="sched-cta">
-              <a class="btn btn-wa" data-wa="general" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="sched_wa">WhatsApp 查詢空位留位</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Central landing -->
-      <section class="loc-band" id="central">
+<section class="loc-band" id="central">
         <div class="wrap loc-grid">
           <div class="reveal">
             <h2 data-key="central_h2">中環室內運動班</h2>
@@ -1008,7 +834,7 @@
       </section>
 
       <!-- Kwun Tong landing -->
-      <section class="loc-band alt" id="kwuntong">
+<section class="loc-band alt" id="kwuntong">
         <div class="wrap loc-grid">
           <div class="loc-photo reveal">
             <img src="assets/class-trampoline.jpg" alt="觀塘 Fitzion Base 觀塘室內運動班彈床堂上堂情況" loading="lazy" />
@@ -1032,7 +858,7 @@
       </section>
 
       <!-- Trial -->
-      <section id="trial">
+<section id="trial">
         <div class="wrap">
           <div class="sec-head reveal">
             <div class="price-line"><span class="price lat">$98</span><h2 style="margin:0" data-key="trial_h2">試堂體驗</h2></div>
@@ -1059,65 +885,7 @@
       </section>
 
       <!-- Blog -->
-      <section id="blog">
-        <div class="wrap">
-          <div class="sec-head reveal">
-            <h2 data-key="blog_h2">最新文章</h2>
-            <p class="stack-lines" data-key="blog_p"><span>揀堂攻略同實用貼士：</span><span>按返工地點、時間同目標，幫你揀啱中環同觀塘嘅室內小組班。</span></p>
-          </div>
-          <article class="blog-card reveal">
-            <div class="blog-meta">
-              <span class="date lat">2026-12-01</span>
-              <span class="chip hot" data-key="blog_card_branch">分店：中環 BZ Central</span>
-            </div>
-            <h3><a href="#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></h3>
-            <p class="excerpt stack-lines"><span>可以，40 分鐘剛剛好。</span><span>中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。</span></p>
-            <a class="read-more" href="#article-central-lunch-40min"><span data-key="blog_read">閱讀全文</span><span aria-hidden="true">→</span></a>
-          </article>
-        </div>
-      </section>
-
-      <!-- Article 1: 中環午休40分鐘 -->
-      <section class="article-band" id="article-central-lunch-40min">
-        <div class="wrap">
-          <div class="article-sheet reveal">
-            <a class="back-link" href="#blog"><span aria-hidden="true">←</span><span data-key="article_back">返回文章列表</span></a>
-            <div class="article-meta">
-              <span class="date lat">2026-12-01</span>
-              <span data-key="blog_card_branch">分店：中環 BZ Central</span>
-            </div>
-            <h1>中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</h1>
-            <div class="article-body">
-              <p>可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。</p>
-              <p>Kwan 教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。</p>
-              <h2>1. 揀近地鐵站、40分鐘完嘅堂</h2>
-              <p>午休時間最貴係交通。BZ Central 喺中環砵典乍街 24–26 號寶城大廈 1 樓及 4 樓，中環站 C 出口行 3 分鐘就到，唔使轉車唔使行遠路。</p>
-              <p>12 月午市有 11:30 同 12:10 開始嘅堂，例如有氧踏板 Cardio Step、簡易踏板同 Mat Pilates，大多 40 至 50 分鐘完，落堂換返衫仲有時間買個沙律或者飯盒，唔會搞到成個下晝趕頭趕命。</p>
-              <h2>2. 想出汗揀踏板，想放鬆揀 Pilates</h2>
-              <p>朝早開會開到個人散晒，想醒一醒神就揀 Cardio Step，跟住音樂上落踏板，節奏明快，出汗快，下晝冇咁眼瞓。</p>
-              <p>如果嗰日已經好攰，或者膊頭頸緊，就揀 Mat Pilates 或者伸展堂，動作慢啲，集中呼吸同核心，做完個人鬆返，返到寫字樓坐都舒服啲。</p>
-              <p>兩種堂都係小班教學，Kwan 教練睇得到你嘅動作，新手第一次嚟都跟得到。</p>
-              <h2>3. 前一晚準備好，就唔會臨急臨忙</h2>
-              <p>午休運動最常見嘅失敗原因，係唔記得帶衫。</p>
-              <p>建議前一晚將運動衫、毛巾同水樽放入袋，朝早直接帶返公司。唔使帶好多嘢，室內班唔使跑鞋以外嘅裝備。</p>
-              <p>堂前一個鐘食少少香蕉或者三文治就夠，唔好空肚，亦唔好食太飽。</p>
-            </div>
-            <div class="article-cta">
-              <p>想試一堂？去 fitmovehk.com 睇 FitMove HK 12 月時間表，WhatsApp 5226 2757 直接搵 Kwan 教練，講一句「我喺 FitMove HK 睇到，我想問 FitMove HK $98 試堂」就得 — 直接搵 Kwan，唔係經場地報名，Kwan 就知你係由網站嚟。</p>
-              <p>Kwan 會按程度幫你揀堂，新手唔使怕。</p>
-              <p>覆唔到可搵 Cat 教練（6674 8491）。</p>
-              <div class="cta-row">
-                <a class="btn btn-wa" href="https://wa.me/85252262757?text=%E6%88%91%E5%96%BA%20FitMove%20HK%20%E7%9D%87%E5%88%B0%EF%BC%8C%E6%88%91%E6%83%B3%E5%95%8F%20FitMove%20HK%20%2498%20%E8%A9%A6%E5%A0%82" target="_blank" rel="noopener" data-key="article_wa_btn">WhatsApp 5226 2757 搵 Kwan 教練</a>
-                <a class="btn btn-ghost" href="#schedule" data-key="article_sched_btn">睇 12 月時間表</a>
-              </div>
-            </div>
-            <a class="back-link" href="#blog" style="margin-top:22px;margin-bottom:0"><span aria-hidden="true">←</span><span data-key="article_back">返回文章列表</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="tight" id="faq">
+<section class="tight" id="faq">
         <div class="wrap">
           <div class="sec-head reveal">
             <h2 data-key="faq_h2">常見問題</h2>
@@ -1137,7 +905,7 @@
             </details>
             <details>
               <summary data-key="q4">點樣報名同查時間表？</summary>
-              <p class="stack-lines" data-key="a4"><span>本頁「時間表」區有中環同觀塘最新一個月嘅班次表（連官方海報）。</span><span>揀好日子之後 WhatsApp 5226 2757 確認空位同留位；班次會按報名情況調整，以 WhatsApp 確認嘅時間為準。</span></p>
+              <p class="stack-lines" data-key="a4"><span>「時間表」頁有中環同觀塘最新一個月嘅班次表（連官方海報）。</span><span>揀好日子之後 WhatsApp 5226 2757 確認空位同留位；班次會按報名情況調整，以 WhatsApp 確認嘅時間為準。</span></p>
             </details>
             <details>
               <summary data-key="q5">上堂要帶啲咩？</summary>
@@ -1154,6 +922,7 @@
           <div>
             <h4>FITMOVE HK</h4>
             <p data-key="foot_desc">香港室內小組運動班：彈床、HIIT、TRX、燃脂、伸展。<br />新手、零運動基礎都適合。</p>
+            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a>（Kwan 教練）<br />後備：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
             <p class="lat" style="opacity:.65">fitmovehk.com</p>
           </div>
           <div>
@@ -1166,14 +935,16 @@
           <div>
             <h4 data-key="foot_links_h">快速連結</h4>
             <ul>
-              <li><a href="#classes" data-key="nav_classes">課程一覽</a></li>
-              <li><a href="#schedule" data-key="nav_schedule">時間表</a></li>
-              <li><a href="#central" data-key="foot_central_link">中環室內運動班</a></li>
-              <li><a href="#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
-              <li><a href="#trial" data-key="foot_trial_link">$98 試堂</a></li>
-              <li><a href="#blog" data-key="nav_blog">文章</a></li>
-              <li><a href="#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
+              <li><a href="index.html" data-key="nav_home">首頁</a></li>
+              <li><a href="index.html#classes" data-key="nav_classes">課程一覽</a></li>
+              <li><a href="schedule.html" data-key="nav_schedule">時間表</a></li>
+              <li><a href="index.html#central" data-key="foot_central_link">中環室內運動班</a></li>
+              <li><a href="index.html#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
+              <li><a href="index.html#trial" data-key="foot_trial_link">$98 試堂</a></li>
+              <li><a href="blog.html" data-key="nav_blog">文章</a></li>
+              <li><a href="blog.html#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
               <li><a href="https://wa.me/85252262757" target="_blank" rel="noopener">WhatsApp 5226 2757</a></li>
+              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（後備）6674 8491</a></li>
             </ul>
           </div>
         </div>
@@ -1183,17 +954,18 @@
 
     <a class="wa-float" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-wa="general" data-key="wa_float">WhatsApp 查詢</a>
 
-
     <script>
       (function () {
         var EN = {
+          nav_home: "Home",
           nav_classes: "Classes",
           nav_schedule: "Timetable",
           nav_central: "Central",
           nav_kwuntong: "Kwun Tong",
-          nav_trial: "Trial",
+          nav_trial: "$98 Trial",
           nav_blog: "Blog",
           nav_faq: "FAQ",
+          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a> (Coach Kwan)<br />Backup: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
           blog_h2: "Blog",
           blog_p: "<span>Class-picking guides and practical tips —</span><span>choose the right indoor small-group class in Central or Kwun Tong by location, time and goal.</span>",
           blog_card_branch: "Location: Central · BZ Central",
@@ -1210,7 +982,7 @@
           hero_sched: "View the Latest Timetable",
           hero_fine: "Zero Experience OK ・ Small-Group Coaching ・ Adjustable Intensity",
           classes_h2: "Our Classes",
-          classes_p: "<span>No need to run outdoors — you can sweat and burn just as hard indoors.</span><span>Seven signature classes, from high-energy fat burn to deep stretch — mix and match your week.</span><span>Available in Central and Kwun Tong.</span><span>See the Timetable section below for the latest schedules; confirm spots via WhatsApp.</span>",
+          classes_p: "<span>No need to run outdoors — you can sweat and burn just as hard indoors.</span><span>Seven signature classes, from high-energy fat burn to deep stretch — mix and match your week.</span><span>Available in Central and Kwun Tong.</span><span>See the Timetable page for the latest schedules; confirm spots via WhatsApp.</span>",
           c1_title: "Trampoline",
           c1_p: "Bounce to the music on a mini trampoline. Low impact, high sweat and easy on the knees — our most popular starter class for fat burn.",
           c2_title: "CardioStep",
@@ -1277,7 +1049,7 @@
           q3: "What is the difference between Central and Kwun Tong?",
           a3: "<span>Same classes at both: trampoline, HIIT, TRX, fat-burn and stretching.</span><span>Central is on Pottinger Street (3 min from Central Station Exit C); Kwun Tong is Fitzion Base on Tsun Yip Street.</span><span>Just pick the one closer to work or home.</span>",
           q4: "How do I book and check the timetable?",
-          a4: "<span>The Timetable section on this page shows the latest monthly schedules for Central and Kwun Tong, including the official posters.</span><span>Pick your day, then WhatsApp 5226 2757 to confirm availability and reserve. Schedules adjust with bookings, so the WhatsApp-confirmed time is final.</span>",
+          a4: "<span>The Timetable page shows the latest monthly schedules for Central and Kwun Tong, including the official posters.</span><span>Pick your day, then WhatsApp 5226 2757 to confirm availability and reserve. Schedules adjust with bookings, so the WhatsApp-confirmed time is final.</span>",
           q5: "What should I bring?",
           a5: "<span>Workout clothes, trainers (some stretch / Pilates classes can be barefoot or in socks), a water bottle and a towel.</span><span>We provide trampolines, TRX and all equipment.</span>",
           foot_desc: "Hong Kong indoor small-group classes: trampoline, HIIT, TRX, fat-burn &amp; stretching.<br />Beginner-friendly, zero experience OK.",
@@ -1478,201 +1250,6 @@
         } else {
           document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
         }
-      })();
-    </script>
-    <script>
-      // Article page SEO: when the article section is the location hash,
-      // swap in the article's own title / description; restore the
-      // homepage ones when navigating away.
-      (function () {
-        var ARTICLE_HASH = '#article-central-lunch-40min';
-        var ARTICLE_TITLE = '中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂｜FitMove HK';
-        var ARTICLE_DESC = '可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。Kwan 教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。';
-        var homeTitle = document.title;
-        var metaDesc = document.querySelector('meta[name="description"]');
-        var homeDesc = metaDesc ? metaDesc.getAttribute('content') : '';
-        var ogTitle = document.querySelector('meta[property="og:title"]');
-        var ogDesc = document.querySelector('meta[property="og:description"]');
-        var homeOgTitle = ogTitle ? ogTitle.getAttribute('content') : '';
-        var homeOgDesc = ogDesc ? ogDesc.getAttribute('content') : '';
-        window.__applyArticleMeta = function () {
-          var isArticle = window.location.hash === ARTICLE_HASH;
-          if (isArticle) {
-            document.title = ARTICLE_TITLE;
-            if (metaDesc) metaDesc.setAttribute('content', ARTICLE_DESC);
-            if (ogTitle) ogTitle.setAttribute('content', ARTICLE_TITLE);
-            if (ogDesc) ogDesc.setAttribute('content', ARTICLE_DESC);
-          } else {
-            // Remember the latest homepage values (language switch updates them)
-            if (document.title !== ARTICLE_TITLE) homeTitle = document.title;
-            if (metaDesc && metaDesc.getAttribute('content') !== ARTICLE_DESC) homeDesc = metaDesc.getAttribute('content');
-            if (ogTitle && ogTitle.getAttribute('content') !== ARTICLE_TITLE) homeOgTitle = ogTitle.getAttribute('content');
-            if (ogDesc && ogDesc.getAttribute('content') !== ARTICLE_DESC) homeOgDesc = ogDesc.getAttribute('content');
-            if (document.title === ARTICLE_TITLE) document.title = homeTitle;
-            if (metaDesc && metaDesc.getAttribute('content') === ARTICLE_DESC) metaDesc.setAttribute('content', homeDesc);
-            if (ogTitle && ogTitle.getAttribute('content') === ARTICLE_TITLE) ogTitle.setAttribute('content', homeOgTitle);
-            if (ogDesc && ogDesc.getAttribute('content') === ARTICLE_DESC) ogDesc.setAttribute('content', homeOgDesc);
-          }
-        };
-        window.addEventListener('hashchange', window.__applyArticleMeta);
-        window.__applyArticleMeta();
-      })();
-    </script>
-    <script>
-      // App-style schedule finder: sessions are read from the text timetable
-      // already on this page, so dates / times / class names always match it.
-      (function () {
-        var resultsEl = document.getElementById('appResults');
-        var countEl = document.getElementById('appCount');
-        if (!resultsEl || !countEl) return;
-        var DOW_ZH = { MON: '星期一', TUE: '星期二', WED: '星期三', THU: '星期四', FRI: '星期五', SAT: '星期六', SUN: '星期日' };
-        var DOW_EN = { MON: 'Mon', TUE: 'Tue', WED: 'Wed', THU: 'Thu', FRI: 'Fri', SAT: 'Sat', SUN: 'Sun' };
-        var CLASS_EN = [
-          ['輕鬆消脂彈床', 'Easy Fat-Burning Trampoline'],
-          ['TRX＋消脂訓練', 'TRX + Fat Loss Training'],
-          ['伸展＋核心訓練', 'Stretching + Core Training'],
-          ['燃脂彈床', 'Fat-Burning Trampoline'],
-          ['簡易踏板', 'Easy Step'],
-          ['肌力踏板', 'Strength Step'],
-          ['肌力彈床', 'Strength Trampoline'],
-          ['有氧踏板', 'Cardio Step'],
-          ['輕鬆伸展', 'Easy Stretch'],
-          ['伸展瑜珈', 'Stretch Yoga'],
-          ['HIIT 彈床', 'HIIT Trampoline']
-        ];
-        function classEn(zh) {
-          for (var i = 0; i < CLASS_EN.length; i++) { if (zh.indexOf(CLASS_EN[i][0]) !== -1) return CLASS_EN[i][1] + (zh.indexOf('L2') !== -1 ? ' L2' : ''); }
-          return zh;
-        }
-        function categorize(name) {
-          if (name.indexOf('HIIT') !== -1) return 'hiit';
-          if (name.indexOf('彈床') !== -1) return 'trampoline';
-          if (name.indexOf('踏板') !== -1) return 'cardiostep';
-          if (name.indexOf('TRX') !== -1) return 'trx';
-          if (name.indexOf('Mat Pilates') !== -1) return 'pilates';
-          if (name.indexOf('伸展瑜珈') !== -1) return 'sculpt';
-          if (name.indexOf('伸展') !== -1) return 'stretch';
-          return 'other';
-        }
-        function startMins(t) { var p = t.split('–')[0].split(':'); return parseInt(p[0], 10) * 60 + parseInt(p[1], 10); }
-        // --- Scrape sessions from the existing text timetable ---
-        var sessions = [];
-        var branches = document.querySelectorAll('.sched-branch');
-        branches.forEach(function (branchEl, bi) {
-          var branch = bi === 0 ? 'central' : 'kwuntong';
-          branchEl.querySelectorAll('.day-card').forEach(function (card) {
-            var dnumEl = card.querySelector('.dnum');
-            var dowEl = card.querySelector('.dow');
-            if (!dnumEl || !dowEl) return;
-            var day = parseInt(dnumEl.textContent, 10);
-            var dowCode = dowEl.textContent.split('·')[0].trim();
-            card.querySelectorAll('.slots li').forEach(function (li) {
-              var timeEl = li.querySelector('time');
-              var nameEl = li.querySelector('span');
-              if (!timeEl || !nameEl) return;
-              var raw = nameEl.textContent.trim();
-              var floor = '';
-              var cls = raw;
-              var m = raw.match(/^([14]\/F)\s+(.*)$/);
-              if (m) { floor = m[1]; cls = m[2]; }
-              sessions.push({ day: day, dow: dowCode, time: timeEl.textContent.trim(), start: startMins(timeEl.textContent.trim()), raw: raw, cls: cls, floor: floor, cat: categorize(cls), branch: branch });
-            });
-          });
-        });
-        sessions.sort(function (a, b) { return a.day - b.day || a.start - b.start; });
-        // --- Date helpers (December 2026 timetable) ---
-        var now = new Date();
-        var todayDay = (now.getFullYear() === 2026 && now.getMonth() === 11) ? now.getDate() : 1;
-        var DOW_CODES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
-        function dowCodeFor(day) { return DOW_CODES[new Date(2026, 11, day).getDay()]; }
-        function dateValue(day) { return '2026-12-' + (day < 10 ? '0' : '') + day; }
-        var state = { branch: 'all', course: 'all', dateDay: todayDay };
-        function lang() { return document.documentElement.lang === 'en' ? 'en' : 'zh'; }
-        var branchSelect = document.getElementById('branchSelect');
-        var dateInput = document.getElementById('dateInput');
-        var todayPill = document.getElementById('todayPill');
-        // The branch dropdown is the single branch control: it drives the
-        // finder results, the poster grid and the text timetables together.
-        function applyBranchVisibility() {
-          document.querySelectorAll('[data-poster-branch]').forEach(function (el) {
-            el.style.display = (state.branch === 'all' || el.getAttribute('data-poster-branch') === state.branch) ? '' : 'none';
-          });
-          document.querySelectorAll('[data-branch-block]').forEach(function (el) {
-            el.style.display = (state.branch === 'all' || el.getAttribute('data-branch-block') === state.branch) ? '' : 'none';
-          });
-        }
-        function syncPills() {
-          document.querySelectorAll('#coursePills .pill').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-course') === state.course); });
-          if (branchSelect) branchSelect.value = state.branch;
-          if (dateInput) dateInput.value = dateValue(state.dateDay);
-          if (todayPill) todayPill.classList.toggle('active', state.dateDay === todayDay);
-        }
-        function render() {
-          var L = lang();
-          document.querySelectorAll('[data-app-zh]').forEach(function (el) { el.textContent = L === 'en' ? el.getAttribute('data-app-en') : el.getAttribute('data-app-zh'); });
-          var list = sessions.filter(function (s) {
-            return (state.branch === 'all' || s.branch === state.branch) &&
-                   (state.course === 'all' || s.cat === state.course) &&
-                   s.day === state.dateDay;
-          });
-          var selDow = dowCodeFor(state.dateDay);
-          var selDateLabel = L === 'en'
-            ? 'Dec ' + state.dateDay + ' (' + (DOW_EN[selDow] || selDow) + ')'
-            : '12月' + state.dateDay + '日（' + (DOW_ZH[selDow] || selDow) + '）';
-          countEl.innerHTML = L === 'en'
-            ? selDateLabel + ' — Found <span class="lat">' + list.length + '</span> classes'
-            : selDateLabel + ' — 搵到 <span class="lat">' + list.length + '</span> 堂';
-          if (!list.length) {
-            resultsEl.innerHTML = '<p class="app-empty">' + (L === 'en'
-              ? 'No classes match these filters. Try widening the date or class type — or WhatsApp 5226 2757 and we will help you find a slot.'
-              : '冇符合呢組篩選嘅課堂，試下放寬日期或者課程；或者直接 WhatsApp 5226 2757，我哋幫你搵位。') + '</p>';
-            return;
-          }
-          var html = '';
-          var curDay = -1, curBranch = '';
-          list.forEach(function (s) {
-            if (s.day !== curDay) {
-              if (curDay !== -1) html += '</ul></div>';
-              curDay = s.day; curBranch = '';
-              var dateLabel = L === 'en' ? 'Dec ' + s.day : '12月' + s.day + '日';
-              var dowLabel = L === 'en' ? DOW_EN[s.dow] || s.dow : DOW_ZH[s.dow] || s.dow;
-              html += '<div class="app-day"><div class="app-day-head"><span>' + dateLabel + '</span><span class="lat">' + dowLabel + '</span></div><ul class="app-rows">';
-            }
-            var branchLabel = s.branch === 'central' ? (L === 'en' ? 'Central' : '中環') : (L === 'en' ? 'Kwun Tong' : '觀塘');
-            var clsLabel = L === 'en' ? classEn(s.cls) : s.cls;
-            var floorLabel = s.floor ? ' · ' + s.floor : '';
-            var dateForMsg = L === 'en' ? 'Dec ' + s.day + ' (' + (DOW_EN[s.dow] || s.dow) + ')' : '12月' + s.day + '日（' + (DOW_ZH[s.dow] || s.dow) + '）';
-            var msg = L === 'en'
-              ? 'Hi, I saw this on FitMove HK — is there still a spot for ' + dateForMsg + ' ' + s.time + ' ' + clsLabel + ' at ' + branchLabel + '?'
-              : '我喺 FitMove HK 睇到，我想問 ' + dateForMsg + ' ' + s.time + ' ' + s.raw + ' ' + branchLabel + ' 仲有冇位';
-            html += '<li class="app-row"><time>' + s.time + '</time><span class="cls">' + clsLabel + floorLabel + '</span><span class="branch-tag">' + branchLabel + '</span>' +
-              '<a class="enquire-btn" target="_blank" rel="noopener" href="https://wa.me/85252262757?text=' + encodeURIComponent(msg) + '">' + (L === 'en' ? 'Enquire' : '查詢') + '</a></li>';
-          });
-          html += '</ul></div>';
-          resultsEl.innerHTML = html;
-        }
-        if (branchSelect) branchSelect.addEventListener('change', function () {
-          state.branch = branchSelect.value; applyBranchVisibility(); syncPills(); render();
-        });
-        document.getElementById('coursePills').addEventListener('click', function (e) {
-          var b = e.target.closest('.pill'); if (!b) return; state.course = b.getAttribute('data-course'); syncPills(); render();
-        });
-        if (dateInput) dateInput.addEventListener('change', function () {
-          var m = /^2026-12-(\d{2})$/.exec(dateInput.value || '');
-          if (m) { var d = parseInt(m[1], 10); if (d >= 1 && d <= 31) state.dateDay = d; }
-          syncPills(); render();
-        });
-        if (todayPill) todayPill.addEventListener('click', function () {
-          state.dateDay = todayDay; syncPills(); render();
-        });
-        document.getElementById('todayBtn').addEventListener('click', function () {
-          state.branch = 'all'; state.course = 'all'; state.dateDay = todayDay; applyBranchVisibility(); syncPills(); render();
-          resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-        document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
-          btn.addEventListener('click', function () { setTimeout(render, 30); });
-        });
-        applyBranchVisibility(); syncPills(); render();
       })();
     </script>
   </body>
