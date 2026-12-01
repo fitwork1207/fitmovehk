@@ -747,16 +747,127 @@
       .btn-nutrition:hover { filter: brightness(1.03); }
       #bmiCanvasWrap {
         position: relative; height: 520px; border-radius: 12px; overflow: hidden;
-        background: linear-gradient(180deg, var(--surface-2), var(--bg));
-        border: 1px solid var(--line); cursor: grab; touch-action: none;
+        background: radial-gradient(ellipse at 50% 38%, var(--surface) 5%, var(--surface-2) 78%);
+        border: 1px solid var(--line); cursor: grab; touch-action: pan-y;
       }
       #bmiCanvasWrap:active { cursor: grabbing; }
       #bmiCanvasWrap canvas { display: block; }
       @media (max-width: 640px) { #bmiCanvasWrap { height: 410px; } }
       .bmi-drag-hint { margin: 12px 0 0; text-align: center; font-weight: 800; font-size: 14.5px; color: var(--accent-strong); }
       .bmi-model-note { margin: 6px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-soft); }
-      #bmiFallback { display: none; padding: 30px 10px 6px; text-align: center; }
-      #bmiFallbackFigure { display: inline-block; transform-origin: 50% 100%; transition: transform .45s cubic-bezier(.22,.61,.36,1); }
+      /* ---------- BMI 3D body (custom WebGL mesh) ---------- */
+      .bmi-model-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+      .bmi-model-head h3 { margin: 0; }
+      .bmi-status {
+        font-size: 12px; font-weight: 800; white-space: nowrap;
+        background: var(--surface-2); color: var(--accent-strong);
+        padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line);
+      }
+      #bmiPoster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+      #bmiCanvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+      .bmi-ruler {
+        position: absolute; left: 14px; top: 11%; bottom: 10%; width: 38px; z-index: 2;
+        pointer-events: none; border-left: 1px solid var(--ink-soft);
+        color: var(--ink-soft); font-size: 11px; font-family: "Archivo", sans-serif; font-weight: 700;
+      }
+      .bmi-ruler span { position: absolute; left: 6px; transform: translateY(-50%); }
+      .bmi-ruler span::before { content: ""; position: absolute; left: -7px; top: 50%; width: 5px; border-top: 1px solid var(--ink-soft); }
+      .bmi-stage-hint {
+        position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 2;
+        white-space: nowrap; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); pointer-events: none;
+      }
+      .bmi-viewbar { display: flex; gap: 6px; margin-top: 10px; }
+      .view-btn {
+        flex: 1; min-height: 46px; padding: 8px 4px; border-radius: 12px; cursor: pointer;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink);
+        font-family: inherit; font-weight: 800; font-size: 14.5px;
+      }
+      .view-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .view-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .bmi-gl-note {
+        margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 14px; line-height: 1.7;
+        background: var(--surface-2); border: 1px solid var(--line); color: var(--ink);
+      }
+      .seg-row-3 { grid-template-columns: 1fr 1fr 1fr; }
+      .bmi-privacy { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-soft); }
+      /* ---------- BMI course recommendations ---------- */
+      .rec-card { margin-top: 22px; }
+      .rec-card h3 { margin: 0 0 6px; font-size: 21px; font-weight: 900; }
+      .rec-sub { margin: 0 0 16px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.75; }
+      .rec-goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+      @media (max-width: 640px) { .rec-goals { grid-template-columns: 1fr; } }
+      .goal-btn {
+        display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+        min-height: 64px; padding: 12px 16px; border-radius: 12px; cursor: pointer; text-align: left;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font-family: inherit;
+      }
+      .goal-btn strong { font-size: 16.5px; font-weight: 900; }
+      .goal-btn small { font-size: 13px; color: var(--ink-soft); font-weight: 700; }
+      .goal-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .goal-btn.active small { color: var(--accent-ink); opacity: .85; }
+      .goal-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .rec-courses { display: grid; gap: 10px; margin: 14px 0 16px; }
+      .rec-course {
+        display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; justify-content: space-between;
+        background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+      }
+      .rec-course strong { font-size: 16.5px; font-weight: 900; }
+      .rec-course span { font-size: 14px; color: var(--ink-soft); font-weight: 700; }
+      .rec-cta { width: 100%; min-height: 58px; font-size: 17px; text-align: center; }
+
+      /* ---------- BMI page fixes ---------- */
+      /* The global `img { display: block }` rule overrides the UA [hidden]
+         style, so the static poster stayed visible behind the transparent
+         WebGL canvas and ghosted through the 3D model. Hide it for real. */
+      #bmiPoster[hidden] { display: none; }
+      /* BMI page type scale: ~15-20% smaller, scoped to this page only */
+      #bmi .sec-head h2 { font-size: clamp(23px, 3.6vw, 33px); }
+      #bmi .sec-head p { font-size: 14.5px; }
+      #bmi .back-home-btn { font-size: 15px; min-height: 50px; }
+      #bmi .bmi-card h3 { font-size: 17px; }
+      #bmi .bmi-field > label, #bmi .bmi-field-label { font-size: 13px; }
+      #bmi .gender-btn { font-size: 14.5px; min-height: 50px; }
+      #bmi .bmi-field input[type="number"] { font-size: 21px; min-height: 54px; }
+      #bmi .bmi-field select { font-size: 14.5px; min-height: 48px; }
+      #bmi .bmi-unit { font-size: 13px; }
+      #bmi .bmi-result-label { font-size: 12px; }
+      #bmi .bmi-result-num { font-size: 56px; }
+      #bmi .bmi-badge { font-size: 14px; }
+      #bmi .bmi-scale-labels { font-size: 11px; }
+      #bmi .bmi-info { font-size: 14px; }
+      #bmi .bmi-advice h4 { font-size: 15px; }
+      #bmi .bmi-advice p { font-size: 14px; }
+      #bmi .cal-values .cal-item { font-size: 13.5px; }
+      #bmi .cal-values .cal-item strong { font-size: 23px; }
+      #bmi #bmiCalNote { font-size: 12.5px !important; }
+      #bmi .bmi-disclaimer, #bmi .bmi-privacy { font-size: 12px; }
+      #bmi .btn { font-size: 14.5px; }
+      #bmi .bmi-cta .btn { font-size: 15.5px; min-height: 54px; }
+      #bmi .view-btn { font-size: 13px; min-height: 42px; }
+      #bmi .bmi-status { font-size: 11px; }
+      #bmi .bmi-stage-hint { font-size: 11.5px; }
+      #bmi .bmi-ruler { font-size: 10px; }
+      #bmi .bmi-model-note { font-size: 12px; }
+      #bmi .bmi-gl-note { font-size: 12.5px; }
+      #bmi .nut-eyebrow { font-size: 12px; }
+      #bmi .rec-card h3 { font-size: 18px; }
+      #bmi .rec-sub { font-size: 14px; }
+      #bmi .goal-btn { min-height: 56px; }
+      #bmi .goal-btn strong { font-size: 14.5px; }
+      #bmi .goal-btn small { font-size: 11.5px; }
+      #bmi .rec-course strong { font-size: 14.5px; }
+      #bmi .rec-course span { font-size: 12.5px; }
+      #bmi .rec-cta { font-size: 15px; min-height: 52px; }
+      #bmi .funnel-card h3 { font-size: 16.5px; }
+      #bmi .funnel-card p { font-size: 14px; }
+      @media (max-width: 860px) {
+        /* Clearance so the floating WhatsApp button never covers the
+           BMI page's closing notes when scrolled to the very bottom */
+        #bmi { padding-bottom: 150px; }
+      }
+      @media (max-width: 640px) {
+        #bmi .back-home-btn { font-size: 15.5px; min-height: 52px; }
+      }
     </style>
   
     <script type="application/ld+json">
@@ -1092,7 +1203,7 @@
           <div>
             <h4>FITMOVE HK</h4>
             <p data-key="foot_desc">香港室內小組運動班：彈床、HIIT、TRX、燃脂、伸展。<br />新手、零運動基礎都適合。</p>
-            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a>（Kwan 教練）<br />後備：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
+            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a><br />飲食管理：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
             <p class="lat" style="opacity:.65">fitmovehk.com</p>
           </div>
           <div>
@@ -1116,7 +1227,7 @@
               <li><a href="bmi.html" data-key="nav_bmi">BMI 測量</a></li>
               <li><a href="blog.html#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
               <li><a href="https://wa.me/85252262757" target="_blank" rel="noopener">WhatsApp 5226 2757</a></li>
-              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（後備）6674 8491</a></li>
+              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（飲食管理）6674 8491</a></li>
             </ul>
           </div>
         </div>
@@ -1157,7 +1268,7 @@
           nut_t4: "Healthy Habit Management",
           nut_online: "Distance is not a problem: even if coming to Central or Kwun Tong is not convenient, the one-on-one follow-up can be done through online eating management, wherever you are.",
           nut_c1_h: "Coach's Background",
-          nut_c1_p: "<span>Coach Kwan is a FitMove HK fitness coach who also provides everyday healthy-eating guidance for members, and knows the eating-out challenges of office workers and busy schedules well.</span><span>This is general healthy-eating guidance from a fitness coach — he is not a registered dietitian.</span>",
+          nut_c1_p: "<span>Coach Cat is FitMove HK's healthy-eating coach, providing one-on-one everyday healthy-eating guidance for members, and knows the eating-out challenges of office workers and busy schedules well.</span><span>This is general healthy-eating guidance from a coach — she is not a registered dietitian.</span>",
           nut_c2_h: "What the Service Covers",
           nut_c2_p: "<span>We start by understanding your current eating habits and routine, then agree on changes you can actually keep.</span><span>What to eat before and after exercise, eating-out choices, portion control and getting enough protein, with regular one-on-one follow-ups to fine-tune — not just a meal plan handed over once.</span>",
           nut_c3_h: "Who It Is For",
@@ -1182,8 +1293,30 @@
           bmi_cta_trial: "Ask About the $98 Trial Class",
           bmi_cta_nutrition: "Learn About the 1-on-1 Healthy Eating Plan",
           bmi_model_h3: "Your Virtual 3D Body",
-          bmi_drag: "↔ Drag the model to rotate — front, side and back",
-          bmi_model_note: "Illustrative virtual model only — proportions adjust with your BMI and gender. Not a real photo.",
+          bmi_drag: "← Drag to rotate 360° →",
+          bmi_model_note: "This is a generic 3D template — not a real-person scan or a prediction. People with the same height and weight can look different.",
+          bmi_shape: "Body Shape Preference (illustrative — not measured body fat)",
+          bmi_shape_lean: "Leaner",
+          bmi_shape_normal: "Average",
+          bmi_shape_soft: "Softer",
+          bmi_privacy: "Your height and weight are calculated on this device only — never uploaded.",
+          bmi_view_front: "Front",
+          bmi_view_side: "Side",
+          bmi_view_back: "Back",
+          bmi_view_reset: "Reset",
+          bmi_gl_note: "This browser could not start 3D graphics, so a static preview is shown. The BMI calculator and course recommendations still work.",
+          rec_h: "Find Your First Class",
+          rec_p: "Explore classes by your exercise interests — not by your appearance or BMI.",
+          rec_g1: "Boost Cardio Fitness",
+          rec_g1s: "Aerobic · Build the habit",
+          rec_g2: "Build Strength",
+          rec_g2s: "Power · Stability",
+          rec_g3: "Stretch & Relax",
+          rec_g3s: "Mobility · Core",
+          rec_central: "Central",
+          rec_kt: "Kwun Tong",
+          rec_cta: "View Classes & Trial →",
+          rec_note: "Class availability and suitability are subject to coach confirmation.",
           bmi_cal_h: "Estimated Daily Calorie Needs",
           bmi_cal_act: "Activity Level",
           bmi_bmr: "BMR (Basal Metabolic Rate)",
@@ -1195,13 +1328,13 @@
           path_nut_p: "Through one-on-one eating management, adjusted around your exercise goals, eating habits and lifestyle. Live far from Central or Kwun Tong? Follow-ups can be done online.",
           path_nut_btn: "Learn About 1-on-1 Eating Management",
           nav_faq: "FAQ",
-          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a> (Coach Kwan)<br />Backup: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
+          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a><br />Nutrition coaching: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
           blog_h2: "Blog",
           blog_p: "<span>Class-picking guides and practical tips —</span><span>choose the right indoor small-group class in Central or Kwun Tong by location, time and goal.</span>",
           blog_card_branch: "Location: Central · BZ Central",
           blog_read: "Read the full article",
           article_back: "Back to all articles",
-          article_wa_btn: "WhatsApp Kwan — 5226 2757",
+          article_wa_btn: "WhatsApp 5226 2757 to enquire about a trial class",
           article_sched_btn: "View December Timetable",
           nav_wa: "WhatsApp Us",
           hero_eyebrow: "MOVE BETTER · FEEL BETTER",
@@ -1426,7 +1559,9 @@
           document.querySelectorAll('[data-wa]').forEach(function (a) {
             var kind = a.getAttribute('data-wa') || 'general';
             var msg = (WA_MSG[currentLang] && WA_MSG[currentLang][kind]) || WA_MSG[currentLang].general;
-            a.setAttribute('href', 'https://wa.me/85252262757?text=' + encodeURIComponent(msg));
+            // Nutrition enquiries go to Coach Cat; everything else to Coach Kwan.
+            var num = kind === 'nutrition' ? '85266748491' : '85252262757';
+            a.setAttribute('href', 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg));
           });
           document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
             var isActive = btn.getAttribute('data-lang-btn') === currentLang;

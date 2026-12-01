@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>文章｜FitMove HK — 中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</title>
-    <meta name="description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？Kwan 教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
+    <meta name="description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？我們教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
     <meta name="keywords" content="中環室內運動班,觀塘室內運動班,中環運動班,觀塘運動班,中環彈床班,觀塘彈床班,彈床班,跳彈床,HK彈床,HIIT,TRX,有氧踏板,CardioStep,Mat Pilates,中環瑜珈,普拉提,燃脂班,伸展班,消脂訓練,小組運動班,新手運動,試堂,運動班時間表,中環健身,觀塘健身,FitMove HK,Fitzion Base,BZ Central" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#fffbe6" media="(prefers-color-scheme: light)" />
@@ -16,7 +16,7 @@
     <link rel="alternate" hreflang="en" href="https://fitmovehk.com/blog.html" />
     <link rel="alternate" hreflang="x-default" href="https://fitmovehk.com/blog.html" />
     <meta property="og:title" content="文章｜FitMove HK — 中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂" />
-    <meta property="og:description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？Kwan 教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
+    <meta property="og:description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？我們教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://fitmovehk.com/blog.html" />
     <meta property="og:site_name" content="FitMove HK" />
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="FitMove HK 中環・觀塘室內小組運動班上堂實況" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="文章｜FitMove HK — 中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂" />
-    <meta name="twitter:description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？Kwan 教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
+    <meta name="twitter:description" content="FitMove HK 文章：中環午休40分鐘可以做咩運動？我們教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。" />
     <meta name="twitter:image" content="https://fitmovehk.com/assets/hero.jpg" />
     
     
@@ -747,16 +747,127 @@
       .btn-nutrition:hover { filter: brightness(1.03); }
       #bmiCanvasWrap {
         position: relative; height: 520px; border-radius: 12px; overflow: hidden;
-        background: linear-gradient(180deg, var(--surface-2), var(--bg));
-        border: 1px solid var(--line); cursor: grab; touch-action: none;
+        background: radial-gradient(ellipse at 50% 38%, var(--surface) 5%, var(--surface-2) 78%);
+        border: 1px solid var(--line); cursor: grab; touch-action: pan-y;
       }
       #bmiCanvasWrap:active { cursor: grabbing; }
       #bmiCanvasWrap canvas { display: block; }
       @media (max-width: 640px) { #bmiCanvasWrap { height: 410px; } }
       .bmi-drag-hint { margin: 12px 0 0; text-align: center; font-weight: 800; font-size: 14.5px; color: var(--accent-strong); }
       .bmi-model-note { margin: 6px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-soft); }
-      #bmiFallback { display: none; padding: 30px 10px 6px; text-align: center; }
-      #bmiFallbackFigure { display: inline-block; transform-origin: 50% 100%; transition: transform .45s cubic-bezier(.22,.61,.36,1); }
+      /* ---------- BMI 3D body (custom WebGL mesh) ---------- */
+      .bmi-model-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+      .bmi-model-head h3 { margin: 0; }
+      .bmi-status {
+        font-size: 12px; font-weight: 800; white-space: nowrap;
+        background: var(--surface-2); color: var(--accent-strong);
+        padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line);
+      }
+      #bmiPoster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+      #bmiCanvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+      .bmi-ruler {
+        position: absolute; left: 14px; top: 11%; bottom: 10%; width: 38px; z-index: 2;
+        pointer-events: none; border-left: 1px solid var(--ink-soft);
+        color: var(--ink-soft); font-size: 11px; font-family: "Archivo", sans-serif; font-weight: 700;
+      }
+      .bmi-ruler span { position: absolute; left: 6px; transform: translateY(-50%); }
+      .bmi-ruler span::before { content: ""; position: absolute; left: -7px; top: 50%; width: 5px; border-top: 1px solid var(--ink-soft); }
+      .bmi-stage-hint {
+        position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 2;
+        white-space: nowrap; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); pointer-events: none;
+      }
+      .bmi-viewbar { display: flex; gap: 6px; margin-top: 10px; }
+      .view-btn {
+        flex: 1; min-height: 46px; padding: 8px 4px; border-radius: 12px; cursor: pointer;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink);
+        font-family: inherit; font-weight: 800; font-size: 14.5px;
+      }
+      .view-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .view-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .bmi-gl-note {
+        margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 14px; line-height: 1.7;
+        background: var(--surface-2); border: 1px solid var(--line); color: var(--ink);
+      }
+      .seg-row-3 { grid-template-columns: 1fr 1fr 1fr; }
+      .bmi-privacy { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-soft); }
+      /* ---------- BMI course recommendations ---------- */
+      .rec-card { margin-top: 22px; }
+      .rec-card h3 { margin: 0 0 6px; font-size: 21px; font-weight: 900; }
+      .rec-sub { margin: 0 0 16px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.75; }
+      .rec-goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+      @media (max-width: 640px) { .rec-goals { grid-template-columns: 1fr; } }
+      .goal-btn {
+        display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+        min-height: 64px; padding: 12px 16px; border-radius: 12px; cursor: pointer; text-align: left;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font-family: inherit;
+      }
+      .goal-btn strong { font-size: 16.5px; font-weight: 900; }
+      .goal-btn small { font-size: 13px; color: var(--ink-soft); font-weight: 700; }
+      .goal-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .goal-btn.active small { color: var(--accent-ink); opacity: .85; }
+      .goal-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .rec-courses { display: grid; gap: 10px; margin: 14px 0 16px; }
+      .rec-course {
+        display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; justify-content: space-between;
+        background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+      }
+      .rec-course strong { font-size: 16.5px; font-weight: 900; }
+      .rec-course span { font-size: 14px; color: var(--ink-soft); font-weight: 700; }
+      .rec-cta { width: 100%; min-height: 58px; font-size: 17px; text-align: center; }
+
+      /* ---------- BMI page fixes ---------- */
+      /* The global `img { display: block }` rule overrides the UA [hidden]
+         style, so the static poster stayed visible behind the transparent
+         WebGL canvas and ghosted through the 3D model. Hide it for real. */
+      #bmiPoster[hidden] { display: none; }
+      /* BMI page type scale: ~15-20% smaller, scoped to this page only */
+      #bmi .sec-head h2 { font-size: clamp(23px, 3.6vw, 33px); }
+      #bmi .sec-head p { font-size: 14.5px; }
+      #bmi .back-home-btn { font-size: 15px; min-height: 50px; }
+      #bmi .bmi-card h3 { font-size: 17px; }
+      #bmi .bmi-field > label, #bmi .bmi-field-label { font-size: 13px; }
+      #bmi .gender-btn { font-size: 14.5px; min-height: 50px; }
+      #bmi .bmi-field input[type="number"] { font-size: 21px; min-height: 54px; }
+      #bmi .bmi-field select { font-size: 14.5px; min-height: 48px; }
+      #bmi .bmi-unit { font-size: 13px; }
+      #bmi .bmi-result-label { font-size: 12px; }
+      #bmi .bmi-result-num { font-size: 56px; }
+      #bmi .bmi-badge { font-size: 14px; }
+      #bmi .bmi-scale-labels { font-size: 11px; }
+      #bmi .bmi-info { font-size: 14px; }
+      #bmi .bmi-advice h4 { font-size: 15px; }
+      #bmi .bmi-advice p { font-size: 14px; }
+      #bmi .cal-values .cal-item { font-size: 13.5px; }
+      #bmi .cal-values .cal-item strong { font-size: 23px; }
+      #bmi #bmiCalNote { font-size: 12.5px !important; }
+      #bmi .bmi-disclaimer, #bmi .bmi-privacy { font-size: 12px; }
+      #bmi .btn { font-size: 14.5px; }
+      #bmi .bmi-cta .btn { font-size: 15.5px; min-height: 54px; }
+      #bmi .view-btn { font-size: 13px; min-height: 42px; }
+      #bmi .bmi-status { font-size: 11px; }
+      #bmi .bmi-stage-hint { font-size: 11.5px; }
+      #bmi .bmi-ruler { font-size: 10px; }
+      #bmi .bmi-model-note { font-size: 12px; }
+      #bmi .bmi-gl-note { font-size: 12.5px; }
+      #bmi .nut-eyebrow { font-size: 12px; }
+      #bmi .rec-card h3 { font-size: 18px; }
+      #bmi .rec-sub { font-size: 14px; }
+      #bmi .goal-btn { min-height: 56px; }
+      #bmi .goal-btn strong { font-size: 14.5px; }
+      #bmi .goal-btn small { font-size: 11.5px; }
+      #bmi .rec-course strong { font-size: 14.5px; }
+      #bmi .rec-course span { font-size: 12.5px; }
+      #bmi .rec-cta { font-size: 15px; min-height: 52px; }
+      #bmi .funnel-card h3 { font-size: 16.5px; }
+      #bmi .funnel-card p { font-size: 14px; }
+      @media (max-width: 860px) {
+        /* Clearance so the floating WhatsApp button never covers the
+           BMI page's closing notes when scrolled to the very bottom */
+        #bmi { padding-bottom: 150px; }
+      }
+      @media (max-width: 640px) {
+        #bmi .back-home-btn { font-size: 15.5px; min-height: 52px; }
+      }
     </style>
   
     <meta property="article:published_time" content="2026-12-01" />
@@ -764,7 +875,7 @@
     <meta property="article:tag" content="中環運動班" />
     <meta property="article:tag" content="午休運動" />
     <meta property="article:tag" content="FitMove HK 時間表" />
-    <meta property="article:tag" content="Kwan 教練" />
+    <meta property="article:tag" content="我們教練" />
     <meta property="article:tag" content="觀塘分店時間表" />
     <script type="application/ld+json">
 {
@@ -891,6 +1002,23 @@
   ]
 }
     </script>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://fitmovehk.com/blog.html#article-central-lunch-40min",
+          "mainEntityOfPage": "https://fitmovehk.com/blog.html",
+          "headline": "中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂",
+          "description": "可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。我們教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。",
+          "datePublished": "2026-12-01",
+          "dateModified": "2026-12-01",
+          "inLanguage": "zh-Hant-HK",
+          "keywords": "中環運動班, 午休運動, FitMove HK 時間表, 我們教練, 觀塘分店時間表",
+          "articleSection": "中環 BZ Central",
+          "author": { "@type": "Organization", "name": "FitMove HK" },
+          "publisher": { "@id": "https://fitmovehk.com/#organization" }
+        }
+        </script>
   </head>
   <body>
 <header class="site">
@@ -944,13 +1072,13 @@
           "@id": "https://fitmovehk.com/blog.html#article-central-lunch-40min",
           "mainEntityOfPage": "https://fitmovehk.com/blog.html",
           "headline": "中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂",
-          "description": "可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。Kwan 教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。",
+          "description": "可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。我們教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。",
           "datePublished": "2026-12-01",
           "dateModified": "2026-12-01",
           "inLanguage": "zh-Hant-HK",
-          "keywords": "中環運動班, 午休運動, FitMove HK 時間表, Kwan 教練, 觀塘分店時間表",
+          "keywords": "中環運動班, 午休運動, FitMove HK 時間表, 我們教練, 觀塘分店時間表",
           "articleSection": "中環 BZ Central",
-          "author": { "@type": "Person", "name": "Kwan 教練" },
+          "author": { "@type": "Organization", "name": "FitMove HK" },
           "publisher": { "@id": "https://fitmovehk.com/#organization" }
         }
         </script>
@@ -964,25 +1092,25 @@
             <h1>中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</h1>
             <div class="article-body">
               <p>可以，40 分鐘剛剛好。中環午休最啱上室內小班，一堂踏板或者 Mat Pilates 已經做到出汗、伸展同放鬆。</p>
-              <p>Kwan 教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。</p>
+              <p>我們教練按 FitMove HK 時間表教堂，重點係近公司、準時完，食埋輕食都趕得切返工；喺觀塘返工嘅，就睇 Fitzion Base 觀塘課堂嗰邊嘅時間表。</p>
               <h2>1. 揀近地鐵站、40分鐘完嘅堂</h2>
               <p>午休時間最貴係交通。BZ Central 喺中環砵典乍街 24–26 號寶城大廈 1 樓及 4 樓，中環站 C 出口行 3 分鐘就到，唔使轉車唔使行遠路。</p>
               <p>12 月午市有 11:30 同 12:10 開始嘅堂，例如有氧踏板 Cardio Step、簡易踏板同 Mat Pilates，大多 40 至 50 分鐘完，落堂換返衫仲有時間買個沙律或者飯盒，唔會搞到成個下晝趕頭趕命。</p>
               <h2>2. 想出汗揀踏板，想放鬆揀 Pilates</h2>
               <p>朝早開會開到個人散晒，想醒一醒神就揀 Cardio Step，跟住音樂上落踏板，節奏明快，出汗快，下晝冇咁眼瞓。</p>
               <p>如果嗰日已經好攰，或者膊頭頸緊，就揀 Mat Pilates 或者伸展堂，動作慢啲，集中呼吸同核心，做完個人鬆返，返到寫字樓坐都舒服啲。</p>
-              <p>兩種堂都係小班教學，Kwan 教練睇得到你嘅動作，新手第一次嚟都跟得到。</p>
+              <p>兩種堂都係小班教學，我們教練睇得到你嘅動作，新手第一次嚟都跟得到。</p>
               <h2>3. 前一晚準備好，就唔會臨急臨忙</h2>
               <p>午休運動最常見嘅失敗原因，係唔記得帶衫。</p>
               <p>建議前一晚將運動衫、毛巾同水樽放入袋，朝早直接帶返公司。唔使帶好多嘢，室內班唔使跑鞋以外嘅裝備。</p>
               <p>堂前一個鐘食少少香蕉或者三文治就夠，唔好空肚，亦唔好食太飽。</p>
             </div>
             <div class="article-cta">
-              <p>想試一堂？去 fitmovehk.com 睇 FitMove HK 12 月時間表，WhatsApp 5226 2757 直接搵 Kwan 教練，講一句「我喺 FitMove HK 睇到，我想問 FitMove HK $98 試堂」就得 — 直接搵 Kwan，唔係經場地報名，Kwan 就知你係由網站嚟。</p>
-              <p>Kwan 會按程度幫你揀堂，新手唔使怕。</p>
+              <p>想試一堂？去 fitmovehk.com 睇 FitMove HK 12 月時間表，WhatsApp 5226 2757 查詢試堂，講一句「我喺 FitMove HK 睇到，我想問 FitMove HK $98 試堂」就得 — 直接 WhatsApp 查詢，唔係經場地報名，我哋就知你係由網站嚟。</p>
+              <p>我們教練會按程度幫你揀堂，新手唔使怕。</p>
               <p>覆唔到可搵 Cat 教練（6674 8491）。</p>
               <div class="cta-row">
-                <a class="btn btn-wa" href="https://wa.me/85252262757?text=%E6%88%91%E5%96%BA%20FitMove%20HK%20%E7%9D%87%E5%88%B0%EF%BC%8C%E6%88%91%E6%83%B3%E5%95%8F%20FitMove%20HK%20%2498%20%E8%A9%A6%E5%A0%82" target="_blank" rel="noopener" data-key="article_wa_btn">WhatsApp 5226 2757 搵 Kwan 教練</a>
+                <a class="btn btn-wa" href="https://wa.me/85252262757?text=%E6%88%91%E5%96%BA%20FitMove%20HK%20%E7%9D%87%E5%88%B0%EF%BC%8C%E6%88%91%E6%83%B3%E5%95%8F%20FitMove%20HK%20%2498%20%E8%A9%A6%E5%A0%82" target="_blank" rel="noopener" data-key="article_wa_btn">WhatsApp 5226 2757 查詢試堂</a>
                 <a class="btn btn-ghost" href="schedule.html" data-key="article_sched_btn">睇 12 月時間表</a>
               </div>
             </div>
@@ -998,7 +1126,7 @@
           <div>
             <h4>FITMOVE HK</h4>
             <p data-key="foot_desc">香港室內小組運動班：彈床、HIIT、TRX、燃脂、伸展。<br />新手、零運動基礎都適合。</p>
-            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a>（Kwan 教練）<br />後備：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
+            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a><br />飲食管理：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
             <p class="lat" style="opacity:.65">fitmovehk.com</p>
           </div>
           <div>
@@ -1018,11 +1146,11 @@
               <li><a href="index.html#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
               <li><a href="index.html#trial" data-key="foot_trial_link">$98 試堂</a></li>
               <li><a href="index.html#nutrition" data-key="nav_nutrition">一對一健康飲食管理</a></li>
-              <li><a href="blog.html" data-key="nav_blog" class="nav-active">文章</a></li>
+              <li><a href="blog.html" data-key="nav_blog">文章</a></li>
               <li><a href="bmi.html" data-key="nav_bmi">BMI 測量</a></li>
               <li><a href="blog.html#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
               <li><a href="https://wa.me/85252262757" target="_blank" rel="noopener">WhatsApp 5226 2757</a></li>
-              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（後備）6674 8491</a></li>
+              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（飲食管理）6674 8491</a></li>
             </ul>
           </div>
         </div>
@@ -1063,7 +1191,7 @@
           nut_t4: "Healthy Habit Management",
           nut_online: "Distance is not a problem: even if coming to Central or Kwun Tong is not convenient, the one-on-one follow-up can be done through online eating management, wherever you are.",
           nut_c1_h: "Coach's Background",
-          nut_c1_p: "<span>Coach Kwan is a FitMove HK fitness coach who also provides everyday healthy-eating guidance for members, and knows the eating-out challenges of office workers and busy schedules well.</span><span>This is general healthy-eating guidance from a fitness coach — he is not a registered dietitian.</span>",
+          nut_c1_p: "<span>Coach Cat is FitMove HK's healthy-eating coach, providing one-on-one everyday healthy-eating guidance for members, and knows the eating-out challenges of office workers and busy schedules well.</span><span>This is general healthy-eating guidance from a coach — she is not a registered dietitian.</span>",
           nut_c2_h: "What the Service Covers",
           nut_c2_p: "<span>We start by understanding your current eating habits and routine, then agree on changes you can actually keep.</span><span>What to eat before and after exercise, eating-out choices, portion control and getting enough protein, with regular one-on-one follow-ups to fine-tune — not just a meal plan handed over once.</span>",
           nut_c3_h: "Who It Is For",
@@ -1088,8 +1216,30 @@
           bmi_cta_trial: "Ask About the $98 Trial Class",
           bmi_cta_nutrition: "Learn About the 1-on-1 Healthy Eating Plan",
           bmi_model_h3: "Your Virtual 3D Body",
-          bmi_drag: "↔ Drag the model to rotate — front, side and back",
-          bmi_model_note: "Illustrative virtual model only — proportions adjust with your BMI and gender. Not a real photo.",
+          bmi_drag: "← Drag to rotate 360° →",
+          bmi_model_note: "This is a generic 3D template — not a real-person scan or a prediction. People with the same height and weight can look different.",
+          bmi_shape: "Body Shape Preference (illustrative — not measured body fat)",
+          bmi_shape_lean: "Leaner",
+          bmi_shape_normal: "Average",
+          bmi_shape_soft: "Softer",
+          bmi_privacy: "Your height and weight are calculated on this device only — never uploaded.",
+          bmi_view_front: "Front",
+          bmi_view_side: "Side",
+          bmi_view_back: "Back",
+          bmi_view_reset: "Reset",
+          bmi_gl_note: "This browser could not start 3D graphics, so a static preview is shown. The BMI calculator and course recommendations still work.",
+          rec_h: "Find Your First Class",
+          rec_p: "Explore classes by your exercise interests — not by your appearance or BMI.",
+          rec_g1: "Boost Cardio Fitness",
+          rec_g1s: "Aerobic · Build the habit",
+          rec_g2: "Build Strength",
+          rec_g2s: "Power · Stability",
+          rec_g3: "Stretch & Relax",
+          rec_g3s: "Mobility · Core",
+          rec_central: "Central",
+          rec_kt: "Kwun Tong",
+          rec_cta: "View Classes & Trial →",
+          rec_note: "Class availability and suitability are subject to coach confirmation.",
           bmi_cal_h: "Estimated Daily Calorie Needs",
           bmi_cal_act: "Activity Level",
           bmi_bmr: "BMR (Basal Metabolic Rate)",
@@ -1101,13 +1251,13 @@
           path_nut_p: "Through one-on-one eating management, adjusted around your exercise goals, eating habits and lifestyle. Live far from Central or Kwun Tong? Follow-ups can be done online.",
           path_nut_btn: "Learn About 1-on-1 Eating Management",
           nav_faq: "FAQ",
-          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a> (Coach Kwan)<br />Backup: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
+          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a><br />Nutrition coaching: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
           blog_h2: "Blog",
           blog_p: "<span>Class-picking guides and practical tips —</span><span>choose the right indoor small-group class in Central or Kwun Tong by location, time and goal.</span>",
           blog_card_branch: "Location: Central · BZ Central",
           blog_read: "Read the full article",
           article_back: "Back to all articles",
-          article_wa_btn: "WhatsApp Kwan — 5226 2757",
+          article_wa_btn: "WhatsApp 5226 2757 to enquire about a trial class",
           article_sched_btn: "View December Timetable",
           nav_wa: "WhatsApp Us",
           hero_eyebrow: "MOVE BETTER · FEEL BETTER",
@@ -1235,11 +1385,11 @@
         var META = {
           zh: {
             title: "文章｜FitMove HK — 中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂",
-            desc: "FitMove HK 文章：中環午休40分鐘可以做咩運動？Kwan 教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。"
+            desc: "FitMove HK 文章：中環午休40分鐘可以做咩運動？我們教練按 FitMove HK 時間表教你揀堂 — 近公司、40 分鐘完嘅室內小班，踏板、Mat Pilates、伸展點揀；觀塘返工就睇 Fitzion Base 時間表。"
           },
           en: {
             title: "Blog | FitMove HK — What exercise fits a 40-minute Central lunch break?",
-            desc: "FitMove HK blog: Coach Kwan shows how to pick a class from the FitMove HK timetable for a 40-minute Central lunch break — indoor small-group step, Mat Pilates and stretch classes near your office; Kwun Tong workers can check the Fitzion Base timetable."
+            desc: "FitMove HK blog: Our coaches show how to pick a class from the FitMove HK timetable for a 40-minute Central lunch break — indoor small-group step, Mat Pilates and stretch classes near your office; Kwun Tong workers can check the Fitzion Base timetable."
           }
         };
         // Snapshot original Chinese HTML for every translatable element
@@ -1332,7 +1482,9 @@
           document.querySelectorAll('[data-wa]').forEach(function (a) {
             var kind = a.getAttribute('data-wa') || 'general';
             var msg = (WA_MSG[currentLang] && WA_MSG[currentLang][kind]) || WA_MSG[currentLang].general;
-            a.setAttribute('href', 'https://wa.me/85252262757?text=' + encodeURIComponent(msg));
+            // Nutrition enquiries go to Coach Cat; everything else to Coach Kwan.
+            var num = kind === 'nutrition' ? '85266748491' : '85252262757';
+            a.setAttribute('href', 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg));
           });
           document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
             var isActive = btn.getAttribute('data-lang-btn') === currentLang;
