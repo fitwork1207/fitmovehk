@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>免費 3D 身材模擬器｜FitMove HK — BMI＋每日熱量需求＋運動及營養管理</title>
+    <meta name="description" content="FitMove HK 免費 3D 身材模擬器：輸入身高體重即刻計 BMI 同每日熱量需求估算，虛擬 3D 人體跟住身形變化，仲有健康體重範圍同運動飲食搭配建議。配合室內運動課程同新手運動計劃，由運動及營養管理入手。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta name="keywords" content="中環室內運動班,觀塘室內運動班,中環運動班,觀塘運動班,中環彈床班,觀塘彈床班,彈床班,跳彈床,HK彈床,HIIT,TRX,有氧踏板,CardioStep,Mat Pilates,中環瑜珈,普拉提,燃脂班,伸展班,消脂訓練,小組運動班,新手運動,試堂,運動班時間表,中環健身,觀塘健身,FitMove HK,Fitzion Base,BZ Central" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#fffbe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#201a05" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" id="canonicalLink" href="https://fitmovehk.com/bmi.html" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://fitmovehk.com/bmi.html" />
+    <link rel="alternate" hreflang="en" href="https://fitmovehk.com/bmi.html" />
+    <link rel="alternate" hreflang="x-default" href="https://fitmovehk.com/bmi.html" />
+    <meta property="og:title" content="免費 3D 身材模擬器｜FitMove HK — BMI＋每日熱量需求＋運動及營養管理" />
+    <meta property="og:description" content="FitMove HK 免費 3D 身材模擬器：輸入身高體重即刻計 BMI 同每日熱量需求估算，虛擬 3D 人體跟住身形變化，仲有健康體重範圍同運動飲食搭配建議。配合室內運動課程同新手運動計劃，由運動及營養管理入手。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fitmovehk.com/bmi.html" />
+    <meta property="og:site_name" content="FitMove HK" />
+    <meta property="og:locale" content="zh_HK" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://fitmovehk.com/assets/hero.jpg" />
+    <meta property="og:image:alt" content="FitMove HK 中環・觀塘室內小組運動班上堂實況" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="免費 3D 身材模擬器｜FitMove HK — BMI＋每日熱量需求＋運動及營養管理" />
+    <meta name="twitter:description" content="FitMove HK 免費 3D 身材模擬器：輸入身高體重即刻計 BMI 同每日熱量需求估算，虛擬 3D 人體跟住身形變化，仲有健康體重範圍同運動飲食搭配建議。配合室內運動課程同新手運動計劃，由運動及營養管理入手。$98 試堂，WhatsApp 查詢 5226 2757。" />
+    <meta name="twitter:image" content="https://fitmovehk.com/assets/hero.jpg" />
+    
+    
+    
+    
+    
+    
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fffbe6;
+        --surface: #ffffff;
+        --surface-2: #fff1b8;
+        --ink: #0b2a45;
+        --ink-soft: #3d5a74;
+        --line: #eed88f;
+        --accent: #0284c7;
+        --accent-bright: #0284c7;
+        --accent-ink: #ffffff;
+        --dark-band: #ffe98f;
+        --dark-band-ink: #0b2a45;
+        --wa: #0284c7;
+        --radius: 14px;
+        --header-h: 64px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #201a05;
+          --surface: #2e260b;
+          --surface-2: #3d3412;
+          --ink: #fff8dc;
+          --ink-soft: #d8c99a;
+          --line: #574a1f;
+          --accent: #38bdf8;
+          --accent-bright: #38bdf8;
+          --accent-ink: #0b2a45;
+          --dark-band: #332a0e;
+          --dark-band-ink: #fff8dc;
+          --wa: #38bdf8;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+      .lat { font-family: "Archivo", "Noto Sans TC", sans-serif; }
+
+      /* ---------- Header ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in {
+        height: var(--header-h);
+        display: flex; align-items: center; gap: 20px;
+      }
+      .brand { text-decoration: none; display: flex; align-items: baseline; gap: 8px; }
+      .brand .name {
+        font-family: "Archivo", sans-serif; font-weight: 900; font-size: 24px;
+        letter-spacing: .02em; line-height: 1;
+      }
+      .brand .name em { font-style: normal; color: var(--accent); }
+      .brand .dom { font-size: 12px; color: var(--ink-soft); letter-spacing: .08em; }
+      nav.main { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+      nav.main a {
+        text-decoration: none; font-weight: 700; font-size: 15px;
+        padding: 10px 12px; border-radius: 8px; min-height: 40px;
+        display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { background: var(--surface-2); }
+      nav.main a.nav-active { background: var(--surface-2); color: var(--accent-strong); box-shadow: inset 0 -3px 0 var(--accent); border-radius: 8px 8px 0 0; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 48px; padding: 12px 22px; border-radius: 999px;
+        font-weight: 900; font-size: 16px; text-decoration: none; border: 0; cursor: pointer;
+      }
+      .btn-wa { background: var(--wa); color: var(--accent-ink); }
+      .btn-wa:hover { filter: brightness(1.07); }
+      .btn-accent { background: var(--accent-bright); color: var(--accent-ink); }
+      .btn-ghost { background: transparent; color: var(--ink); border: 2px solid var(--line); }
+      .btn-sm { min-height: 40px; padding: 8px 16px; font-size: 14px; }
+      .nav-toggle {
+        display: none; margin-left: auto; background: var(--surface-2); border: 0;
+        width: 44px; height: 44px; border-radius: 10px; cursor: pointer;
+        font-size: 20px; color: var(--ink);
+      }
+      @media (max-width: 860px) {
+        nav.main {
+          display: none; position: absolute; left: 0; right: 0; top: var(--header-h);
+          background: var(--surface); border-bottom: 1px solid var(--line);
+          flex-direction: column; align-items: stretch; padding: 10px 16px 16px; gap: 2px;
+        }
+        nav.main.open { display: flex; }
+        nav.main a { padding: 12px; }
+        nav.main .btn { margin-top: 8px; }
+        .nav-toggle { display: block; }
+        .brand .dom { display: none; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero { color: var(--ink); background: var(--bg); overflow: hidden; }
+      .hero-photo { height: clamp(210px, 32vw, 380px); overflow: hidden; }
+      .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
+      .hero-in { padding: 30px 0 38px; max-width: 780px; margin: 0 auto; text-align: center; }
+      .hero-eyebrow {
+        margin: 0; font-family: "Archivo", "Noto Sans TC", sans-serif;
+        font-weight: 800; font-size: 13.5px; letter-spacing: .32em; color: var(--accent-strong);
+      }
+      .hero h1 {
+        font-size: clamp(34px, 6vw, 56px); line-height: 1.2; font-weight: 900;
+        margin: 12px 0 10px; letter-spacing: .01em;
+      }
+      .hero-sub { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 900; }
+      .hero-meta { margin: 8px 0 0; font-size: 15.5px; font-weight: 700; color: var(--ink-soft); }
+      .hero-meta .sep { color: var(--accent); margin: 0 6px; font-weight: 900; }
+      .hero .cta-row {
+        display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px;
+      }
+      .btn-trial {
+        background: var(--accent); color: var(--accent-ink);
+        font-size: 19px; min-height: 58px; padding: 14px 34px;
+        box-shadow: 0 10px 24px rgba(2,132,199,.32);
+      }
+      .btn-trial:hover { filter: brightness(1.07); }
+      .btn-sched {
+        background: #ffffff; color: #0369a1; border: 2px solid var(--accent);
+        font-size: 17px; min-height: 58px; padding: 12px 28px;
+      }
+      .btn-sched:hover { background: var(--surface-2); }
+      .hero-fine { margin: 18px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-soft); letter-spacing: .04em; }
+      @media (max-width: 640px) {
+        .hero-photo { height: 26vh; min-height: 168px; max-height: 230px; }
+        .hero-in { padding: 20px 0 26px; }
+        .hero-eyebrow { font-size: 12px; letter-spacing: .26em; }
+        .hero h1 { font-size: 33px; margin: 10px 0 8px; }
+        .hero-sub { font-size: 19px; }
+        .hero-meta { font-size: 14px; }
+        .hero .cta-row { flex-direction: column; gap: 10px; margin-top: 20px; }
+        .hero .cta-row .btn { width: 100%; }
+        .btn-trial { min-height: 54px; font-size: 18px; padding: 12px 20px; }
+        .btn-sched { min-height: 50px; font-size: 16px; padding: 10px 20px; }
+        .hero-fine { margin-top: 14px; font-size: 13.5px; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; }
+      section.tight { padding: 48px 0; }
+      .sec-head { max-width: 720px; margin-bottom: 34px; }
+      .sec-head h2 { font-size: clamp(28px, 4.4vw, 40px); line-height: 1.25; font-weight: 900; margin: 0 0 10px; }
+      .sec-head p { margin: 0; color: var(--ink-soft); font-size: 17px; }
+
+      /* Readability: long copy split into spaced lines / points */
+      .stack-lines > span { display: block; }
+      .stack-lines > span + span { margin-top: 9px; }
+      .sec-head p, .loc-band p, .faq details p { line-height: 1.8; }
+      .sched-intro { color: var(--ink-soft); font-size: 17px; line-height: 1.8; }
+      .sched-intro-lead { font-weight: 700; color: var(--ink); }
+      .points { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+      .points li { position: relative; padding-left: 22px; }
+      .points li::before {
+        content: ""; position: absolute; left: 3px; top: .62em;
+        width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+      }
+      .note-lead { margin: 0; }
+      .article-cta p + p { margin-top: 14px; }
+
+      /* Class cards */
+      .class-grid {
+        display: grid; gap: 18px;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      }
+      .class-card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+      }
+      .class-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+      .class-card .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .class-card h3 { margin: 0; font-size: 21px; font-weight: 900; }
+      .class-card h3 .en { font-family: "Archivo", sans-serif; font-size: 13px; font-weight: 800; color: var(--accent); letter-spacing: .06em; margin-left: 8px; text-transform: uppercase; }
+      .class-card p { margin: 0; color: var(--ink-soft); font-size: 15.5px; flex: 1; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+      .chip {
+        font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+        background: var(--surface-2); color: var(--ink-soft);
+      }
+      .chip.hot { background: var(--accent-bright); color: var(--accent-ink); }
+
+      /* Location landing bands */
+      .loc-band { background: var(--dark-band); color: var(--dark-band-ink); }
+      .loc-band.alt { background: var(--surface); color: var(--ink); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .loc-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+      @media (max-width: 860px) { .loc-grid { grid-template-columns: 1fr; } }
+      .loc-band h2 { font-size: clamp(30px, 5vw, 44px); font-weight: 900; line-height: 1.2; margin: 0 0 6px; }
+      .loc-band .sub { font-size: 19px; font-weight: 700; color: var(--accent-bright); margin: 0 0 16px; }
+      .loc-band.alt .sub { color: var(--accent); }
+      .loc-band p { font-size: 16.5px; }
+      .loc-band .dim { opacity: .78; }
+      .addr-box {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 20px 22px; margin: 22px 0; background: color-mix(in srgb, currentColor 4%, transparent);
+      }
+      .addr-box .row { display: flex; gap: 12px; padding: 7px 0; font-size: 16px; align-items: baseline; }
+      .addr-box .k { flex: 0 0 64px; font-weight: 900; font-size: 14px; opacity: .65; letter-spacing: .05em; }
+      .loc-photo img { border-radius: var(--radius); width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+      .class-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+      .class-tags span {
+        border: 1.5px solid currentColor; border-radius: 999px; padding: 5px 14px;
+        font-weight: 700; font-size: 14.5px; opacity: .9;
+      }
+
+      /* Steps / trial */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+      .step {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px;
+      }
+      .step .num {
+        font-family: "Archivo", sans-serif; font-weight: 900; font-size: 34px; color: var(--accent);
+        line-height: 1;
+      }
+      .step h3 { margin: 10px 0 6px; font-size: 19px; font-weight: 900; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 15.5px; }
+      .price-line { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+      .price-line .price { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 52px; color: var(--accent); line-height: 1; }
+
+      /* FAQ */
+      .faq { max-width: 820px; }
+      .faq details { border-bottom: 1px solid var(--line); }
+      .faq summary {
+        cursor: pointer; font-weight: 900; font-size: 17px; padding: 16px 4px; min-height: 48px;
+        display: flex; align-items: center;
+      }
+      .faq details p { margin: 0 4px 18px; color: var(--ink-soft); font-size: 16px; }
+
+      /* Footer */
+      footer.site { background: var(--dark-band); color: var(--dark-band-ink); padding: 52px 0 90px; }
+      .foot-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; }
+      @media (max-width: 860px) { .foot-grid { grid-template-columns: 1fr; } }
+      footer.site h4 { margin: 0 0 12px; font-size: 15px; letter-spacing: .06em; opacity: .65; }
+      footer.site p, footer.site li { font-size: 15.5px; }
+      footer.site ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+      footer.site a { text-decoration: none; }
+      footer.site a:hover { text-decoration: underline; }
+      .foot-note { margin-top: 36px; padding-top: 20px; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); font-size: 13.5px; opacity: .6; }
+
+      /* Sticky WhatsApp (mobile) */
+      .wa-float {
+        position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 60;
+        background: var(--wa); color: var(--accent-ink); border-radius: 999px; padding: 14px 20px;
+        font-weight: 900; font-size: 16px; text-decoration: none;
+        box-shadow: 0 8px 24px rgba(0,0,0,.28); display: none; align-items: center; gap: 8px;
+        min-height: 52px;
+      }
+      @media (max-width: 860px) { .wa-float { display: inline-flex; } }
+
+      /* Language switch */
+      .lang-switch {
+        display: inline-flex; align-items: center; gap: 2px; flex: 0 0 auto; order: 3;
+        background: var(--surface-2); border: 1px solid var(--line);
+        border-radius: 999px; padding: 3px;
+      }
+      nav.main { order: 2; }
+      .nav-toggle { order: 4; }
+      .lang-switch button {
+        border: 0; background: transparent; color: var(--ink-soft); cursor: pointer;
+        font-family: inherit; font-weight: 800; font-size: 13.5px; line-height: 1;
+        padding: 8px 12px; border-radius: 999px; min-height: 36px; min-width: 52px;
+      }
+      .lang-switch button.active { background: var(--ink); color: var(--bg); }
+      .lang-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      html[lang="en"] body { letter-spacing: 0; }
+      html[lang="en"] .hero h1 { font-size: clamp(30px, 4.6vw, 44px); line-height: 1.25; }
+      @media (max-width: 860px) {
+        .header-in { gap: 10px; }
+        .lang-switch { margin-left: auto; }
+        .lang-switch button { padding: 7px 10px; min-width: 46px; font-size: 13px; }
+        .nav-toggle { margin-left: 0; }
+        nav.main { margin-left: 0; }
+      }
+      :root { --accent-strong: #0369a1; }
+      @media (prefers-color-scheme: dark) {
+        :root { --accent-strong: #7dd3fc; }
+      }
+      section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
+      header.site { transition: box-shadow .3s ease; }
+      header.site.scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.14); }
+
+      /* ---------- Schedule ---------- */
+      .sched-branch { margin-top: 44px; }
+      .sched-branch:first-of-type { margin-top: 8px; }
+      .sched-branch > h3 { font-size: clamp(22px, 3.4vw, 27px); font-weight: 900; margin: 0 0 4px; }
+      .branch-addr { color: var(--ink-soft); margin: 0 0 6px; font-size: 15.5px; }
+      .week-label {
+        display: flex; align-items: center; gap: 14px;
+        font-weight: 900; font-size: 17px; margin: 26px 0 14px;
+      }
+      .week-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+      .week-label .lat { color: var(--accent-strong); font-size: 14px; letter-spacing: .05em; }
+      .day-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 12px; }
+      .day-card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 12px; padding: 14px 16px 16px;
+      }
+      .day-card.special { background: var(--surface-2); }
+      .day-head {
+        display: flex; justify-content: space-between; align-items: baseline;
+        border-bottom: 2px solid var(--surface-2); padding-bottom: 8px; margin-bottom: 10px;
+      }
+      .day-card.special .day-head { border-bottom-color: var(--line); }
+      .dnum { font-family: "Archivo", sans-serif; font-size: 27px; font-weight: 900; line-height: 1; }
+      .dow { font-weight: 800; font-size: 13px; letter-spacing: .07em; color: var(--ink-soft); }
+      .slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+      .slots li { display: flex; gap: 10px; font-size: 14.5px; line-height: 1.45; align-items: baseline; }
+      .slots time {
+        font-family: "Archivo", sans-serif; font-weight: 700; font-size: 12.5px;
+        color: var(--accent-strong); white-space: nowrap;
+      }
+      .day-note { margin: 2px 0 0; font-weight: 800; font-size: 14.5px; color: var(--ink-soft); }
+      .day-note + .slots { margin-top: 8px; }
+      .slots + .day-note { margin-top: 10px; }
+      .poster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 24px; }
+      .poster-grid figure { margin: 0; }
+      .poster-grid img { border-radius: var(--radius); border: 1px solid var(--line); width: 100%; height: auto; }
+      .poster-grid figcaption { font-size: 13.5px; color: var(--ink-soft); margin-top: 8px; }
+      .sched-note {
+        margin-top: 30px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 20px 22px; font-size: 15.5px; color: var(--ink-soft);
+      }
+      .sched-note strong { color: var(--ink); }
+      .sched-cta { margin-top: 18px; }
+
+      /* Schedule: posters first, text timetable in dropdowns */
+      .poster-grid.poster-top { margin-top: 4px; margin-bottom: 6px; }
+      .sched-details {
+        margin-top: 18px; border: 1px solid var(--line);
+        border-radius: var(--radius); background: var(--surface); overflow: hidden;
+      }
+      .sched-details summary {
+        cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px;
+        padding: 16px 20px; min-height: 56px; font-weight: 900; font-size: 17px;
+        background: var(--surface-2); color: var(--ink);
+      }
+      .sched-details summary::-webkit-details-marker { display: none; }
+      .sched-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+      .sched-details .summary-hint { font-weight: 700; font-size: 13.5px; color: var(--ink-soft); }
+      .sched-details .chev { margin-left: auto; font-size: 15px; color: var(--accent-strong); transition: transform .35s ease; }
+      .sched-details[open ] .chev { transform: rotate(180deg); }
+      .sched-details .details-body { padding: 4px 18px 22px; }
+      .sched-details .details-body .week-label:first-child { margin-top: 14px; }
+      @media (prefers-reduced-motion: no-preference) {
+        .sched-details[open ] .details-body { animation: detailsFade .5s cubic-bezier(.22,.61,.36,1) both; }
+        @keyframes detailsFade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      }
+
+      /* ---------- Motion (scroll fade-in etc.) ---------- */
+      @media (prefers-reduced-motion: no-preference) {
+        .reveal {
+          opacity: 0; transform: translateY(24px);
+          transition: opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1);
+          will-change: opacity, transform;
+        }
+        .reveal.in { opacity: 1; transform: none; }
+        .hero-in > * { animation: heroFadeUp .8s cubic-bezier(.22,.61,.36,1) both; }
+        .hero-in > *:nth-child(2) { animation-delay: .1s; }
+        .hero-in > *:nth-child(3) { animation-delay: .2s; }
+        .hero-in > *:nth-child(4) { animation-delay: .3s; }
+        .hero-in > *:nth-child(5) { animation-delay: .4s; }
+        .hero-in > *:nth-child(6) { animation-delay: .5s; }
+        @keyframes heroFadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+        nav.main a { position: relative; }
+        nav.main a:not(.btn)::after {
+          content: ""; position: absolute; left: 12px; right: 12px; bottom: 6px; height: 2px;
+          background: var(--accent); transform: scaleX(0); transform-origin: left;
+          transition: transform .3s ease;
+        }
+        nav.main a:not(.btn):hover::after { transform: scaleX(1); }
+        .btn, .wa-float { transition: transform .25s ease, filter .25s ease, box-shadow .25s ease; }
+        .class-card { transition: transform .35s ease, box-shadow .35s ease; }
+        .day-card { transition: transform .3s ease, box-shadow .3s ease; }
+        .poster-grid img { transition: transform .35s ease, box-shadow .35s ease; }
+      }
+      @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+        .btn:hover { transform: translateY(-2px); }
+        .wa-float:hover { transform: translateY(-2px); }
+        .class-card:hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(0,0,0,.13); }
+        .day-card:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,.10); }
+        .poster-grid figure:hover img { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.16); }
+      }
+
+      /* ---------- App-style schedule finder ---------- */
+      .app-sched {
+        background: var(--surface); border: 1.5px solid var(--accent);
+        border-radius: var(--radius); padding: 22px 22px 18px; margin: 6px 0 28px;
+      }
+      .app-sched-head { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+      .app-sched-head h3 { margin: 0; font-size: clamp(21px, 3.4vw, 26px); font-weight: 900; }
+      .app-sched-head p { margin: 4px 0 0; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+      .btn-today {
+        background: var(--accent); color: var(--accent-ink); border: 0; cursor: pointer;
+        min-height: 56px; padding: 14px 26px; border-radius: 999px;
+        font-family: inherit; font-weight: 900; font-size: 17px; white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(2,132,199,.28);
+      }
+      .btn-today:hover { filter: brightness(1.07); }
+      .filter-block { margin-top: 18px; }
+      .filter-label { font-weight: 900; font-size: 14px; letter-spacing: .06em; color: var(--accent-strong); margin: 0 0 8px; }
+      .pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+      .pill {
+        min-height: 48px; padding: 11px 18px; border-radius: 999px; cursor: pointer;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink);
+        font-family: inherit; font-weight: 800; font-size: 15.5px; line-height: 1.2;
+      }
+      .pill:hover { border-color: var(--accent); }
+      .pill.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .pill:focus-visible, .btn-today:focus-visible, .enquire-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .app-count { margin: 18px 0 0; font-weight: 900; font-size: 16.5px; }
+      .app-count .lat { color: var(--accent-strong); }
+      .app-results { margin-top: 12px; display: grid; gap: 18px; }
+      .app-day-head {
+        display: flex; align-items: baseline; gap: 10px; font-weight: 900; font-size: 16.5px;
+        padding-bottom: 6px; border-bottom: 2px solid var(--surface-2);
+      }
+      .app-day-head .lat { color: var(--accent-strong); font-size: 14px; letter-spacing: .04em; }
+      .app-rows { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+      .app-row {
+        display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+        background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px 10px 14px;
+      }
+      @media (prefers-color-scheme: dark) { .app-row { background: var(--surface-2); } }
+      .app-row time { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 14px; color: var(--accent-strong); white-space: nowrap; }
+      .app-row .cls { font-weight: 800; font-size: 15.5px; flex: 1 1 140px; }
+      .branch-tag {
+        font-size: 12.5px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+        background: var(--surface-2); color: var(--ink-soft); white-space: nowrap;
+      }
+      @media (prefers-color-scheme: dark) { .branch-tag { background: var(--bg); } }
+      .enquire-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 44px; padding: 9px 18px; border-radius: 999px;
+        background: var(--accent); color: var(--accent-ink); text-decoration: none;
+        font-weight: 900; font-size: 15px; white-space: nowrap;
+      }
+      .enquire-btn:hover { filter: brightness(1.07); }
+      .app-empty { margin: 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.8; background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; padding: 16px 18px; }
+      @media (max-width: 640px) {
+        .app-sched { padding: 18px 14px 14px; }
+        .app-sched-head { flex-direction: column; align-items: stretch; }
+        .btn-today { width: 100%; min-height: 58px; font-size: 18px; }
+        .pill { min-height: 50px; padding: 12px 18px; font-size: 16px; flex: 1 1 auto; text-align: center; }
+        .app-row { gap: 8px; }
+        .enquire-btn { min-height: 48px; flex: 1 1 100%; font-size: 16px; }
+      }
+
+      /* Branch dropdown — one control for finder, posters and text timetables */
+      .branch-picker { margin: 0 0 22px; }
+      .branch-select {
+        width: 100%; min-height: 58px; padding: 13px 48px 13px 18px;
+        font-family: inherit; font-size: 17.5px; font-weight: 800; color: var(--ink);
+        background-color: var(--surface); border: 1.5px solid var(--accent); border-radius: 12px;
+        appearance: none; -webkit-appearance: none; cursor: pointer;
+        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M2 2l6 6 6-6' fill='none' stroke='%230284c7' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+        background-repeat: no-repeat; background-position: right 18px center;
+      }
+      @media (prefers-color-scheme: dark) {
+        .branch-select { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M2 2l6 6 6-6' fill='none' stroke='%2338bdf8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+      }
+      .branch-select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .date-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+      .date-row .pill { flex: 0 0 auto; }
+      .date-input {
+        flex: 1 1 210px; min-height: 50px; padding: 10px 16px; border-radius: 999px;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink);
+        font-family: inherit; font-weight: 700; font-size: 16.5px; cursor: pointer;
+      }
+      .date-input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      @media (max-width: 640px) {
+        .branch-select { min-height: 60px; font-size: 18px; }
+        .date-input { min-height: 52px; font-size: 17px; }
+      }
+
+      /* Schedule: two stacked branch blocks (Kwun Tong first, then Central),
+         each with its own posters, date finder and text timetable */
+      .branch-group { margin-top: 54px; }
+      #schedule .sec-head + .branch-group { margin-top: 4px; }
+      .branch-sec-title {
+        font-size: clamp(24px, 4vw, 30px); font-weight: 900; margin: 0 0 16px;
+        padding-bottom: 10px; border-bottom: 3px solid var(--surface-2);
+      }
+      .branch-group .sched-branch { margin-top: 30px; }
+      .branch-group .app-sched { margin-top: 22px; }
+
+      /* ---------- Blog / Article ---------- */
+      .blog-card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 26px 28px; max-width: 860px;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .blog-card { transition: transform .35s ease, box-shadow .35s ease; }
+      }
+      @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+        .blog-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.12); }
+      }
+      .blog-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+      .blog-meta .date {
+        font-family: "Archivo", sans-serif; font-weight: 800; font-size: 13.5px;
+        letter-spacing: .05em; color: var(--accent-strong);
+      }
+      .blog-card h3 { margin: 0 0 10px; font-size: clamp(21px, 3.4vw, 26px); font-weight: 900; line-height: 1.4; }
+      .blog-card h3 a { text-decoration: none; }
+      .blog-card h3 a:hover { color: var(--accent); text-decoration: underline; }
+      .blog-card .excerpt { margin: 0 0 14px; color: var(--ink-soft); font-size: 16px; }
+      .read-more {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 900; font-size: 15.5px;
+        color: var(--accent-strong); text-decoration: none; min-height: 44px;
+      }
+      .read-more:hover { text-decoration: underline; }
+
+      .article-band { background: var(--surface-2); }
+      @media (prefers-color-scheme: dark) { .article-band { background: var(--surface); } }
+      .article-sheet {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        max-width: 840px; margin: 0 auto; padding: clamp(26px, 5vw, 52px);
+      }
+      @media (prefers-color-scheme: dark) { .article-sheet { background: var(--surface-2); } }
+      .back-link {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 15px;
+        color: var(--accent-strong); text-decoration: none; min-height: 44px; margin-bottom: 10px;
+      }
+      .back-link:hover { text-decoration: underline; }
+      /* Back-to-home: prominent button at top of sub-pages (schedule / blog) */
+      .back-home-wrap { margin-bottom: 22px; }
+      .back-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 56px; padding: 14px 30px; border-radius: 999px;
+        background: var(--accent); color: var(--accent-ink);
+        font-weight: 900; font-size: 17px; text-decoration: none;
+        box-shadow: 0 8px 20px rgba(2,132,199,.28);
+      }
+      .back-home-btn:hover { filter: brightness(1.07); text-decoration: none; }
+      .back-home-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .back-home-btn { width: 100%; min-height: 60px; font-size: 18px; padding: 16px 24px; }
+      }
+      /* Footer back-to-home link (shown on every page) */
+      .foot-home { margin-top: 34px; }
+      .foot-home-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 12px 26px; border-radius: 999px;
+        border: 2px solid currentColor; color: inherit;
+        font-weight: 900; font-size: 16.5px; text-decoration: none;
+      }
+      .foot-home-btn:hover { text-decoration: none; opacity: .82; }
+      .foot-home-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+      @media (max-width: 640px) {
+        .foot-home-btn { width: 100%; min-height: 56px; font-size: 17px; }
+      }
+      .article-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 14.5px; color: var(--ink-soft); margin-bottom: 14px; }
+      .article-meta .date { font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: .05em; color: var(--accent-strong); }
+      .article-sheet h1 { font-size: clamp(27px, 5vw, 38px); line-height: 1.35; font-weight: 900; margin: 0 0 16px; }
+      .article-body { font-size: 17px; line-height: 1.9; }
+      .article-body p { margin: 0 0 20px; }
+      .article-body h2 { font-size: clamp(20px, 3.6vw, 24px); font-weight: 900; line-height: 1.45; margin: 34px 0 12px; }
+      .article-cta {
+        margin-top: 36px; background: var(--surface-2); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 24px 26px;
+      }
+      @media (prefers-color-scheme: dark) { .article-cta { background: var(--surface); } }
+      .article-cta p { margin: 0; font-size: 16.5px; line-height: 1.85; }
+      .article-cta .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+      @media (max-width: 640px) {
+        .blog-card { padding: 22px 20px; }
+        .article-cta .cta-row .btn { flex: 1 1 100%; }
+      }
+
+      /* ---------- Home: BMI tool entry / Nutrition / Community ---------- */
+      .home-tool-card {
+        display: grid; grid-template-columns: 1.15fr .85fr; gap: 30px; align-items: center;
+        background: var(--surface); border: 1.5px solid var(--accent);
+        border-radius: var(--radius); padding: 32px;
+      }
+      @media (max-width: 860px) { .home-tool-card { grid-template-columns: 1fr; padding: 24px 20px; } }
+      .home-tool-card h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 900; line-height: 1.3; margin: 0 0 10px; }
+      .home-tool-card p { margin: 0 0 18px; color: var(--ink-soft); font-size: 16.5px; line-height: 1.8; }
+      .tool-visual { text-align: center; }
+      .tool-visual .big { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 72px; line-height: 1; color: var(--accent); letter-spacing: .02em; }
+      .tool-visual .bmi-scale { margin-top: 22px; text-align: left; }
+      .tool-visual .scale-cats { display: flex; justify-content: space-between; margin-top: 8px; font-size: 13px; font-weight: 800; color: var(--ink-soft); }
+      .tool-fine { margin: 14px 0 0 !important; font-size: 13.5px !important; }
+      .scope-note {
+        margin-top: 20px; background: var(--surface-2); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 18px 22px; font-size: 15.5px; line-height: 1.8; color: var(--ink-soft);
+      }
+      .scope-note strong { color: var(--ink); }
+      .nutrition-cta { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .nut-eyebrow {
+        margin: 0 0 8px; font-family: "Archivo", "Noto Sans TC", sans-serif;
+        font-weight: 800; font-size: 13.5px; letter-spacing: .28em; color: var(--accent-strong);
+      }
+      .nut-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0 30px; }
+      @media (max-width: 860px) { .nut-tiles { grid-template-columns: repeat(2, 1fr); } }
+      .nut-tile {
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+        padding: 18px 16px; font-weight: 900; font-size: 16.5px;
+        display: flex; flex-direction: column; gap: 10px;
+      }
+      .nut-tile svg { width: 26px; height: 26px; stroke: var(--accent-strong); }
+      .nut-online { margin: 18px 0 0; font-size: 16px; line-height: 1.8; }
+      .funnel-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+      @media (max-width: 720px) { .funnel-paths { grid-template-columns: 1fr; } }
+      .funnel-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .funnel-card h3 { margin: 0 0 8px; font-size: 19px; font-weight: 900; }
+      .funnel-card p { margin: 0 0 14px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.75; }
+      .bmi-field select {
+        width: 100%; min-height: 56px; padding: 10px 14px;
+        font-family: inherit; font-size: 17px; font-weight: 700; color: var(--ink);
+        background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; cursor: pointer;
+      }
+      .cal-values { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 10px; }
+      .cal-values .cal-item { font-size: 15.5px; color: var(--ink-soft); }
+      .cal-values .cal-item strong { display: block; font-family: "Archivo", sans-serif; font-size: 27px; color: var(--ink); line-height: 1.15; }
+      .community-band { background: var(--dark-band); color: var(--dark-band-ink); }
+      .community-in { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; justify-content: space-between; }
+      .community-in h2 { font-size: clamp(21px, 3.4vw, 27px); font-weight: 900; margin: 0 0 4px; }
+      .community-in p { margin: 0; font-size: 15.5px; opacity: .85; max-width: 640px; }
+
+      /* ---------- BMI Calculator ---------- */
+      .bmi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+      @media (max-width: 920px) { .bmi-grid { grid-template-columns: 1fr; } }
+      .bmi-card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 26px;
+      }
+      @media (max-width: 640px) { .bmi-card { padding: 20px 16px; } }
+      .bmi-card h3 { margin: 0 0 14px; font-size: 20px; font-weight: 900; }
+      .bmi-field { margin-bottom: 20px; }
+      .bmi-field > label, .bmi-field-label {
+        display: block; font-weight: 900; font-size: 15px; letter-spacing: .04em;
+        color: var(--accent-strong); margin: 0 0 8px;
+      }
+      .gender-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .gender-btn {
+        min-height: 58px; padding: 12px; border-radius: 999px; cursor: pointer;
+        border: 1.5px solid var(--line); background: var(--bg); color: var(--ink);
+        font-family: inherit; font-weight: 900; font-size: 17px;
+      }
+      .gender-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .gender-btn:focus-visible, .bmi-field input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      .bmi-field input[type="number"] {
+        width: 100%; min-height: 62px; padding: 12px 16px;
+        font-family: inherit; font-size: 25px; font-weight: 800; color: var(--ink);
+        background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px;
+      }
+      .bmi-field input[type="range"] { width: 100%; height: 34px; accent-color: var(--accent); cursor: pointer; }
+      .bmi-unit { font-size: 14.5px; color: var(--ink-soft); font-weight: 700; margin-top: 2px; }
+      .bmi-result { text-align: center; padding: 8px 0 4px; }
+      .bmi-result-label { font-weight: 900; font-size: 14px; letter-spacing: .08em; color: var(--ink-soft); margin: 0; }
+      .bmi-result-num { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 68px; line-height: 1.05; margin: 2px 0 8px; }
+      .bmi-badge {
+        display: inline-block; padding: 7px 18px; border-radius: 999px;
+        color: #fff; font-weight: 900; font-size: 16.5px;
+      }
+      .cat-under { background: #0284c7; }
+      .cat-healthy { background: #16a34a; }
+      .cat-over { background: #d97706; }
+      .cat-obese { background: #dc2626; }
+      .bmi-scale { position: relative; margin: 30px 6px 0; }
+      .bmi-scale-bar { display: flex; height: 16px; border-radius: 999px; overflow: hidden; }
+      .bmi-scale-bar span { display: block; height: 100%; }
+      .seg-under { background: #38bdf8; }
+      .seg-healthy { background: #22c55e; }
+      .seg-over { background: #facc15; }
+      .seg-obese { background: #ef4444; }
+      .bmi-marker {
+        position: absolute; top: -9px; left: 50%; width: 4px; height: 34px;
+        background: var(--ink); border-radius: 2px; transform: translateX(-50%);
+        transition: left .45s cubic-bezier(.22,.61,.36,1);
+      }
+      .bmi-marker::after {
+        content: ""; position: absolute; left: 50%; bottom: -7px; transform: translateX(-50%);
+        border: 6px solid transparent; border-top: 7px solid var(--ink); border-bottom: 0;
+      }
+      .bmi-scale-labels { position: relative; height: 22px; margin-top: 10px; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); font-family: "Archivo", sans-serif; }
+      .bmi-scale-labels span { position: absolute; transform: translateX(-50%); }
+      .bmi-scale-labels span:first-child { transform: none; }
+      .bmi-scale-labels span:last-child { transform: translateX(-100%); }
+      .bmi-info {
+        margin-top: 18px; background: var(--bg); border: 1px solid var(--line);
+        border-radius: 12px; padding: 16px 18px; font-size: 16px; line-height: 1.75;
+      }
+      @media (prefers-color-scheme: dark) { .bmi-info { background: var(--surface-2); } }
+      .bmi-info p { margin: 0; }
+      .bmi-info p + p { margin-top: 6px; }
+      .bmi-info strong { color: var(--accent-strong); }
+      .bmi-advice { margin-top: 18px; }
+      .bmi-advice h4 { margin: 0 0 8px; font-size: 17px; font-weight: 900; }
+      .bmi-advice p { margin: 0; color: var(--ink-soft); font-size: 16px; line-height: 1.85; }
+      .bmi-disclaimer { margin: 18px 0 0; font-size: 13.5px; color: var(--ink-soft); }
+      .bmi-cta { display: grid; gap: 12px; margin-top: 20px; }
+      .bmi-cta .btn { width: 100%; min-height: 62px; font-size: 18px; padding: 14px 20px; text-align: center; }
+      .btn-nutrition { background: var(--surface-2); color: var(--ink); border: 2px solid var(--accent); }
+      .btn-nutrition:hover { filter: brightness(1.03); }
+      #bmiCanvasWrap {
+        position: relative; height: 520px; border-radius: 12px; overflow: hidden;
+        background: linear-gradient(180deg, var(--surface-2), var(--bg));
+        border: 1px solid var(--line); cursor: grab; touch-action: none;
+      }
+      #bmiCanvasWrap:active { cursor: grabbing; }
+      #bmiCanvasWrap canvas { display: block; }
+      @media (max-width: 640px) { #bmiCanvasWrap { height: 410px; } }
+      .bmi-drag-hint { margin: 12px 0 0; text-align: center; font-weight: 800; font-size: 14.5px; color: var(--accent-strong); }
+      .bmi-model-note { margin: 6px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-soft); }
+      #bmiFallback { display: none; padding: 30px 10px 6px; text-align: center; }
+      #bmiFallbackFigure { display: inline-block; transform-origin: 50% 100%; transition: transform .45s cubic-bezier(.22,.61,.36,1); }
+    </style>
+  
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://fitmovehk.com/#website",
+      "url": "https://fitmovehk.com/",
+      "name": "FitMove HK",
+      "alternateName": [
+        "FitMove",
+        "Fitzion Base",
+        "BZ Central"
+      ],
+      "inLanguage": [
+        "zh-Hant-HK",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://fitmovehk.com/#organization"
+      }
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#organization",
+      "name": "FitMove HK",
+      "url": "https://fitmovehk.com/",
+      "telephone": "+85252262757",
+      "priceRange": "$98 起",
+      "image": "https://fitmovehk.com/assets/hero.jpg",
+      "description": "中環及觀塘室內小組運動班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，適合新手及零運動基礎人士，附最新時間表。",
+      "location": [
+        {
+          "@id": "https://fitmovehk.com/#central"
+        },
+        {
+          "@id": "https://fitmovehk.com/#kwuntong"
+        }
+      ],
+      "makesOffer": {
+        "@type": "Offer",
+        "name": "試堂體驗",
+        "description": "中環或觀塘室內小組運動班試堂一堂，經 WhatsApp 預約留位。",
+        "price": "98",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://fitmovehk.com/#trial"
+      }
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#central",
+      "name": "FitMove HK 中環店（BZ Central）",
+      "branchOf": {
+        "@id": "https://fitmovehk.com/#organization"
+      },
+      "telephone": "+85252262757",
+      "url": "https://fitmovehk.com/#central",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=中環砵典乍街24-26號寶城大廈",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "砵典乍街24-26號寶城大廈1樓及4樓全層（近中環站C出口）",
+        "addressLocality": "中環",
+        "addressRegion": "香港島",
+        "addressCountry": "HK"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "11:00",
+          "closes": "20:45"
+        }
+      ]
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://fitmovehk.com/#kwuntong",
+      "name": "Fitzion Base 觀塘店（FitMove HK）",
+      "branchOf": {
+        "@id": "https://fitmovehk.com/#organization"
+      },
+      "telephone": "+85252262757",
+      "url": "https://fitmovehk.com/#kwuntong",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=觀塘駿業街41號日昇亞太中心",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "駿業街41號日昇亞太中心21樓1室",
+        "addressLocality": "觀塘",
+        "addressRegion": "九龍",
+        "addressCountry": "HK"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "12:10",
+          "closes": "20:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:50",
+          "closes": "16:50"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+<header class="site">
+      <div class="wrap header-in">
+        <a class="brand" href="index.html" aria-label="FitMove HK 首頁">
+          <span class="name">FIT<em>MOVE</em> HK</span>
+          <span class="dom lat">fitmovehk.com</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language 語言">
+          <button type="button" data-lang-btn="zh" class="active" aria-pressed="true">中文</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false">☰</button>
+        <nav class="main" id="mainNav" aria-label="主要導覽">
+          <a href="index.html" data-key="nav_home">首頁</a>
+          <a href="index.html#classes" data-key="nav_classes">運動課程</a>
+          <a href="schedule.html" data-key="nav_schedule">課程時間表</a>
+          <a href="bmi.html" data-key="nav_bmi" class="nav-active">免費 3D 身材模擬器</a>
+          <a href="index.html#nutrition" data-key="nav_nutrition">一對一健康飲食管理</a>
+          <a class="btn btn-wa btn-sm" data-wa="general" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="nav_wa">WhatsApp 查詢</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="bmi">
+        <div class="wrap">
+          <div class="back-home-wrap">
+            <a class="back-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
+          </div>
+          <div class="sec-head reveal">
+            <h2 data-key="bmi_h2">BMI 測量</h2>
+            <p class="stack-lines" data-key="bmi_intro"><span>輸入身高同體重，即刻計出你嘅 BMI。</span><span>隔離個虛擬 3D 人體會跟住你嘅數字變身形，拖動就可以旋轉睇前後左右。</span></p>
+          </div>
+          <div class="bmi-grid">
+            <div class="bmi-card reveal">
+              <div class="bmi-field">
+                <p class="bmi-field-label" data-key="bmi_gender">性別</p>
+                <div class="gender-row" role="group" aria-label="性別 Gender">
+                  <button type="button" class="gender-btn active" id="genderMale" data-key="bmi_male" aria-pressed="true">男</button>
+                  <button type="button" class="gender-btn" id="genderFemale" data-key="bmi_female" aria-pressed="false">女</button>
+                </div>
+              </div>
+              <div class="bmi-field">
+                <label for="bmiHeight" data-key="bmi_height">身高 Height（cm）</label>
+                <input type="number" id="bmiHeight" value="170" min="100" max="230" step="1" inputmode="decimal" />
+                <input type="range" id="bmiHeightRange" min="130" max="210" step="1" value="170" aria-label="身高滑桿 Height slider" />
+              </div>
+              <div class="bmi-field">
+                <label for="bmiWeight" data-key="bmi_weight">體重 Weight（kg）</label>
+                <input type="number" id="bmiWeight" value="70" min="25" max="250" step="0.5" inputmode="decimal" />
+                <input type="range" id="bmiWeightRange" min="35" max="160" step="0.5" value="70" aria-label="體重滑桿 Weight slider" />
+              </div>
+              <div class="bmi-field">
+                <label for="bmiAge" data-key="bmi_age">年齡 Age（選填 Optional）</label>
+                <input type="number" id="bmiAge" min="5" max="110" step="1" inputmode="numeric" placeholder="例：30" />
+              </div>
+              <div class="bmi-result" aria-live="polite">
+                <p class="bmi-result-label" data-key="bmi_result_label">你嘅 BMI</p>
+                <p class="bmi-result-num lat" id="bmiValue">24.2</p>
+                <span class="bmi-badge cat-healthy" id="bmiBadge">健康</span>
+              </div>
+              <div class="bmi-scale" aria-hidden="true">
+                <div class="bmi-scale-bar">
+                  <span class="seg-under" style="width:17.3%"></span>
+                  <span class="seg-healthy" style="width:25%"></span>
+                  <span class="seg-over" style="width:19.2%"></span>
+                  <span class="seg-obese" style="width:38.5%"></span>
+                </div>
+                <div class="bmi-marker" id="bmiMarker"></div>
+                <div class="bmi-scale-labels">
+                  <span style="left:0">14</span>
+                  <span style="left:17.3%">18.5</span>
+                  <span style="left:42.3%">25</span>
+                  <span style="left:61.5%">30</span>
+                  <span style="left:100%">40</span>
+                </div>
+              </div>
+              <div class="bmi-info">
+                <p><strong data-key="bmi_range_h">健康體重範圍</strong>：<span id="bmiRangeText">—</span></p>
+                <p id="bmiDeltaText">—</p>
+              </div>
+              <div class="bmi-info">
+                <p><strong data-key="bmi_cal_h">每日熱量需求（估算）</strong></p>
+                <div class="bmi-field" style="margin:12px 0 4px">
+                  <label for="bmiActivity" data-key="bmi_cal_act">活動量 Activity Level</label>
+                  <select id="bmiActivity">
+                    <option value="1.2">久坐少運動 Sedentary</option>
+                    <option value="1.375" selected>輕量活動 Lightly Active</option>
+                    <option value="1.55">中等活動 Moderately Active</option>
+                  </select>
+                </div>
+                <div class="cal-values">
+                  <div class="cal-item"><span data-key="bmi_bmr">基礎代謝 BMR</span><strong class="lat" id="bmiBmr">—</strong></div>
+                  <div class="cal-item"><span data-key="bmi_tdee">每日需求 Daily Needs</span><strong class="lat" id="bmiTdee">—</strong></div>
+                </div>
+                <p id="bmiCalNote" style="margin-top:10px;font-size:14px">—</p>
+              </div>
+              <div class="bmi-advice">
+                <h4 data-key="bmi_advice_h">俾你嘅建議</h4>
+                <p id="bmiAdviceText">—</p>
+              </div>
+              <p class="bmi-disclaimer" data-key="bmi_disclaimer">此工具只供參考，唔係醫療診斷或治療。</p>
+              <div class="bmi-cta">
+                <a class="btn btn-wa" id="bmiCtaTrial" href="https://wa.me/85252262757" target="_blank" rel="noopener" data-key="bmi_cta_trial">問 $98 試堂</a>
+                <a class="btn btn-nutrition" id="bmiCtaNutrition" href="https://wa.me/85252262757" target="_blank" rel="noopener" data-key="bmi_cta_nutrition">了解健康飲食一對一計劃</a>
+              </div>
+            </div>
+            <div class="bmi-card reveal">
+              <h3 data-key="bmi_model_h3">你嘅虛擬 3D 人體</h3>
+              <div id="bmiCanvasWrap">
+                <div id="bmiFallback" aria-hidden="true">
+                  <div id="bmiFallbackFigure">
+                    <svg width="150" height="300" viewBox="0 0 150 300" role="img" aria-label="虛擬人體示意圖">
+                      <circle cx="75" cy="34" r="24" fill="#e8a87c" />
+                      <rect x="52" y="62" width="46" height="86" rx="20" fill="#0284c7" />
+                      <rect x="30" y="68" width="16" height="76" rx="8" fill="#e8a87c" />
+                      <rect x="104" y="68" width="16" height="76" rx="8" fill="#e8a87c" />
+                      <rect x="54" y="146" width="17" height="118" rx="8" fill="#0b2a45" />
+                      <rect x="79" y="146" width="17" height="118" rx="8" fill="#0b2a45" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="bmi-drag-hint" data-key="bmi_drag">↔ 拖動模型可以旋轉，睇晒前後左右</p>
+              <p class="bmi-model-note" data-key="bmi_model_note">虛擬模型只作示意，身形比例會跟 BMI 同性別調整，唔係真人相片。</p>
+            </div>
+          </div>
+          <div class="funnel-paths">
+            <div class="funnel-card reveal">
+              <h3 data-key="path_sport_h">想郁動多啲？行運動呢條路</h3>
+              <p data-key="path_sport_p">先試一堂 $98 試堂，感受下室內運動課程嘅氣氛同強度，啱先再加入恆常課程，慢慢建立運動習慣。</p>
+              <a class="btn btn-accent" href="index.html#trial" data-key="path_sport_btn">睇 $98 試堂點報名</a>
+            </div>
+            <div class="funnel-card reveal">
+              <h3 data-key="path_nut_h">想由飲食入手？行營養呢條路</h3>
+              <p data-key="path_nut_p">透過一對一飲食管理，按你嘅運動目標、飲食習慣同生活方式去調整；住得遠、唔方便嚟中環或觀塘上堂，都可以線上跟進。</p>
+              <a class="btn btn-nutrition" href="index.html#nutrition" data-key="path_nut_btn">了解一對一飲食管理</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+<footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h4>FITMOVE HK</h4>
+            <p data-key="foot_desc">香港室內小組運動班：彈床、HIIT、TRX、燃脂、伸展。<br />新手、零運動基礎都適合。</p>
+            <p data-key="foot_contact">查詢：WhatsApp <a href="https://wa.me/85252262757" target="_blank" rel="noopener">5226 2757</a>（Kwan 教練）<br />後備：Cat 教練 <a href="https://wa.me/85266748491" target="_blank" rel="noopener">6674 8491</a></p>
+            <p class="lat" style="opacity:.65">fitmovehk.com</p>
+          </div>
+          <div>
+            <h4 data-key="foot_loc_h">分店地址</h4>
+            <ul>
+              <li data-key="foot_central"><strong>中環店</strong><br />中環砵典乍街 24-26 號寶城大廈 1 樓及 4 樓全層<br />中環站 C 出口 3 分鐘</li>
+              <li data-key="foot_kt"><strong>觀塘 Fitzion Base</strong><br />觀塘駿業街 41 號日昇亞太中心 21 樓 1 室</li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-key="foot_links_h">快速連結</h4>
+            <ul>
+              <li><a href="index.html" data-key="nav_home">首頁</a></li>
+              <li><a href="index.html#classes" data-key="nav_classes">課程一覽</a></li>
+              <li><a href="schedule.html" data-key="nav_schedule">時間表</a></li>
+              <li><a href="index.html#central" data-key="foot_central_link">中環室內運動班</a></li>
+              <li><a href="index.html#kwuntong" data-key="foot_kt_link">觀塘室內運動班</a></li>
+              <li><a href="index.html#trial" data-key="foot_trial_link">$98 試堂</a></li>
+              <li><a href="index.html#nutrition" data-key="nav_nutrition">一對一健康飲食管理</a></li>
+              <li><a href="blog.html" data-key="nav_blog">文章</a></li>
+              <li><a href="bmi.html" data-key="nav_bmi">BMI 測量</a></li>
+              <li><a href="blog.html#article-central-lunch-40min">中環午休40分鐘可以做咩運動？FitMove HK 時間表點揀堂</a></li>
+              <li><a href="https://wa.me/85252262757" target="_blank" rel="noopener">WhatsApp 5226 2757</a></li>
+              <li><a href="https://wa.me/85266748491" target="_blank" rel="noopener">Cat 教練（後備）6674 8491</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-home">
+          <a class="foot-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
+        </div>
+        <p class="foot-note" data-key="foot_note">© 2026 FitMove HK. 課程時間及收費以 WhatsApp 查詢確認為準。</p>
+      </div>
+    </footer>
+
+<script>
+
+      (function () {
+        var EN = {
+          back_home: "← Back to Home",
+          nav_home: "Home",
+          nav_classes: "Classes",
+          nav_schedule: "Class Timetable",
+          nav_central: "Central",
+          nav_kwuntong: "Kwun Tong",
+          nav_trial: "$98 Trial",
+          nav_blog: "Blog",
+          nav_bmi: "Free 3D Body Simulator",
+          nav_nutrition: "1-on-1 Healthy Eating",
+          tool_h2: "Free 3D Body Check — BMI Tool",
+          tool_p: "Enter your height and weight for an instant BMI and an estimated daily calorie needs. The virtual 3D body changes shape with your numbers — drag it to view the front, side and back — and you also get your healthy weight range plus exercise-and-nutrition management suggestions for your next step.",
+          tool_btn: "Try It Free →",
+          tool_fine: "For reference only — not a medical diagnosis or treatment.",
+          tool_cat1: "Under",
+          tool_cat2: "Healthy",
+          tool_cat3: "Over",
+          tool_cat4: "Obese",
+          nut_h2: "Beyond Exercise, Eating Well Matters Too.",
+          nut_p: "<span>No starving, and no giving up the foods you love completely.</span><span>Through one-on-one eating guidance, build healthy habits that fit your own pace of life — pair exercise with the right food, and exercise-and-nutrition management becomes complete.</span>",
+          nut_t1: "Personal Diet Analysis",
+          nut_t2: "Personalised Eating Advice",
+          nut_t3: "1-on-1 Coach Follow-Up",
+          nut_t4: "Healthy Habit Management",
+          nut_online: "Distance is not a problem: even if coming to Central or Kwun Tong is not convenient, the one-on-one follow-up can be done through online eating management, wherever you are.",
+          nut_c1_h: "Coach's Background",
+          nut_c1_p: "<span>Coach Kwan is a FitMove HK fitness coach who also provides everyday healthy-eating guidance for members, and knows the eating-out challenges of office workers and busy schedules well.</span><span>This is general healthy-eating guidance from a fitness coach — he is not a registered dietitian.</span>",
+          nut_c2_h: "What the Service Covers",
+          nut_c2_p: "<span>We start by understanding your current eating habits and routine, then agree on changes you can actually keep.</span><span>What to eat before and after exercise, eating-out choices, portion control and getting enough protein, with regular one-on-one follow-ups to fine-tune — not just a meal plan handed over once.</span>",
+          nut_c3_h: "Who It Is For",
+          nut_c3_p: "<span>Adults who want to build healthier eating habits and manage their weight alongside exercise.</span><span>It is everyday lifestyle guidance, suitable for generally healthy adults.</span>",
+          nut_scope: "<strong>Scope:</strong> This service is general healthy-eating guidance only. It is not medical nutrition therapy and does not replace the advice of a doctor or a registered dietitian. If you have a medical condition, are pregnant, or have special health needs, please consult a doctor or registered dietitian first. All content here is for reference only and is not a medical diagnosis or treatment.",
+          nut_btn: "Learn About 1-on-1 Healthy Eating Management",
+          comm_h2: "FitMove HK Health Community",
+          comm_p: "Train together, share healthy-eating tips, and keep each other going. More class-picking guides and practical tips are in the blog.",
+          comm_btn: "Read the Blog →",
+          bmi_h2: "BMI Calculator",
+          bmi_intro: "<span>Enter your height and weight to get your BMI instantly.</span><span>The virtual 3D body next to it changes shape with your numbers — drag it to spin and view from the front, side and back.</span>",
+          bmi_gender: "Gender",
+          bmi_male: "Male",
+          bmi_female: "Female",
+          bmi_height: "Height (cm)",
+          bmi_weight: "Weight (kg)",
+          bmi_age: "Age (optional)",
+          bmi_result_label: "YOUR BMI",
+          bmi_range_h: "Healthy weight range",
+          bmi_advice_h: "Suggestions for You",
+          bmi_disclaimer: "This tool is for reference only and is not a medical diagnosis or treatment.",
+          bmi_cta_trial: "Ask About the $98 Trial Class",
+          bmi_cta_nutrition: "Learn About the 1-on-1 Healthy Eating Plan",
+          bmi_model_h3: "Your Virtual 3D Body",
+          bmi_drag: "↔ Drag the model to rotate — front, side and back",
+          bmi_model_note: "Illustrative virtual model only — proportions adjust with your BMI and gender. Not a real photo.",
+          bmi_cal_h: "Estimated Daily Calorie Needs",
+          bmi_cal_act: "Activity Level",
+          bmi_bmr: "BMR (Basal Metabolic Rate)",
+          bmi_tdee: "Daily Needs (Estimate)",
+          path_sport_h: "Want to Move More? Take the Exercise Path",
+          path_sport_p: "Start with a $98 trial class to feel the vibe and intensity of our indoor classes. If it fits, join regular classes and build the habit step by step.",
+          path_sport_btn: "See How the $98 Trial Works",
+          path_nut_h: "Prefer to Start with Food? Take the Nutrition Path",
+          path_nut_p: "Through one-on-one eating management, adjusted around your exercise goals, eating habits and lifestyle. Live far from Central or Kwun Tong? Follow-ups can be done online.",
+          path_nut_btn: "Learn About 1-on-1 Eating Management",
+          nav_faq: "FAQ",
+          foot_contact: "Enquiries: WhatsApp <a href=\"https://wa.me/85252262757\" target=\"_blank\" rel=\"noopener\">5226 2757</a> (Coach Kwan)<br />Backup: Coach Cat <a href=\"https://wa.me/85266748491\" target=\"_blank\" rel=\"noopener\">6674 8491</a>",
+          blog_h2: "Blog",
+          blog_p: "<span>Class-picking guides and practical tips —</span><span>choose the right indoor small-group class in Central or Kwun Tong by location, time and goal.</span>",
+          blog_card_branch: "Location: Central · BZ Central",
+          blog_read: "Read the full article",
+          article_back: "Back to all articles",
+          article_wa_btn: "WhatsApp Kwan — 5226 2757",
+          article_sched_btn: "View December Timetable",
+          nav_wa: "WhatsApp Us",
+          hero_eyebrow: "MOVE BETTER · FEEL BETTER",
+          hero_h1: "Fall in love with exercise, from your very first class.",
+          hero_sub: "Hong Kong Indoor Small-Group Fitness Classes",
+          hero_meta: "Central · Kwun Tong <span class=\"sep\">|</span> Beginner-Friendly <span class=\"sep\">|</span> Professional Coaching",
+          hero_trial: "HK$98 First Trial Class",
+          hero_sched: "View the Latest Timetable",
+          hero_fine: "Zero Experience OK ・ Small-Group Coaching ・ Adjustable Intensity",
+          classes_h2: "Our Classes",
+          classes_p: "<span>No need to run outdoors — you can sweat and burn just as hard indoors.</span><span>Seven signature classes, from high-energy fat burn to deep stretch — mix and match your week.</span><span>Available in Central and Kwun Tong.</span><span>See the Timetable page for the latest schedules; confirm spots via WhatsApp.</span>",
+          c1_title: "Trampoline",
+          c1_p: "Bounce to the music on a mini trampoline. Low impact, high sweat and easy on the knees — our most popular starter class for fat burn.",
+          c2_title: "CardioStep",
+          c2_p: "Step aerobics with an upbeat rhythm. Builds cardio fitness while toning legs and glutes — you will leave feeling light.",
+          c3_title: "TRX Suspension Training",
+          c3_p: "Bodyweight resistance training — change the angle, change the intensity. Core, back and arms in one session. Great for strength and toning.",
+          c4_title: "HIIT Fat Burn",
+          c4_p: "High-intensity intervals that push your heart rate up fast and keep burning after class. The best pick if you are short on time.",
+          c5_title: "Mat Pilates",
+          c5_p: "Mat-based Pilates focused on core control, posture and deep muscles. Especially good if you sit at a desk all day with a sore back.",
+          c6_title: "Sculpt Yoga",
+          c6_p: "Yoga flows with light dumbbells — stretch and tone at a gentle pace, but you will definitely feel it afterwards.",
+          c7_title: "Relaxing Stretch",
+          c7_p: "Joint mobility work and full-body relaxing stretches. Loosen tight shoulders, neck and hips, and move better in every other class.",
+          chip_popular: "Popular",
+          chip_fatburn: "Fat Burn",
+          chip_beginner: "Beginner-Friendly",
+          chip_cardio: "Cardio",
+          chip_legs: "Legs &amp; Glutes",
+          chip_strength: "Strength",
+          chip_core: "Core",
+          chip_adjustable: "Adjustable Intensity",
+          chip_efficient: "Efficient Fat Burn",
+          chip_advanced: "Advanced OK",
+          chip_posture: "Posture",
+          chip_tone: "Tone",
+          chip_stretch: "Stretch",
+          chip_recovery: "Recovery",
+          chip_mobility: "Flexibility",
+          central_h2: "Central Indoor Fitness Classes",
+          central_sub: "3 minutes from Central Station Exit C",
+          central_p1: "<span>Working in Central and want to move at lunch or after work?</span><span>All our Central classes are indoor small-group sessions: <strong>trampoline, HIIT, TRX, fat-burn and stretching</strong> — no sun, no rain, no packed big-box gym.</span>",
+          central_p2: "<span>Small-group coaching — your coach checks your form and adjusts intensity for you.</span><span>Whether your goal is fat loss, muscle gain, or just loosening up after sitting all day, you will keep up. Beginners with zero experience are welcome.</span>",
+          tag_tramp: "Trampoline",
+          tag_fatburn: "Fat Burn",
+          tag_stretch: "Stretch",
+          tag_group: "Small Group",
+          lbl_address: "Address",
+          lbl_transport: "Transport",
+          lbl_enquiry: "Enquiries",
+          lbl_studio: "Studio",
+          central_addr: "1/F &amp; 4/F, Po Cheung Building, 24–26 Pottinger Street, Central",
+          central_trans: "MTR Central Station Exit C, approx. 3-min walk",
+          central_wa: "WhatsApp — Central Classes",
+          kt_h2: "Kwun Tong · Fitzion Base",
+          kt_sub: "Kwun Tong Indoor Classes · Tsun Yip Street",
+          kt_p1: "<span>Fitzion Base is our Kwun Tong home — a spacious studio running <strong>trampoline, HIIT, TRX, fat-burn and stretching</strong> small-group classes.</span><span>Live in Kwun Tong or Tseung Kwan O, or work in Kowloon East? No need to cross the harbour.</span>",
+          kt_p2: "<span>Same as Central: small groups, adjustable intensity, beginner-friendly.</span><span>First time? Do not worry — your coach will give you a version that suits your level.</span>",
+          kt_addr: "Room 1, 21/F, 41 Tsun Yip Street, Kwun Tong",
+          kt_wa: "WhatsApp — Kwun Tong Classes",
+          trial_h2: "Trial Class",
+          trial_p: "<span>New here? Do not commit to a full plan yet.</span><span>Try one class first, feel the vibe and coaching style, then decide.</span>",
+          s1_h: "WhatsApp Us",
+          s1_p: "<span>WhatsApp 5226 2757 and tell us your preferred location (Central / Kwun Tong) and class.</span><span>We will check the soonest available slots for you.</span>",
+          s2_h: "Pick a Time &amp; Book",
+          s2_p: "<span>Small-group spots are limited. Once confirmed, we will reserve yours.</span><span>Just bring workout clothes and a water bottle — equipment is on us.</span>",
+          s3_h: "Come &amp; Try",
+          s3_p: "<span>Arrive 10 minutes early. Your coach will ask about your experience and goals,</span><span>then adjust the class intensity for you.</span>",
+          faq_h2: "FAQ",
+          q1: "I have never exercised. Can I keep up?",
+          a1: "<span>Absolutely. All our Central and Kwun Tong indoor classes are small-group. Your coach demos every move and gives easier or harder options for your level.</span><span>Many members started from zero.</span>",
+          q2: "Will trampoline classes hurt my knees?",
+          a2: "<span>The trampoline absorbs impact, so it is much gentler on your joints than jumping on hard ground — that is why it is a popular fat-burn starter.</span><span>If you have a knee injury, let us know when booking and your coach will adjust.</span>",
+          q3: "What is the difference between Central and Kwun Tong?",
+          a3: "<span>Same classes at both: trampoline, HIIT, TRX, fat-burn and stretching.</span><span>Central is on Pottinger Street (3 min from Central Station Exit C); Kwun Tong is Fitzion Base on Tsun Yip Street.</span><span>Just pick the one closer to work or home.</span>",
+          q4: "How do I book and check the timetable?",
+          a4: "<span>The Timetable page shows the latest monthly schedules for Central and Kwun Tong, including the official posters.</span><span>Pick your day, then WhatsApp 5226 2757 to confirm availability and reserve. Schedules adjust with bookings, so the WhatsApp-confirmed time is final.</span>",
+          q5: "What should I bring?",
+          a5: "<span>Workout clothes, trainers (some stretch / Pilates classes can be barefoot or in socks), a water bottle and a towel.</span><span>We provide trampolines, TRX and all equipment.</span>",
+          foot_desc: "Hong Kong indoor small-group classes: trampoline, HIIT, TRX, fat-burn &amp; stretching.<br />Beginner-friendly, zero experience OK.",
+          foot_loc_h: "LOCATIONS",
+          foot_central: "<strong>Central</strong><br />1/F &amp; 4/F, Po Cheung Building, 24–26 Pottinger Street, Central<br />3 min from Central Station Exit C",
+          foot_kt: "<strong>Kwun Tong · Fitzion Base</strong><br />Room 1, 21/F, 41 Tsun Yip Street, Kwun Tong",
+          foot_links_h: "QUICK LINKS",
+          foot_central_link: "Central Indoor Classes",
+          foot_kt_link: "Kwun Tong Indoor Classes",
+          foot_trial_link: "$98 Trial",
+          foot_note: "© 2026 FitMove HK. Class times and fees are confirmed via WhatsApp.",
+          wa_float: "WhatsApp Us",
+          sched_h2: "Class Timetable",
+          sched_p: "<span class=\"sched-intro-lead\">December 2026 timetables:</span><ul class=\"points\"><li>Start with the four official posters (Central Weeks 1–4, Kwun Tong Weeks 1–5).</li><li>For the day-by-day text version, open the expandable timetables below the posters — no endless scrolling.</li><li>All classes follow the app system; small-group spots are limited, so WhatsApp 5226 2757 to confirm availability and reserve.</li></ul>",
+          sched_toggle_central: "Show Central timetable in text",
+          sched_toggle_kt: "Show Kwun Tong timetable in text",
+          sched_toggle_hint: "Day-by-day classes · text version",
+          sched_central_h3: "Central · BZ Central — December Timetable",
+          sched_central_addr: "1/F &amp; 4/F, Po Cheung Building, 24–26 Pottinger Street, Central (near Central Station Exit C) · Each class is marked 1/F or 4/F",
+          sched_w12: "Weeks 1–2",
+          sched_w34c: "Weeks 3–4",
+          sched_kt_h3: "Kwun Tong · Fitzion Base — December Timetable",
+          sched_kt_addr: "Room 1, 21/F, 41 Tsun Yip Street, Kwun Tong · Closed on Fridays",
+          sched_w12kt: "Weeks 1–2",
+          sched_w35: "Weeks 3–5",
+          cap_c12: "Central BZ Central official timetable poster — December Weeks 1–2",
+          cap_c34: "Central BZ Central official timetable poster — December Weeks 3–4",
+          cap_kt12: "Kwun Tong Fitzion Base official timetable poster — December Weeks 1–2",
+          cap_kt35: "Kwun Tong Fitzion Base official timetable poster — December Weeks 3–5",
+          sched_note: "<p class=\"note-lead\"><strong>December special arrangements:</strong></p><ul class=\"points\"><li>Central is closed on Sundays (Dec 13, 15:00–19:30: BZ Christmas Party — sign up with your coach).</li><li>Kwun Tong is closed on Fridays; Dec 6 is a coach training day with no classes.</li><li>Closed on Dec 22 (Winter Solstice) and Dec 25–26 (Christmas).</li><li>Dec 24: daytime classes only at both studios.</li><li>All classes are subject to the app system.</li></ul>",
+          sched_wa: "WhatsApp to Check Spots &amp; Reserve"
+        };
+        var WA_MSG = {
+          zh: {
+            general: "你好，想查詢室內運動班",
+            central: "你好，想查詢中環室內運動班",
+            kwuntong: "你好，想查詢觀塘室內運動班",
+            nutrition: "我喺 FitMove HK 睇到，我想了解健康飲食一對一計劃"
+          },
+          en: {
+            general: "Hi, I would like to enquire about indoor fitness classes",
+            central: "Hi, I would like to enquire about Central indoor fitness classes",
+            kwuntong: "Hi, I would like to enquire about Kwun Tong indoor fitness classes",
+            nutrition: "Hi, I saw this on FitMove HK — I would like to learn more about the 1-on-1 healthy eating plan"
+          }
+        };
+        var META = {
+          zh: {
+            title: "免費 3D 身材模擬器｜FitMove HK — BMI＋每日熱量需求＋運動及營養管理",
+            desc: "FitMove HK 免費 3D 身材模擬器：輸入身高體重即刻計 BMI 同每日熱量需求估算，虛擬 3D 人體跟住身形變化，仲有健康體重範圍同運動飲食搭配建議。配合室內運動課程同新手運動計劃，由運動及營養管理入手。$98 試堂，WhatsApp 查詢 5226 2757。"
+          },
+          en: {
+            title: "Free 3D Body Simulator | FitMove HK — BMI, Calorie Needs & Exercise-Nutrition Management",
+            desc: "FitMove HK free 3D body simulator: enter height and weight for an instant BMI and estimated daily calorie needs, watch the virtual 3D body change shape, and get exercise-and-food pairing suggestions — indoor fitness classes and beginner workout plans, with exercise and nutrition management in one place. $98 trial — WhatsApp 5226 2757."
+          }
+        };
+        // Snapshot original Chinese HTML for every translatable element
+        var i18nEls = document.querySelectorAll('[data-key]');
+        i18nEls.forEach(function (el) { el.setAttribute('data-zh-html', el.innerHTML); });
+        // --- Text timetable (schedule slots, weekday labels, day notes) ---
+        // These have no data-key, so snapshot their original Chinese text and
+        // translate class names in place when EN is active. Times, dates and
+        // 1/F / 4/F floor markers are never touched by the replacements.
+        var schedEls = document.querySelectorAll('.dow, .slots li span, .day-note');
+        schedEls.forEach(function (el) { el.setAttribute('data-zh-text', el.textContent); });
+        // --- Schedule posters: Chinese posters in ZH mode, English posters in EN mode ---
+        // All four posters carry data-src-zh / data-src-en and swap with the language.
+        var posterImgs = document.querySelectorAll('.poster-grid img[data-src-en]');
+        posterImgs.forEach(function (img) { img.setAttribute('data-alt-zh', img.getAttribute('alt') || ''); });
+        var CLASS_MAP = [
+          ['輕鬆消脂彈床', 'Easy Fat-Burning Trampoline'],
+          ['TRX＋消脂訓練', 'TRX + Fat Loss Training'],
+          ['TRX+消脂訓練', 'TRX + Fat Loss Training'],
+          ['伸展＋核心訓練', 'Stretching + Core Training'],
+          ['伸展+核心訓練', 'Stretching + Core Training'],
+          ['燃脂彈床', 'Fat-Burning Trampoline'],
+          ['簡易踏板', 'Easy Step'],
+          ['肌力踏板', 'Strength Step'],
+          ['肌力彈床', 'Strength Trampoline'],
+          ['有氧踏板', 'Cardio Step'],
+          ['輕鬆伸展', 'Easy Stretch'],
+          ['伸展瑜珈', 'Stretch Yoga'],
+          ['HIIT 彈床', 'HIIT Trampoline'],
+          ['HIIT彈床', 'HIIT Trampoline'],
+          ['休館', 'Closed'],
+          ['彈床', 'Trampoline']
+        ];
+        var DAY_NOTE_EN = {
+          '休館 Closed': 'Closed',
+          '只設日間班 Daytime classes only': 'Daytime classes only',
+          '只設晚間班 Evening classes only': 'Evening classes only',
+          '教練訓練日 — 不設課堂 Coach Training, no classes': 'Coach Training — no classes',
+          '冬至快樂 — 晚間休館 Winter Solstice, evening closed': 'Winter Solstice — evening closed',
+          '冬至快樂 — 休館 Winter Solstice, closed': 'Winter Solstice — closed',
+          '聖誕假期 — 休館 Christmas, closed': 'Christmas — closed',
+          '15:00–19:30 BZ 聖誕 Party（運動・玩樂・美食・健康 Tips・抽獎）— 地點：中環 BZC，向教練報名': '15:00–19:30 BZ Christmas Party (sports, fun, food, health tips & lucky draw) — Venue: Central BZC, sign up with your coach'
+        };
+        function translateSchedText(el, zh) {
+          if (el.classList.contains('dow')) {
+            // "TUE · 二" -> "TUE" in EN mode only
+            return zh.split('·')[0].trim();
+          }
+          if (el.classList.contains('day-note') && DAY_NOTE_EN[zh.trim()]) {
+            return DAY_NOTE_EN[zh.trim()];
+          }
+          var out = zh;
+          CLASS_MAP.forEach(function (pair) {
+            out = out.split(pair[0]).join(pair[1]);
+          });
+          return out;
+        }
+        var currentLang = 'zh';
+        function setLang(lang) {
+          currentLang = lang === 'en' ? 'en' : 'zh';
+          document.documentElement.lang = currentLang === 'en' ? 'en' : 'zh-Hant-HK';
+          i18nEls.forEach(function (el) {
+            var key = el.getAttribute('data-key');
+            if (currentLang === 'en' && EN[key]) { el.innerHTML = EN[key]; }
+            else { var zh = el.getAttribute('data-zh-html'); if (zh !== null) el.innerHTML = zh; }
+          });
+          schedEls.forEach(function (el) {
+            var zhText = el.getAttribute('data-zh-text');
+            if (zhText === null) return;
+            el.textContent = currentLang === 'en' ? translateSchedText(el, zhText) : zhText;
+          });
+          posterImgs.forEach(function (img) {
+            if (currentLang === 'en') {
+              img.setAttribute('src', img.getAttribute('data-src-en'));
+              var altEn = img.getAttribute('data-alt-en');
+              if (altEn) img.setAttribute('alt', altEn);
+            } else {
+              img.setAttribute('src', img.getAttribute('data-src-zh'));
+              var altZh = img.getAttribute('data-alt-zh');
+              if (altZh) img.setAttribute('alt', altZh);
+            }
+          });
+          document.title = META[currentLang].title;
+          var metaDesc = document.querySelector('meta[name="description"]');
+          if (metaDesc) metaDesc.setAttribute('content', META[currentLang].desc);
+          var ogTitle = document.querySelector('meta[property="og:title"]');
+          if (ogTitle) ogTitle.setAttribute('content', META[currentLang].title);
+          var ogDesc = document.querySelector('meta[property="og:description"]');
+          if (ogDesc) ogDesc.setAttribute('content', currentLang === 'en' ? "Indoor small-group classes: trampoline, HIIT, TRX, CardioStep, Mat Pilates, fat-burn & stretching, with the latest timetable. Beginner-friendly. $98 trial — WhatsApp 5226 2757." : "室內小組班：彈床、HIIT、TRX、有氧踏板、Mat Pilates、燃脂、伸展，附最新時間表。新手、零運動基礎都適合。$98 試堂，WhatsApp 查詢 5226 2757。");
+          document.querySelectorAll('[data-wa]').forEach(function (a) {
+            var kind = a.getAttribute('data-wa') || 'general';
+            var msg = (WA_MSG[currentLang] && WA_MSG[currentLang][kind]) || WA_MSG[currentLang].general;
+            a.setAttribute('href', 'https://wa.me/85252262757?text=' + encodeURIComponent(msg));
+          });
+          document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+            var isActive = btn.getAttribute('data-lang-btn') === currentLang;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          });
+          var toggleBtn = document.getElementById('navToggle');
+          if (toggleBtn) toggleBtn.setAttribute('aria-label', currentLang === 'en' ? 'Open menu' : '開啟選單');
+          if (window.__applyArticleMeta) window.__applyArticleMeta();
+        }
+        document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+          btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang-btn')); });
+        });
+
+        var toggle = document.getElementById('navToggle');
+        var nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        nav.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            nav.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        var headerEl = document.querySelector('header.site');
+        if (headerEl) {
+          var onScroll = function () { headerEl.classList.toggle('scrolled', window.scrollY > 8); };
+          window.addEventListener('scroll', onScroll, { passive: true });
+          onScroll();
+        }
+        // Stagger: cards inside a grid fade in one after another
+        document.querySelectorAll('.class-grid, .day-grid, .steps, .poster-grid').forEach(function (grid) {
+          Array.prototype.forEach.call(grid.children, function (child, i) {
+            if (child.classList.contains('reveal')) {
+              child.style.transitionDelay = Math.min(i % 4, 3) * 80 + 'ms';
+            }
+          });
+        });
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) {
+                var target = en.target;
+                target.classList.add('in');
+                io.unobserve(target);
+                setTimeout(function () { target.style.transitionDelay = ''; }, 1000);
+              }
+            });
+          }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+          document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+        } else {
+          document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+        }
+      })();
+    
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+
+      // BMI calculator + virtual 3D body (bmi.html page).
+      // Live BMI, category colours, scale marker, healthy weight range,
+      // personalised suggestions and WhatsApp CTAs carrying the BMI result.
+      // The 3D mannequin is built from Three.js primitives only (no photos);
+      // its width / waist follow the BMI and its proportions follow gender.
+      // If the Three.js CDN is unreachable, a 2D silhouette fallback is shown.
+      (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var heightInput = $('bmiHeight'), weightInput = $('bmiWeight'), ageInput = $('bmiAge');
+        var heightRange = $('bmiHeightRange'), weightRange = $('bmiWeightRange');
+        if (!heightInput || !weightInput) return;
+        var state = { height: 170, weight: 70, gender: 'male' };
+        var STR = {
+          zh: {
+            cats: ['過輕', '健康', '過重', '肥胖'],
+            range: function (lo, hi) { return '約 ' + lo.toFixed(1) + ' – ' + hi.toFixed(1) + ' kg（以你嘅身高計）'; },
+            inRange: '你而家嘅體重喺健康範圍入面，繼續保持呢個狀態就得。',
+            lose: function (d, target) { return '想返到健康範圍，目標係減約 ' + d.toFixed(1) + ' kg，去到 ' + target.toFixed(1) + ' kg 或以下。'; },
+            gain: function (d, target) { return '想返到健康範圍，目標係增約 ' + d.toFixed(1) + ' kg，去到 ' + target.toFixed(1) + ' kg 或以上。'; },
+            advice: [
+              '建議以肌力訓練打底，例如 TRX 懸掛訓練，配合漸進式強度慢慢建立肌肉。再了解埋健康飲食一對一計劃，學識點樣增加優質蛋白同整體熱量攝取，增肌會更穩陣。唔使急，一步步嚟。',
+              '而家狀態唔錯，重點係維持。建議用 TRX 或者 Mat Pilates 保持肌力、核心同姿勢，間中加一堂彈床或者 CardioStep 保持心肺。飲食保持均衡就得，想再個人化啲，可以了解健康飲食一對一計劃。',
+              '可以由低衝擊燃脂班入手，例如彈床班同 CardioStep，郁動出汗之餘對膝頭負擔細，新手都跟得到。再配合健康飲食一對一計劃，了解外食點揀、份量點控制，更容易建立到可持續嘅習慣。',
+              '建議由低衝擊、強度可調嘅課堂開始，例如彈床班、放鬆伸展同輕量 CardioStep，教練會按你嘅狀態調整動作，唔使同人比較。飲食方面可以先了解健康飲食一對一計劃，由日常習慣慢慢入手。'
+            ],
+            waTrial: function (bmi) { return '我喺 FitMove HK 睇到，我想問 FitMove HK $98 試堂，我 BMI 係 ' + bmi; },
+            waNutrition: function (bmi) { return '我喺 FitMove HK 睇到 BMI 測量，我想了解健康飲食一對一計劃，我 BMI 係 ' + bmi; },
+            calNote: function (assumed) { return '以常用公式按你嘅身高、體重、年齡同性別估算，只係估算值，只供參考，唔係醫療診斷或治療。' + (assumed ? '（未填年齡，暫以 30 歲估算 — 填返年齡會準啲）' : ''); }
+          },
+          en: {
+            cats: ['Underweight', 'Healthy', 'Overweight', 'Obese'],
+            range: function (lo, hi) { return 'about ' + lo.toFixed(1) + ' – ' + hi.toFixed(1) + ' kg (for your height)'; },
+            inRange: 'Your weight is currently within the healthy range — keep doing what you are doing.',
+            lose: function (d, target) { return 'To get back into the healthy range, the target is to lose about ' + d.toFixed(1) + ' kg, down to ' + target.toFixed(1) + ' kg or below.'; },
+            gain: function (d, target) { return 'To get back into the healthy range, the target is to gain about ' + d.toFixed(1) + ' kg, up to ' + target.toFixed(1) + ' kg or above.'; },
+            advice: [
+              'Start with strength training as your base — TRX suspension training with gradually increasing intensity helps you build muscle steadily. Pair it with the 1-on-1 healthy eating plan to learn how to add quality protein and overall intake. No rush — one step at a time.',
+              'You are in a good place — the goal now is maintenance. Use TRX or Mat Pilates to keep your strength, core and posture, and add an occasional trampoline or CardioStep class for cardio fitness. Keep your eating balanced; for something more personal, look into the 1-on-1 healthy eating plan.',
+              'Start with low-impact fat-burn classes such as trampoline and CardioStep — plenty of movement and sweat, but gentle on the knees and beginner-friendly. Pair them with the 1-on-1 healthy eating plan to learn eating-out choices and portion control, so the habits actually stick.',
+              'Begin with low-impact, adjustable-intensity classes such as trampoline, Relaxing Stretch and light CardioStep — your coach will adapt every move to your level, no comparisons needed. On the eating side, start with the 1-on-1 healthy eating plan and build from your everyday habits.'
+            ],
+            waTrial: function (bmi) { return 'Hi, I saw this on FitMove HK — I would like to ask about the FitMove HK $98 trial class. My BMI is ' + bmi; },
+            waNutrition: function (bmi) { return 'Hi, I saw the BMI calculator on FitMove HK — I would like to learn more about the 1-on-1 healthy eating plan. My BMI is ' + bmi; },
+            calNote: function (assumed) { return 'Estimated from your height, weight, age and gender using a standard formula. It is an estimate for reference only — not a medical diagnosis or treatment.' + (assumed ? ' (No age entered, so age 30 was assumed — enter your age for a closer estimate.)' : ''); }
+          }
+        };
+        function lang() { return document.documentElement.lang === 'en' ? 'en' : 'zh'; }
+        function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
+        // ---- 3D mannequin ----
+        var model = { ready: false, target: null, current: null };
+        function modelParams(bmi, gender, heightCm) {
+          var t = clamp((bmi - 14) / (40 - 14), 0, 1);
+          var width = 0.78 + t * 0.95;
+          var female = gender === 'female';
+          return {
+            torsoW: width * (female ? 0.92 : 1.06),
+            belly: 0.78 + t * 1.3,
+            hipW: width * (female ? 1.16 : 0.97),
+            limb: 0.82 + t * 0.85,
+            heightS: clamp(0.94 + (heightCm - 140) / 60 * 0.12, 0.92, 1.08)
+          };
+        }
+        function initThree() {
+          if (model.ready) { resizeThree(); return; }
+          var wrap = $('bmiCanvasWrap');
+          if (!wrap) return;
+          if (typeof THREE === 'undefined') {
+            var fb = $('bmiFallback'); if (fb) fb.style.display = 'block';
+            return;
+          }
+          var w = wrap.clientWidth, h = wrap.clientHeight;
+          if (!w || !h) return; // page still hidden; retried when shown
+          var scene = new THREE.Scene();
+          var camera = new THREE.PerspectiveCamera(38, w / h, 0.1, 100);
+          camera.position.set(0, 1.9, 7.4);
+          camera.lookAt(0, 1.75, 0);
+          var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.setSize(w, h);
+          wrap.appendChild(renderer.domElement);
+          scene.add(new THREE.HemisphereLight(0xffffff, 0x8fa3b8, 0.95));
+          var dir = new THREE.DirectionalLight(0xffffff, 0.85);
+          dir.position.set(3.5, 6, 4.5);
+          scene.add(dir);
+          var dir2 = new THREE.DirectionalLight(0xbfe3ff, 0.35);
+          dir2.position.set(-4, 3, -3);
+          scene.add(dir2);
+          var skin = new THREE.MeshStandardMaterial({ color: 0xe8a87c, roughness: 0.65 });
+          var shirt = new THREE.MeshStandardMaterial({ color: 0x0284c7, roughness: 0.55 });
+          var pants = new THREE.MeshStandardMaterial({ color: 0x0b2a45, roughness: 0.7 });
+          var hairMat = new THREE.MeshStandardMaterial({ color: 0x3a2a20, roughness: 0.85 });
+          var groundMat = new THREE.MeshStandardMaterial({ color: 0xf2d06b, roughness: 0.9 });
+          var group = new THREE.Group();
+          scene.add(group);
+          function sph(mat, x, y, z) { var m = new THREE.Mesh(new THREE.SphereGeometry(1, 40, 28), mat); m.position.set(x, y, z); group.add(m); return m; }
+          function cyl(mat, x, y, z) { var m = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 24), mat); m.position.set(x, y, z); group.add(m); return m; }
+          var ground = new THREE.Mesh(new THREE.CircleGeometry(1.7, 48), groundMat);
+          ground.rotation.x = -Math.PI / 2; ground.position.y = 0.001; scene.add(ground);
+          var torso = sph(shirt, 0, 2.32, 0);
+          var hips = sph(pants, 0, 1.6, 0);
+          var legL = cyl(pants, -0.19, 0.78, 0); var legR = cyl(pants, 0.19, 0.78, 0);
+          var shoeL = sph(pants, -0.19, 0.07, 0.07); shoeL.scale.set(0.13, 0.07, 0.24);
+          var shoeR = sph(pants, 0.19, 0.07, 0.07); shoeR.scale.set(0.13, 0.07, 0.24);
+          var armL = cyl(skin, -0.72, 2.2, 0); armL.rotation.z = 0.13;
+          var armR = cyl(skin, 0.72, 2.2, 0); armR.rotation.z = -0.13;
+          var neck = cyl(skin, 0, 3.02, 0); neck.scale.set(0.09, 0.2, 0.09);
+          var head = sph(skin, 0, 3.34, 0); head.scale.set(0.31, 0.35, 0.32);
+          var hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.345, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.52), hairMat);
+          hairCap.position.set(0, 3.37, -0.015); group.add(hairCap);
+          var hairBack = sph(hairMat, 0, 3.05, -0.17); hairBack.scale.set(0.3, 0.42, 0.16);
+          model.parts = { torso: torso, hips: hips, legL: legL, legR: legR, armL: armL, armR: armR, shoeL: shoeL, shoeR: shoeR, hairBack: hairBack, group: group };
+          model.scene = scene; model.camera = camera; model.renderer = renderer; model.wrap = wrap;
+          model.rotY = 0.5; model.rotX = 0; model.targetRotY = 0.5; model.targetRotX = 0;
+          model.current = modelParams(state.bmi || 24.2, state.gender, state.height);
+          model.target = model.current;
+          // Drag to rotate (mouse + touch via pointer events)
+          var dragging = false, lastX = 0, lastY = 0;
+          var el = renderer.domElement;
+          el.addEventListener('pointerdown', function (e) { dragging = true; lastX = e.clientX; lastY = e.clientY; el.setPointerCapture(e.pointerId); });
+          el.addEventListener('pointermove', function (e) {
+            if (!dragging) return;
+            model.targetRotY += (e.clientX - lastX) * 0.012;
+            model.targetRotX = clamp(model.targetRotX + (e.clientY - lastY) * 0.005, -0.22, 0.3);
+            lastX = e.clientX; lastY = e.clientY;
+          });
+          function endDrag() { dragging = false; }
+          el.addEventListener('pointerup', endDrag);
+          el.addEventListener('pointercancel', endDrag);
+          model.dragging = function () { return dragging; };
+          model.ready = true;
+          (function animate() {
+            requestAnimationFrame(animate);
+            if (!model.wrap || model.wrap.offsetParent === null) return;
+            var c = model.current, tg = model.target;
+            ['torsoW', 'belly', 'hipW', 'limb', 'heightS'].forEach(function (k) { c[k] += (tg[k] - c[k]) * 0.12; });
+            applyParams(c);
+            if (!model.dragging()) model.targetRotY += 0.0035;
+            model.rotY += (model.targetRotY - model.rotY) * 0.12;
+            model.rotX += (model.targetRotX - model.rotX) * 0.12;
+            model.parts.group.rotation.y = model.rotY;
+            model.parts.group.rotation.x = model.rotX;
+            model.renderer.render(model.scene, model.camera);
+          })();
+          applyParams(model.current);
+        }
+        function applyParams(p) {
+          if (!model.ready || !model.parts) return;
+          var P = model.parts, female = state.gender === 'female';
+          P.torso.scale.set(0.56 * p.torsoW, 0.64, 0.4 * p.belly);
+          P.hips.scale.set(0.52 * p.hipW, 0.35, 0.4 * p.belly);
+          var legR = 0.115 * p.limb;
+          P.legL.scale.set(legR, 1.5, legR); P.legR.scale.set(legR, 1.5, legR);
+          var legX = 0.17 * p.hipW + 0.03;
+          P.legL.position.x = -legX; P.legR.position.x = legX;
+          P.shoeL.position.x = -legX; P.shoeR.position.x = legX;
+          var armR = 0.095 * p.limb;
+          P.armL.scale.set(armR, 1.3, armR); P.armR.scale.set(armR, 1.3, armR);
+          var armX = 0.56 * p.torsoW + armR + 0.05;
+          P.armL.position.x = -armX; P.armR.position.x = armX;
+          P.hairBack.visible = female;
+          P.group.scale.set(1, p.heightS, 1);
+        }
+        function resizeThree() {
+          if (!model.ready || !model.renderer) return;
+          var w = model.wrap.clientWidth, h = model.wrap.clientHeight;
+          if (!w || !h) return;
+          model.camera.aspect = w / h;
+          model.camera.updateProjectionMatrix();
+          model.renderer.setSize(w, h);
+        }
+        window.addEventListener('resize', resizeThree);
+        window.addEventListener('hashchange', function () {
+          if ((window.location.hash || '').indexOf('bmi') !== -1) setTimeout(function () { initThree(); resizeThree(); }, 60);
+        });
+        // ---- Calculation + rendering ----
+        var badgeClasses = ['cat-under', 'cat-healthy', 'cat-over', 'cat-obese'];
+        function render() {
+          var hM = state.height / 100;
+          var bmi = state.weight / (hM * hM);
+          if (!isFinite(bmi) || bmi <= 0) return;
+          state.bmi = bmi;
+          var bmiTxt = bmi.toFixed(1);
+          var cat = bmi < 18.5 ? 0 : (bmi < 25 ? 1 : (bmi < 30 ? 2 : 3));
+          var S = STR[lang()];
+          $('bmiValue').textContent = bmiTxt;
+          var badge = $('bmiBadge');
+          badge.textContent = S.cats[cat];
+          badge.className = 'bmi-badge ' + badgeClasses[cat];
+          var pct = clamp((bmi - 14) / (40 - 14) * 100, 1.5, 98.5);
+          $('bmiMarker').style.left = pct + '%';
+          var lo = 18.5 * hM * hM, hi = 24.9 * hM * hM;
+          $('bmiRangeText').textContent = S.range(lo, hi);
+          var deltaEl = $('bmiDeltaText');
+          if (state.weight > hi) deltaEl.textContent = S.lose(state.weight - hi, hi);
+          else if (state.weight < lo) deltaEl.textContent = S.gain(lo - state.weight, lo);
+          else deltaEl.textContent = S.inRange;
+          $('bmiAdviceText').textContent = S.advice[cat];
+          $('bmiCtaTrial').setAttribute('href', 'https://wa.me/85252262757?text=' + encodeURIComponent(S.waTrial(bmiTxt)));
+          $('bmiCtaNutrition').setAttribute('href', 'https://wa.me/85252262757?text=' + encodeURIComponent(S.waNutrition(bmiTxt)));
+          var ageVal = ageInput ? parseFloat(ageInput.value) : NaN;
+          var ageAssumed = !isFinite(ageVal);
+          var ageUsed = ageAssumed ? 30 : ageVal;
+          var bmr = 10 * state.weight + 6.25 * state.height - 5 * ageUsed + (state.gender === 'male' ? 5 : -161);
+          var actSel = $('bmiActivity');
+          var actF = actSel ? (parseFloat(actSel.value) || 1.375) : 1.375;
+          var bmrEl = $('bmiBmr'), tdeeEl = $('bmiTdee'), calNoteEl = $('bmiCalNote');
+          if (bmrEl) bmrEl.textContent = Math.round(bmr).toLocaleString('en-US') + ' kcal';
+          if (tdeeEl) tdeeEl.textContent = Math.round(bmr * actF).toLocaleString('en-US') + ' kcal';
+          if (calNoteEl) calNoteEl.textContent = S.calNote(ageAssumed);
+          // 3D model targets (+ 2D fallback width)
+          model.target = modelParams(bmi, state.gender, state.height);
+          if (!model.ready) {
+            var fig = $('bmiFallbackFigure');
+            if (fig && typeof THREE === 'undefined') fig.style.transform = 'scaleX(' + (0.72 + clamp((bmi - 14) / 26, 0, 1) * 1.0).toFixed(2) + ')';
+          }
+        }
+        function syncFromInputs(fromRange) {
+          var h = parseFloat(heightInput.value), w = parseFloat(weightInput.value);
+          if (isFinite(h)) state.height = clamp(h, 100, 230);
+          if (isFinite(w)) state.weight = clamp(w, 25, 250);
+          if (!fromRange) {
+            if (isFinite(h)) heightRange.value = clamp(h, 130, 210);
+            if (isFinite(w)) weightRange.value = clamp(w, 35, 160);
+          }
+          render();
+        }
+        heightInput.addEventListener('input', function () { syncFromInputs(false); });
+        weightInput.addEventListener('input', function () { syncFromInputs(false); });
+        heightRange.addEventListener('input', function () { heightInput.value = heightRange.value; syncFromInputs(true); });
+        weightRange.addEventListener('input', function () { weightInput.value = weightRange.value; syncFromInputs(true); });
+        if (ageInput) ageInput.addEventListener('input', render);
+        var actSelEl = $('bmiActivity');
+        if (actSelEl) actSelEl.addEventListener('change', render);
+        function setGender(g) {
+          state.gender = g;
+          var male = g === 'male';
+          $('genderMale').classList.toggle('active', male);
+          $('genderFemale').classList.toggle('active', !male);
+          $('genderMale').setAttribute('aria-pressed', male ? 'true' : 'false');
+          $('genderFemale').setAttribute('aria-pressed', !male ? 'true' : 'false');
+          render();
+        }
+        $('genderMale').addEventListener('click', function () { setGender('male'); });
+        $('genderFemale').addEventListener('click', function () { setGender('female'); });
+        document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+          btn.addEventListener('click', function () { setTimeout(render, 40); });
+        });
+        render();
+        setTimeout(function () { initThree(); resizeThree(); }, 80);  // standalone bmi.html: always init
+      })();
+    
+    </script>
+  </body>
+</html>
