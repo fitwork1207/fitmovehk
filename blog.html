@@ -1745,5 +1745,53 @@
       })();
     
     </script>
+    <script>
+
+      // GA4 custom events: record only that a feature was
+      // used or a WhatsApp button was tapped — event names only. No height,
+      // weight, BMI or any other personal / health value is ever sent.
+      (function () {
+        function track(name) {
+          if (typeof window.gtag !== 'function') return;
+          try { window.gtag('event', name); } catch (e) {}
+        }
+        var fired = {};
+        function trackOnce(name) {
+          if (fired[name]) return;
+          fired[name] = true;
+          track(name);
+        }
+        // WhatsApp clicks: the nutrition number (Coach Cat) is its own
+        // event; of the main number's links, $98 trial links are trial_click
+        // and everything else is a general enquiry (whatsapp_click).
+        document.addEventListener('click', function (e) {
+          var t = e.target;
+          var a = t && t.closest ? t.closest('a[href*="wa.me/"]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.indexOf('66748491') !== -1) { track('nutrition_whatsapp_click'); return; }
+          var decoded = href;
+          try { decoded = decodeURIComponent(href); } catch (err) {}
+          var isTrial = a.classList.contains('btn-trial') || a.id === 'bmiCtaTrial' ||
+            decoded.indexOf('試堂') !== -1 || decoded.indexOf('$98') !== -1 ||
+            decoded.toLowerCase().indexOf('trial') !== -1;
+          track(isTrial ? 'trial_click' : 'whatsapp_click');
+        });
+        function on(id, evt, name) {
+          var el = document.getElementById(id);
+          if (el) el.addEventListener(evt, function () { trackOnce(name); });
+        }
+        // BMI tool: fires when height / weight are entered and a result is
+        // calculated. The entered values themselves are never sent.
+        ['bmiHeight', 'bmiHeightRange', 'bmiWeight', 'bmiWeightRange'].forEach(function (id) { on(id, 'input', 'bmi_tool_use'); });
+        // Nutrition budget calculator: fires when a slider moves.
+        ['npMeal', 'npNut', 'npDays'].forEach(function (id) { on(id, 'input', 'nutrition_calculator_use'); });
+        // Schedule finders: fires when a date is picked (or "today" tapped)
+        // and that day's classes are shown.
+        ['dateInputKT', 'dateInputCentral'].forEach(function (id) { on(id, 'change', 'schedule_search'); });
+        ['todayBtnKT', 'todayPillKT', 'todayBtnCentral', 'todayPillCentral'].forEach(function (id) { on(id, 'click', 'schedule_search'); });
+      })();
+    
+    </script>
   </body>
 </html>

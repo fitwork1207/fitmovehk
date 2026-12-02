@@ -1302,7 +1302,7 @@
                       <div class="np-bar-track"><div class="np-bar-fill nut" id="npBarNut" style="width:77%"></div></div>
                     </div>
                   </div>
-                  <p class="np-diff-line save" id="npDiffLine">每月預計少用 $450 — 唔使額外加錢，仲用少咗。</p>
+                  <p class="np-diff-line save" id="npDiffLine">預計每月營養餐產品開支比原有餐費少 $450</p>
                 </div>
               </div>
               <p class="np-fine" data-key="np_calc_fine">以上只比較被替代的一餐與營養產品預算，未計其他食材、教練服務費及其他額外收費（如有）。</p>
@@ -2063,16 +2063,16 @@
           diffLine.classList.toggle('extra', extra);
           if (en) {
             diffLine.textContent = save
-              ? 'Estimated ' + fmt(dm) + ' less per month — no extra spending, and you spend less.'
+              ? 'Estimated monthly nutrition meal product spending is ' + fmt(dm) + ' less than your original meal budget'
               : extra
-                ? 'Estimated ' + fmt(-dm) + ' more per month — an honest increase, in exchange for a planned nutrition arrangement and one-on-one follow-up.'
-                : 'Same estimated monthly cost — the same budget, re-planned with more direction.';
+                ? 'Estimated monthly nutrition meal product spending is ' + fmt(-dm) + ' more than your original meal budget — an honest increase, in exchange for a planned nutrition arrangement and one-on-one follow-up.'
+                : 'Estimated monthly nutrition meal product spending is about the same as your original meal budget — the same budget, re-planned with more direction.';
           } else {
             diffLine.textContent = save
-              ? '每月預計少用 ' + fmt(dm) + ' — 唔使額外加錢，仲用少咗。'
+              ? '預計每月營養餐產品開支比原有餐費少 ' + fmt(dm)
               : extra
-                ? '每月預計多用 ' + fmt(-dm) + ' — 如實計俾你睇，換嚟嘅係更有方向嘅營養安排同一對一跟進。'
-                : '每月預計開支相若 — 同一個預算，重新規劃得更有方向。';
+                ? '預計每月營養餐產品開支比原有餐費多 ' + fmt(-dm) + ' — 如實計俾你睇，換嚟嘅係更有方向嘅營養安排同一對一跟進。'
+                : '預計每月營養餐產品開支與原有餐費相若 — 同一個預算，重新規劃得更有方向。';
           }
         }
         [mealEl, nutEl, daysEl].forEach(function (el) {
@@ -2083,6 +2083,54 @@
           btn.addEventListener('click', function () { setTimeout(render, 40); });
         });
         render();
+      })();
+    
+    </script>
+    <script>
+
+      // GA4 custom events: record only that a feature was
+      // used or a WhatsApp button was tapped — event names only. No height,
+      // weight, BMI or any other personal / health value is ever sent.
+      (function () {
+        function track(name) {
+          if (typeof window.gtag !== 'function') return;
+          try { window.gtag('event', name); } catch (e) {}
+        }
+        var fired = {};
+        function trackOnce(name) {
+          if (fired[name]) return;
+          fired[name] = true;
+          track(name);
+        }
+        // WhatsApp clicks: the nutrition number (Coach Cat) is its own
+        // event; of the main number's links, $98 trial links are trial_click
+        // and everything else is a general enquiry (whatsapp_click).
+        document.addEventListener('click', function (e) {
+          var t = e.target;
+          var a = t && t.closest ? t.closest('a[href*="wa.me/"]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.indexOf('66748491') !== -1) { track('nutrition_whatsapp_click'); return; }
+          var decoded = href;
+          try { decoded = decodeURIComponent(href); } catch (err) {}
+          var isTrial = a.classList.contains('btn-trial') || a.id === 'bmiCtaTrial' ||
+            decoded.indexOf('試堂') !== -1 || decoded.indexOf('$98') !== -1 ||
+            decoded.toLowerCase().indexOf('trial') !== -1;
+          track(isTrial ? 'trial_click' : 'whatsapp_click');
+        });
+        function on(id, evt, name) {
+          var el = document.getElementById(id);
+          if (el) el.addEventListener(evt, function () { trackOnce(name); });
+        }
+        // BMI tool: fires when height / weight are entered and a result is
+        // calculated. The entered values themselves are never sent.
+        ['bmiHeight', 'bmiHeightRange', 'bmiWeight', 'bmiWeightRange'].forEach(function (id) { on(id, 'input', 'bmi_tool_use'); });
+        // Nutrition budget calculator: fires when a slider moves.
+        ['npMeal', 'npNut', 'npDays'].forEach(function (id) { on(id, 'input', 'nutrition_calculator_use'); });
+        // Schedule finders: fires when a date is picked (or "today" tapped)
+        // and that day's classes are shown.
+        ['dateInputKT', 'dateInputCentral'].forEach(function (id) { on(id, 'change', 'schedule_search'); });
+        ['todayBtnKT', 'todayPillKT', 'todayBtnCentral', 'todayPillCentral'].forEach(function (id) { on(id, 'click', 'schedule_search'); });
       })();
     
     </script>
