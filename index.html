@@ -253,6 +253,14 @@
       .addr-box .row { display: flex; gap: 12px; padding: 7px 0; font-size: 16px; align-items: baseline; }
       .addr-box .k { flex: 0 0 64px; font-weight: 900; font-size: 14px; opacity: .65; letter-spacing: .05em; }
       .loc-photo img { border-radius: var(--radius); width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+      .loc-photo figure { margin: 0; }
+      .loc-photo figcaption { margin-top: 10px; font-size: 14px; font-weight: 700; opacity: .75; }
+      .branch-studio-photo { margin: 0 0 20px; }
+      .branch-studio-photo img {
+        width: 100%; height: clamp(170px, 28vw, 290px); object-fit: cover; object-position: center 55%;
+        border-radius: var(--radius); border: 1px solid var(--line);
+      }
+      .branch-studio-photo figcaption { margin-top: 8px; font-size: 13.5px; font-weight: 700; color: var(--ink-soft); }
       .class-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
       .class-tags span {
         border: 1.5px solid currentColor; border-radius: 999px; padding: 5px 14px;
@@ -1288,7 +1296,10 @@
             <a class="btn btn-wa" data-wa="central" href="https://wa.me/85252262757?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E6%9F%A5%E8%A9%A2%E4%B8%AD%E7%92%B0%E5%AE%A4%E5%85%A7%E9%81%8B%E5%8B%95%E7%8F%AD" target="_blank" rel="noopener" data-key="central_wa">WhatsApp 查詢中環班</a>
           </div>
           <div class="loc-photo reveal">
-            <img src="assets/class-trx.png" alt="中環室內運動班 TRX 懸掛訓練上堂情況" loading="lazy" />
+            <figure>
+              <img src="assets/studio-central.jpg" alt="FitMove HK 中環分店實景 — TRX 訓練場地" loading="lazy" />
+              <figcaption data-key="cap_studio_central">中環分店實景</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -1764,6 +1775,7 @@
           cap_c34: "Central BZ Central official timetable poster — December Weeks 3–4",
           cap_kt12: "Kwun Tong Fitzion Base official timetable poster — December Weeks 1–2",
           cap_kt35: "Kwun Tong Fitzion Base official timetable poster — December Weeks 3–5",
+          cap_studio_central: "Central Studio — Actual Venue",
           sched_note: "<p class=\"note-lead\"><strong>December special arrangements:</strong></p><ul class=\"points\"><li>Central is closed on Sundays (Dec 13, 15:00–19:30: BZ Christmas Party — sign up with your coach).</li><li>Kwun Tong is closed on Fridays; Dec 6 is a coach training day with no classes.</li><li>Closed on Dec 22 (Winter Solstice) and Dec 25–26 (Christmas).</li><li>Dec 24: daytime classes only at both studios.</li><li>All classes are subject to the app system.</li></ul>",
           sched_wa: "WhatsApp to Check Spots &amp; Reserve"
         };
