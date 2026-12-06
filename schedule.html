@@ -122,8 +122,8 @@
       nav.main { margin-left: auto; display: flex; align-items: center; gap: 4px; }
       nav.main a {
         text-decoration: none; font-weight: 700; font-size: 15px;
-        padding: 10px 12px; border-radius: 8px; min-height: 40px;
-        display: inline-flex; align-items: center;
+        padding: 10px 9px; border-radius: 8px; min-height: 40px;
+        display: inline-flex; align-items: center; white-space: nowrap;
       }
       nav.main a:hover { background: var(--surface-2); }
       nav.main a.nav-active { background: var(--surface-2); color: var(--accent-strong); box-shadow: inset 0 -3px 0 var(--accent); border-radius: 8px 8px 0 0; }
@@ -204,7 +204,7 @@
       section { padding: 72px 0; }
       section.tight { padding: 48px 0; }
       .sec-head { max-width: 720px; margin-bottom: 34px; }
-      .sec-head h2 { font-size: clamp(28px, 4.4vw, 40px); line-height: 1.25; font-weight: 900; margin: 0 0 10px; }
+      .sec-head h2, .sec-head h1 { font-size: clamp(28px, 4.4vw, 40px); line-height: 1.25; font-weight: 900; margin: 0 0 10px; }
       .sec-head p { margin: 0; color: var(--ink-soft); font-size: 17px; }
 
       /* Readability: long copy split into spaced lines / points */
@@ -842,7 +842,7 @@
          WebGL canvas and ghosted through the 3D model. Hide it for real. */
       #bmiPoster[hidden] { display: none; }
       /* BMI page type scale: ~15-20% smaller, scoped to this page only */
-      #bmi .sec-head h2 { font-size: clamp(23px, 3.6vw, 33px); }
+      #bmi .sec-head h2, #bmi .sec-head h1 { font-size: clamp(23px, 3.6vw, 33px); }
       #bmi .sec-head p { font-size: 14.5px; }
       #bmi .back-home-btn { font-size: 15px; min-height: 50px; }
       #bmi .bmi-card h3 { font-size: 17px; }
@@ -1132,26 +1132,12 @@
             <a class="back-home-btn" href="index.html" data-key="back_home">← 返回首頁</a>
           </div>
           <div class="sec-head reveal">
-            <h2 data-key="sched_h2">課程時間表</h2>
-            <div class="sched-intro" data-key="sched_p"><span class="sched-intro-lead">以下係 2026 年 12 月時間表：</span><ul class="points"><li>先睇 4 張官方海報（中環第 1–4 週、觀塘第 1–5 週）</li><li>想慢慢對逐日班次，撳開海報下面嘅文字版時間表就得，唔使一直碌落去</li><li>所有課堂以 APP 系統顯示為準；小組班名額有限，WhatsApp 5226 2757 確認空位同留位</li></ul></div>
+            <h1 data-key="sched_h2">課程時間表</h1>
+            <div class="sched-intro" data-key="sched_p"><span class="sched-intro-lead">以下係 2026 年 12 月時間表：</span><ul class="points"><li>想即刻搵堂，用下面每間分店嘅「快速搵堂」揀日子就得</li><li>想慢慢睇全個月班次，先睇 4 張官方海報（中環第 1–4 週、觀塘第 1–5 週）</li><li>想逐日對班次，撳開海報下面嘅文字版時間表就得，唔使一直碌落去</li><li>所有課堂以 APP 系統顯示為準；小組班名額有限，WhatsApp 5226 2757 確認空位同留位</li></ul></div>
           </div>
 
           <div class="branch-group" data-branch-group="kwuntong">
             <h3 class="branch-sec-title" data-app-zh="觀塘 Fitzion Base" data-app-en="Kwun Tong · Fitzion Base">觀塘 Fitzion Base</h3>
-          <figure class="branch-studio-photo reveal">
-            <img src="assets/studio-kwuntong.jpg" alt="FitMove HK 觀塘分店實景 — 彈床訓練場地" loading="lazy" />
-            <figcaption data-key="cap_studio_kwuntong">觀塘分店實景</figcaption>
-          </figure>
-          <div class="poster-grid poster-top">
-              <figure class="reveal" data-poster-branch="kwuntong">
-              <img src="assets/poster-kt-w1-2-zh.jpg" data-src-zh="assets/poster-kt-w1-2-zh.jpg" data-src-en="assets/poster-kt-w1-2-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 1–2 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step, TRX and Strength Step sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第1至2週：觀塘室內運動班、彈床、有氧踏板、TRX、肌力踏板班次" loading="lazy" />
-              <figcaption data-key="cap_kt12">觀塘 Fitzion Base 官方時間表海報 — 12 月第 1–2 週</figcaption>
-            </figure>
-              <figure class="reveal" data-poster-branch="kwuntong">
-              <img src="assets/poster-kt-w3-5-zh.jpg" data-src-zh="assets/poster-kt-w3-5-zh.jpg" data-src-en="assets/poster-kt-w3-5-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 3–5 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step and TRX sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第3至5週：觀塘室內運動班、彈床、有氧踏板、TRX 班次" loading="lazy" />
-              <figcaption data-key="cap_kt35">觀塘 Fitzion Base 官方時間表海報 — 12 月第 3–5 週</figcaption>
-            </figure>
-            </div>
 
           <!-- App-style schedule finder: Kwun Tong only (date picker, no course filter) -->
           <div class="app-sched" id="appScheduleKT" data-finder-branch="kwuntong">
@@ -1172,6 +1158,21 @@
             <p class="app-count" id="appCountKT" aria-live="polite"></p>
             <div class="app-results" id="appResultsKT"></div>
           </div>
+          <figure class="branch-studio-photo reveal">
+            <img src="assets/studio-kwuntong.jpg" alt="FitMove HK 觀塘分店實景 — 彈床訓練場地" loading="lazy" />
+            <figcaption data-key="cap_studio_kwuntong">觀塘分店實景</figcaption>
+          </figure>
+          <div class="poster-grid poster-top">
+              <figure class="reveal" data-poster-branch="kwuntong">
+              <img src="assets/poster-kt-w1-2-zh.jpg" data-src-zh="assets/poster-kt-w1-2-zh.jpg" data-src-en="assets/poster-kt-w1-2-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 1–2 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step, TRX and Strength Step sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第1至2週：觀塘室內運動班、彈床、有氧踏板、TRX、肌力踏板班次" loading="lazy" />
+              <figcaption data-key="cap_kt12">觀塘 Fitzion Base 官方時間表海報 — 12 月第 1–2 週</figcaption>
+            </figure>
+              <figure class="reveal" data-poster-branch="kwuntong">
+              <img src="assets/poster-kt-w3-5-zh.jpg" data-src-zh="assets/poster-kt-w3-5-zh.jpg" data-src-en="assets/poster-kt-w3-5-en.jpg" data-alt-en="Kwun Tong Fitzion Base December class timetable poster, Weeks 3–5 (English version): Kwun Tong indoor fitness classes — trampoline, Cardio Step and TRX sessions" alt="觀塘 Fitzion Base 12月運動班時間表海報 第3至5週：觀塘室內運動班、彈床、有氧踏板、TRX 班次" loading="lazy" />
+              <figcaption data-key="cap_kt35">觀塘 Fitzion Base 官方時間表海報 — 12 月第 3–5 週</figcaption>
+            </figure>
+            </div>
+
 
 <div class="sched-branch" data-branch-block="kwuntong">
             <h3 data-key="sched_kt_h3">觀塘 Fitzion Base・12 月時間表</h3>
@@ -1223,20 +1224,6 @@
 
           <div class="branch-group" data-branch-group="central">
             <h3 class="branch-sec-title" data-app-zh="中環 BZ Central" data-app-en="Central · BZ Central">中環 BZ Central</h3>
-          <figure class="branch-studio-photo reveal">
-            <img src="assets/studio-central.jpg" alt="FitMove HK 中環分店實景 — TRX 訓練場地" loading="lazy" />
-            <figcaption data-key="cap_studio_central">中環分店實景</figcaption>
-          </figure>
-          <div class="poster-grid poster-top">
-              <figure class="reveal" data-poster-branch="central">
-              <img src="assets/poster-central-w1-2-zh.jpg" data-src-zh="assets/poster-central-w1-2-zh.jpg" data-src-en="assets/poster-central-w1-2-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 1–2 (English version): Central indoor fitness classes — trampoline, step, TRX and Mat Pilates sessions" alt="中環 BZ Central 12月運動班時間表海報 第1至2週：中環室內運動班、彈床、踏板、TRX、Mat Pilates 班次" loading="lazy" />
-              <figcaption data-key="cap_c12">中環 BZ Central 官方時間表海報 — 12 月第 1–2 週</figcaption>
-            </figure>
-              <figure class="reveal" data-poster-branch="central">
-              <img src="assets/poster-central-w3-4-zh.jpg" data-src-zh="assets/poster-central-w3-4-zh.jpg" data-src-en="assets/poster-central-w3-4-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 3–4 (English version): Central indoor fitness classes — trampoline, step, TRX, Mat Pilates and stretch yoga sessions" alt="中環 BZ Central 12月運動班時間表海報 第3至4週：中環室內運動班、彈床、踏板、TRX、Mat Pilates、伸展瑜珈班次" loading="lazy" />
-              <figcaption data-key="cap_c34">中環 BZ Central 官方時間表海報 — 12 月第 3–4 週</figcaption>
-            </figure>
-            </div>
 
           <!-- App-style schedule finder: Central only (date picker, no course filter) -->
           <div class="app-sched" id="appScheduleCentral" data-finder-branch="central">
@@ -1257,6 +1244,21 @@
             <p class="app-count" id="appCountCentral" aria-live="polite"></p>
             <div class="app-results" id="appResultsCentral"></div>
           </div>
+          <figure class="branch-studio-photo reveal">
+            <img src="assets/studio-central.jpg" alt="FitMove HK 中環分店實景 — TRX 訓練場地" loading="lazy" />
+            <figcaption data-key="cap_studio_central">中環分店實景</figcaption>
+          </figure>
+          <div class="poster-grid poster-top">
+              <figure class="reveal" data-poster-branch="central">
+              <img src="assets/poster-central-w1-2-zh.jpg" data-src-zh="assets/poster-central-w1-2-zh.jpg" data-src-en="assets/poster-central-w1-2-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 1–2 (English version): Central indoor fitness classes — trampoline, step, TRX and Mat Pilates sessions" alt="中環 BZ Central 12月運動班時間表海報 第1至2週：中環室內運動班、彈床、踏板、TRX、Mat Pilates 班次" loading="lazy" />
+              <figcaption data-key="cap_c12">中環 BZ Central 官方時間表海報 — 12 月第 1–2 週</figcaption>
+            </figure>
+              <figure class="reveal" data-poster-branch="central">
+              <img src="assets/poster-central-w3-4-zh.jpg" data-src-zh="assets/poster-central-w3-4-zh.jpg" data-src-en="assets/poster-central-w3-4-en.jpg" data-alt-en="Central BZ Central December class timetable poster, Weeks 3–4 (English version): Central indoor fitness classes — trampoline, step, TRX, Mat Pilates and stretch yoga sessions" alt="中環 BZ Central 12月運動班時間表海報 第3至4週：中環室內運動班、彈床、踏板、TRX、Mat Pilates、伸展瑜珈班次" loading="lazy" />
+              <figcaption data-key="cap_c34">中環 BZ Central 官方時間表海報 — 12 月第 3–4 週</figcaption>
+            </figure>
+            </div>
+
 
 <div class="sched-branch" data-branch-block="central">
             <h3 data-key="sched_central_h3">中環 BZ Central・12 月時間表</h3>
@@ -1632,7 +1634,7 @@
           foot_note: "© 2026 FitMove HK. Class times and fees are confirmed via WhatsApp.",
           wa_float: "WhatsApp Us",
           sched_h2: "Class Timetable",
-          sched_p: "<span class=\"sched-intro-lead\">December 2026 timetables:</span><ul class=\"points\"><li>Start with the four official posters (Central Weeks 1–4, Kwun Tong Weeks 1–5).</li><li>For the day-by-day text version, open the expandable timetables below the posters — no endless scrolling.</li><li>All classes follow the app system; small-group spots are limited, so WhatsApp 5226 2757 to confirm availability and reserve.</li></ul>",
+          sched_p: "<span class=\"sched-intro-lead\">December 2026 timetables:</span><ul class=\"points\"><li>To find a class fast, use each branch\u2019s \u201cFind a Class Fast\u201d picker below and pick a date.</li><li>To see the whole month at a glance, start with the four official posters (Central Weeks 1–4, Kwun Tong Weeks 1–5).</li><li>For the day-by-day text version, open the expandable timetables below the posters — no endless scrolling.</li><li>All classes follow the app system; small-group spots are limited, so WhatsApp 5226 2757 to confirm availability and reserve.</li></ul>",
           sched_toggle_central: "Show Central timetable in text",
           sched_toggle_kt: "Show Kwun Tong timetable in text",
           sched_toggle_hint: "Day-by-day classes · text version",
