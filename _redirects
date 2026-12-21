@@ -1,0 +1,10 @@
+# Legacy URLs from the domain's previous owner (Gyrotonic/Pilates studio).
+# 301 to homepage so Google drops them and stray links land somewhere sensible.
+/gyrotonic-method/ / 301
+/gyrotonic-method / 301
+/pilates-reformer/ / 301
+/pilates-reformer / 301
+/about/ / 301
+/about / 301
+/contact/ / 301
+/contact / 301
