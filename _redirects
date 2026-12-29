@@ -1,3 +1,6 @@
+# Canonical host: www -> apex.
+https://www.fitmovehk.com/* https://fitmovehk.com/:splat 301
+
 # Legacy URLs from the domain's previous owner (Gyrotonic/Pilates studio).
 # 301 to homepage so Google drops them and stray links land somewhere sensible.
 /gyrotonic-method/ / 301
